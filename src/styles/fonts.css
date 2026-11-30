@@ -1,0 +1,25 @@
+@font-face{font-family:"Proxima Nova";font-weight:300;font-style:italic;src:url('/fonts/ProximaNova/Proxima%20Nova%20Light%20Italic.otf') format("opentype");font-display: block;}
+
+@font-face{font-family:"Proxima Nova";font-weight:300;font-style:normal;src:url('/fonts/ProximaNova/Proxima%20Nova%20Light.otf') format("opentype");font-display: block;}
+
+@font-face{font-family:"Proxima Nova";font-weight:400;font-style:italic;src:url('/fonts/ProximaNova/Proxima%20Nova%20Regular%20Italic.otf') format("opentype");font-display: block;}
+
+@font-face{font-family:"Proxima Nova";font-weight:400;font-style:normal;src:url('/fonts/ProximaNova/Proxima%20Nova%20Regular.otf') format("opentype");font-display: block;}
+
+@font-face{font-family:"Proxima Nova";font-weight:600;font-style:italic;src:url('/fonts/ProximaNova/Proxima%20Nova%20Semibold%20Italic.otf') format("opentype");font-display: block;}
+
+@font-face{font-family:"Proxima Nova";font-weight:600;font-style:normal;src:url('/fonts/ProximaNova/Proxima%20Nova%20Semibold.otf') format("opentype");font-display: block;}
+
+@font-face{font-family:"Proxima Nova";font-weight:700;font-style:italic;src:url('/fonts/ProximaNova/Proxima%20Nova%20Bold%20Italic.otf') format("opentype");font-display: block;}
+
+@font-face{font-family:"Proxima Nova";font-weight:700;font-style:normal;src:url('/fonts/ProximaNova/Proxima%20Nova%20Bold.otf') format("opentype");font-display: block;}
+
+@font-face{font-family:"Proxima Nova";font-weight:800;font-style:normal;src:url('/fonts/ProximaNova/Proxima%20Nova%20Extrabold.otf') format("opentype");font-display: block;}
+
+@font-face{font-family:"Proxima Nova";font-weight:900;font-style:normal;src:url('/fonts/ProximaNova/Proxima%20Nova%20Black.otf') format("opentype");font-display: block;}
+
+@font-face{font-family:"Proxima Nova It";font-weight:300;font-style:normal;src:url('/fonts/ProximaNova/Proxima%20Nova%20Light%20It.otf') format("opentype");font-display: block;}
+
+@font-face{font-family:"Proxima Nova It";font-weight:700;font-style:normal;src:url('/fonts/ProximaNova/Proxima%20Nova%20Bold%20It.otf') format("opentype");font-display: block;}
+
+@font-face{font-family:"Proxima Nova It";font-weight:900;font-style:normal;src:url('/fonts/ProximaNova/Proxima%20Nova%20Black%20It.otf') format("opentype");font-display: block;}

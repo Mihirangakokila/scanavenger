@@ -1,0 +1,486 @@
+[
+  {
+    "id": 30,
+    "count": 5,
+    "description": "",
+    "link": "https://scanavenger.com/blog/scanner-type/accessories/",
+    "name": "Accessories",
+    "slug": "accessories",
+    "taxonomy": "scanner-type",
+    "parent": 0,
+    "meta": [],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Accessories - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/scanner-type/accessories/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Accessories - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/scanner-type/accessories/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/scanner-type\\/accessories\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/scanner-type\\/accessories\\/\",\"name\":\"Accessories - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/scanner-type\\/accessories\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/scanner-type\\/accessories\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Accessories\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "Accessories - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/scanner-type/accessories/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Accessories - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/scanner-type/accessories/",
+      "og_site_name": "ScanAvenger",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://scanavenger.com/blog/scanner-type/accessories/",
+            "url": "https://scanavenger.com/blog/scanner-type/accessories/",
+            "name": "Accessories - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/scanner-type/accessories/#breadcrumb"
+            },
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/scanner-type/accessories/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Accessories"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/scanner-type/30",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/scanner-type"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/taxonomies/scanner-type"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/product?scanner-type=30"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "count": 6,
+    "description": "",
+    "link": "https://scanavenger.com/blog/scanner-type/mini/",
+    "name": "Mini",
+    "slug": "mini",
+    "taxonomy": "scanner-type",
+    "parent": 0,
+    "meta": [],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Mini - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/scanner-type/mini/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Mini - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/scanner-type/mini/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/scanner-type\\/mini\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/scanner-type\\/mini\\/\",\"name\":\"Mini - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/scanner-type\\/mini\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/scanner-type\\/mini\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Mini\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "Mini - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/scanner-type/mini/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Mini - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/scanner-type/mini/",
+      "og_site_name": "ScanAvenger",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://scanavenger.com/blog/scanner-type/mini/",
+            "url": "https://scanavenger.com/blog/scanner-type/mini/",
+            "name": "Mini - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/scanner-type/mini/#breadcrumb"
+            },
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/scanner-type/mini/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Mini"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/scanner-type/29",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/scanner-type"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/taxonomies/scanner-type"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/product?scanner-type=29"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "count": 8,
+    "description": "",
+    "link": "https://scanavenger.com/blog/scanner-type/with-stand/",
+    "name": "With Stand",
+    "slug": "with-stand",
+    "taxonomy": "scanner-type",
+    "parent": 0,
+    "meta": [],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>With Stand - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/scanner-type/with-stand/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"With Stand - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/scanner-type/with-stand/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/scanner-type\\/with-stand\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/scanner-type\\/with-stand\\/\",\"name\":\"With Stand - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/scanner-type\\/with-stand\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/scanner-type\\/with-stand\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"With Stand\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "With Stand - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/scanner-type/with-stand/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "With Stand - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/scanner-type/with-stand/",
+      "og_site_name": "ScanAvenger",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://scanavenger.com/blog/scanner-type/with-stand/",
+            "url": "https://scanavenger.com/blog/scanner-type/with-stand/",
+            "name": "With Stand - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/scanner-type/with-stand/#breadcrumb"
+            },
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/scanner-type/with-stand/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "With Stand"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/scanner-type/27",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/scanner-type"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/taxonomies/scanner-type"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/product?scanner-type=27"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "count": 8,
+    "description": "",
+    "link": "https://scanavenger.com/blog/scanner-type/without-stand/",
+    "name": "Without Stand",
+    "slug": "without-stand",
+    "taxonomy": "scanner-type",
+    "parent": 0,
+    "meta": [],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Without Stand - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/scanner-type/without-stand/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Without Stand - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/scanner-type/without-stand/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/scanner-type\\/without-stand\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/scanner-type\\/without-stand\\/\",\"name\":\"Without Stand - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/scanner-type\\/without-stand\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/scanner-type\\/without-stand\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Without Stand\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "Without Stand - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/scanner-type/without-stand/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Without Stand - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/scanner-type/without-stand/",
+      "og_site_name": "ScanAvenger",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://scanavenger.com/blog/scanner-type/without-stand/",
+            "url": "https://scanavenger.com/blog/scanner-type/without-stand/",
+            "name": "Without Stand - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/scanner-type/without-stand/#breadcrumb"
+            },
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/scanner-type/without-stand/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Without Stand"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/scanner-type/28",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/scanner-type"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/taxonomies/scanner-type"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/product?scanner-type=28"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]

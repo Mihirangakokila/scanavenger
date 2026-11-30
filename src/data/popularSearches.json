@@ -1,0 +1,132 @@
+[
+  [
+    {
+      "label": "barcode scanner",
+      "to": "/"
+    },
+    {
+      "label": "wireless barcode scanner",
+      "to": "/"
+    },
+    {
+      "label": "bluetooth scanner",
+      "to": "/"
+    },
+    {
+      "label": "bluetooth barcode scanner",
+      "to": "/"
+    },
+    {
+      "label": "QR code scanner gun",
+      "to": "/"
+    },
+    {
+      "label": "QR code reader gun",
+      "to": "/"
+    },
+    {
+      "label": "barcode readers",
+      "to": "/"
+    },
+    {
+      "label": "wireless barcode reader",
+      "to": "/"
+    },
+    {
+      "label": "1D scanner",
+      "to": "/barcode-scanners/wireless-1d-barcode-scanners/"
+    },
+    {
+      "label": "1D wireless barcode scanner",
+      "to": "/barcode-scanners/wireless-1d-barcode-scanners/"
+    },
+    {
+      "label": "2D barcode scanner",
+      "to": "/barcode-scanners/wireless-2d-barcode-scanners/"
+    }
+  ],
+  [
+    {
+      "label": "2D scanner",
+      "to": "/barcode-scanners/wireless-2d-barcode-scanners/"
+    },
+    {
+      "label": "wireless 2D barcode scanner",
+      "to": "/barcode-scanners/wireless-2d-barcode-scanners/"
+    },
+    {
+      "label": "bluetooth 2D scanner",
+      "to": "/barcode-scanners/wireless-2d-barcode-scanners/"
+    },
+    {
+      "label": "wireless USB barcode scanner",
+      "to": "/barcode-scanners/wireless-usb-barcode-scanners/"
+    },
+    {
+      "label": "bluetooth USB barcode scanner",
+      "to": "/barcode-scanners/wireless-usb-barcode-scanners/"
+    },
+    {
+      "label": "ipad barcode scanner",
+      "to": "/barcode-scanners/bluetooth-barcode-scanners-for-ipads/"
+    },
+    {
+      "label": "ipad-compatable scanners",
+      "to": "/barcode-scanners/bluetooth-barcode-scanners-for-ipads/"
+    },
+    {
+      "label": "bluetooth barcode scanner for ipad",
+      "to": "/barcode-scanners/bluetooth-barcode-scanners-for-ipads/"
+    },
+    {
+      "label": "barcode scanner for clover",
+      "to": "/barcode-scanners/wireless-barcode-scanners-for-clover/"
+    },
+    {
+      "label": "clover-compatible scanners",
+      "to": "/barcode-scanners/wireless-barcode-scanners-for-clover/"
+    }
+  ],
+  [
+    {
+      "label": "wireless barcode scanner for clover",
+      "to": "/barcode-scanners/wireless-barcode-scanners-for-clover/"
+    },
+    {
+      "label": "pos scanners",
+      "to": "/barcode-scanners/wireless-pos-scanners/"
+    },
+    {
+      "label": "wireless PoS scanner",
+      "to": "/barcode-scanners/wireless-pos-scanners/"
+    },
+    {
+      "label": "long range barcode scanner",
+      "to": "/barcode-scanners/long-range-barcode-scanners/"
+    },
+    {
+      "label": "long range bluetooth barcode scanner",
+      "to": "/barcode-scanners/long-range-barcode-scanners/"
+    },
+    {
+      "label": "long range wireless barcode scanner",
+      "to": "/barcode-scanners/long-range-barcode-scanners/"
+    },
+    {
+      "label": "wholesale barcode scanners",
+      "to": "/barcode-scanners/wholesale-barcode-scanners/"
+    },
+    {
+      "label": "bulk barcode scanners",
+      "to": "/barcode-scanners/wholesale-barcode-scanners/"
+    },
+    {
+      "label": "best barcode scanner for warehouses",
+      "to": "/barcode-scanners/barcode-scanners-for-warehouses/"
+    },
+    {
+      "label": "wireless warehouse barcode scanners",
+      "to": "/barcode-scanners/barcode-scanners-for-warehouses/"
+    }
+  ]
+]

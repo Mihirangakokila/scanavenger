@@ -1,0 +1,443 @@
+{
+  "videos": [
+    "qv67PI2fIAg",
+    "syIe6igaOGU",
+    "fQB1X7Cd66w"
+  ],
+  "specRows": [
+    {
+      "label": "Key Differentiators",
+      "icon": "/media/jp/2026/02/diamond.png"
+    },
+    {
+      "label": "Connection Types",
+      "icon": "/media/jp/2024/05/Shape-1-1.svg"
+    },
+    {
+      "label": "Barcode Types",
+      "icon": "/media/us/2024/03/Group-44.svg"
+    },
+    {
+      "label": "Engine Type",
+      "icon": "/media/jp/2024/05/Shape-13.svg"
+    },
+    {
+      "label": "Battery Capacity",
+      "icon": "/media/jp/2024/05/Shape-16.svg"
+    },
+    {
+      "label": "Prompting Mode",
+      "icon": "/media/jp/2025/08/volume-vibrate-svgrepo-com-1.svg"
+    },
+    {
+      "label": "Light Source",
+      "icon": "/media/jp/2025/08/light-bulb-svgrepo-com.svg"
+    },
+    {
+      "label": "Engine Interface",
+      "icon": "/media/us/2024/03/Shape-13.svg"
+    },
+    {
+      "label": "Print Contrast",
+      "icon": "/media/jp/2025/08/aperture-svgrepo-com.svg"
+    },
+    {
+      "label": "Shock Resistance Height",
+      "icon": "/media/jp/2025/08/height-svgrepo-com-1.svg"
+    },
+    {
+      "label": "Operating Temperature",
+      "icon": "/media/jp/2025/08/temperature-half-svgrepo-com.svg"
+    },
+    {
+      "label": "Storage Temperature",
+      "icon": "/media/jp/2025/08/ISO_7000_-_Ref-No_0632.svg"
+    },
+    {
+      "label": "Humidity",
+      "icon": "/media/jp/2025/08/humidity-svgrepo-com.svg"
+    },
+    {
+      "label": "Voltage",
+      "icon": "/media/jp/2025/08/bolt-blu1e.svg"
+    },
+    {
+      "label": "Electrical Current",
+      "icon": "/media/jp/2024/05/Shape-21.svg"
+    },
+    {
+      "label": "Product Dimensions",
+      "icon": "/media/jp/2024/05/Shape-6-1.svg"
+    },
+    {
+      "label": "Weight (Packaged)",
+      "icon": "/media/jp/2024/05/Shape-7.svg"
+    }
+  ],
+  "models": [
+    {
+      "id": 432,
+      "name": "SA1000 – 1D Wi-Fi Bluetooth Mini Barcode Scanner",
+      "slug": "sa1000-series-slim-1d",
+      "image": "/media/us/2023/10/01-8-300x300.jpg",
+      "specs": {
+        "Key Differentiators": "Ultra-compact pocket form factor, full scanner performance in a pocket-sized body, capable of scanning only 1D codes",
+        "Connection Types": "2.4G Wireless, Bluetooth, Wired",
+        "Barcode Types": "1D",
+        "Engine Type": "Linear CCD",
+        "Battery Capacity": "1200mAh",
+        "Prompting Mode": "LED, Buzzer, Vibration",
+        "Light Source": "White LED, Aiming Red LED - wavelength coverage 525nm",
+        "Engine Interface": "FPC 12PIN Pitch 0.5",
+        "Print Contrast": "≥20%",
+        "Shock Resistance Height": "1.5m (5 ft)",
+        "Operating Temperature": "-20℃ to 50℃",
+        "Storage Temperature": "-30℃ to 60℃",
+        "Humidity": "5% to 95% (non-condensing)",
+        "Voltage": "DC 3.3 - 5V",
+        "Electrical Current": "50mA While in Use",
+        "Product Dimensions": "1.97 x 4.1 x 0.94 in (5 x 10.5 x 2.4 cm)",
+        "Weight (Packaged)": "0.44 lb (200 g)"
+      },
+      "label": "SA1000 - 1D Wi-Fi Bluetooth Mini Barcode Scanner",
+      "price": 38.99,
+      "regularPrice": 48.94
+    },
+    {
+      "id": 419,
+      "name": "SA1100 – 1D&2D Wi-Fi Bluetooth Barcode Scanner",
+      "slug": "sa1100-series-pro-slim-1d2d",
+      "image": "/media/us/2023/10/01-9-300x300.jpg",
+      "specs": {
+        "Key Differentiators": "Ultra-compact pocket form factor, full scanner performance in a pocket-sized body, capable of scanning both 1D and 2D codes",
+        "Connection Types": "2.4G Wireless, Bluetooth, Wired",
+        "Barcode Types": "1D, 2D",
+        "Engine Type": "CMOS",
+        "Battery Capacity": "1200mAh",
+        "Prompting Mode": "LED, Buzzer, Vibration",
+        "Light Source": "White LED, Aiming Red LED - wavelength coverage 525nm",
+        "Engine Interface": "FPC 12PIN Pitch 0.5",
+        "Print Contrast": "≥20%",
+        "Shock Resistance Height": "1.5m (5 ft)",
+        "Operating Temperature": "-20℃ to 50℃",
+        "Storage Temperature": "-30℃ to 60℃",
+        "Humidity": "5% to 95% (non-condensing)",
+        "Voltage": "DC 3.3 - 5V",
+        "Electrical Current": "230mA While in Use",
+        "Product Dimensions": "1.97 x 4.1 x 0.94 in (5 x 10.5 x 2.4 cm)",
+        "Weight (Packaged)": "0.44 lb (200 g)"
+      },
+      "label": "SA1100 - 1D&2D Wi-Fi Bluetooth Barcode Scanner",
+      "price": 43.99,
+      "regularPrice": 53.95
+    },
+    {
+      "id": 4450,
+      "name": "SA1200 – 1D&2D Wi-Fi Bluetooth Finger Ring Barcode Scanner",
+      "slug": "sa1200-1d2d-wi-fi-bluetooth-ring-barcode-scanner",
+      "image": "/media/us/2025/07/SA1200-001-with-Dongle-1-300x300.png",
+      "specs": {
+        "Key Differentiators": "Wearable ring design for hands-free scanning, ideal for picking and packing workflows, equipped with USB-C charging",
+        "Connection Types": "2.4G Wireless, Bluetooth, Wired",
+        "Barcode Types": "1D, 2D",
+        "Engine Type": "CMOS",
+        "Battery Capacity": "380mAh",
+        "Prompting Mode": "LED, Buzzer, Vibration",
+        "Light Source": "White LED, Aiming Red LED - wavelength coverage 525nm",
+        "Engine Interface": "FPC 12PIN Pitch 0.5",
+        "Print Contrast": "≥20%",
+        "Shock Resistance Height": "1.5m (5 ft)",
+        "Operating Temperature": "-20℃ to 50℃",
+        "Storage Temperature": "-40℃ to 60℃",
+        "Humidity": "5% to 95% (non-condensing)",
+        "Voltage": "DC 3.3 - 5V",
+        "Electrical Current": "230mA While in Use",
+        "Product Dimensions": "2.04 x 1.37 x 2.16 in (5.2 x 3.5 x 5.5 cm)",
+        "Weight (Packaged)": "0.30 lb (140 g)"
+      },
+      "label": "SA1200 – 1D&2D Wi-Fi Bluetooth Finger Ring Barcode Scanner",
+      "price": 64.99,
+      "regularPrice": 74.95
+    },
+    {
+      "id": 407,
+      "name": "SA3500 – 1D Wi-Fi Bluetooth Barcode Scanner",
+      "slug": "sa3500-series-pro-1d",
+      "image": "/media/us/2023/10/01-10-300x300.jpg",
+      "specs": {
+        "Key Differentiators": "Built with durable materials and drop resistance up to 1.5m, a reliable choice for everyday 1D only scanning needs",
+        "Connection Types": "2.4G Wireless, Bluetooth, Wired",
+        "Barcode Types": "1D",
+        "Engine Type": "Linear CCD",
+        "Battery Capacity": "2200mAh",
+        "Prompting Mode": "LED, Buzzer, Vibration",
+        "Light Source": "White LED, Aiming Red LED - wavelength coverage 525nm",
+        "Engine Interface": "FPC 12PIN Pitch 0.5",
+        "Print Contrast": "≥20%",
+        "Shock Resistance Height": "1.5m (5 ft)",
+        "Operating Temperature": "-20℃ to 50℃",
+        "Storage Temperature": "-30℃ to 60℃",
+        "Humidity": "5% to 95% (non-condensing)",
+        "Voltage": "DC 3.3 - 5V",
+        "Electrical Current": "50mA While in Use",
+        "Product Dimensions": "2.5 x 3.35 x 7.3 in (6.3 x 8.5 x 18.5 cm)",
+        "Weight (Packaged)": "0.9 lbs (400 g)"
+      },
+      "label": "SA3500 - 1D Wi-Fi Bluetooth Barcode Scanner",
+      "price": 42.99,
+      "regularPrice": 54.95
+    },
+    {
+      "id": 394,
+      "name": "SA3600 – 1D Wi-Fi Bluetooth Barcode Scanner",
+      "slug": "sa3600-series-1d",
+      "image": "/media/us/2023/10/01-new-300x300.png",
+      "specs": {
+        "Key Differentiators": "Reliable 1D only scanner paired with a smart charging base that doubles as a stand and wireless transmission hub",
+        "Connection Types": "2.4G Wireless, Bluetooth, Wired",
+        "Barcode Types": "1D",
+        "Engine Type": "Linear CCD",
+        "Battery Capacity": "2200mAh",
+        "Prompting Mode": "LED, Buzzer, Vibration",
+        "Light Source": "White LED, Aiming Red LED - wavelength coverage 525nm",
+        "Engine Interface": "FPC 12PIN Pitch 0.5",
+        "Print Contrast": "≥20%",
+        "Shock Resistance Height": "1.5m (5 ft)",
+        "Operating Temperature": "-20℃ to 50℃",
+        "Storage Temperature": "-30℃ to 60℃",
+        "Humidity": "5% to 95% (non-condensing)",
+        "Voltage": "DC 3.3 - 5V",
+        "Electrical Current": "50mA While in Use",
+        "Product Dimensions": "4.3 x 5.5 x 6.5 in (11 x 14 x 16.5 cm)",
+        "Weight (Packaged)": "1 lb (450 g)"
+      },
+      "label": "SA3600 - 1D Wi-Fi Bluetooth Barcode Scanner",
+      "price": 57.99,
+      "regularPrice": 67.96
+    },
+    {
+      "id": 369,
+      "name": "SA8800 – 1D&2D Wi-Fi Bluetooth Barcode Scanner",
+      "slug": "sa8800-series-pro-1d2d",
+      "image": "/media/us/2023/10/01-12-300x300.jpg",
+      "specs": {
+        "Key Differentiators": "Compact and versatile 1D and 2D codes scanner built for everyday use, combining a distinctive design with reliable all-around performance",
+        "Connection Types": "2.4G Wireless, Bluetooth, Wired",
+        "Barcode Types": "1D, 2D",
+        "Engine Type": "CMOS",
+        "Battery Capacity": "2200mAh",
+        "Prompting Mode": "LED, Buzzer, Vibration",
+        "Light Source": "White LED, Aiming Red LED - wavelength coverage 525nm",
+        "Engine Interface": "FPC 12PIN Pitch 0.5",
+        "Print Contrast": "≥25%",
+        "Shock Resistance Height": "1.5m (5 ft)",
+        "Operating Temperature": "-20℃ to 50℃",
+        "Storage Temperature": "-30℃ to 60℃",
+        "Humidity": "5% to 95% (non-condensing)",
+        "Voltage": "DC 3.3 - 5V",
+        "Electrical Current": "230mA While in Use",
+        "Product Dimensions": "2.5 x 3.35 x 6.89 in (6.3 x 8.5 x 17.5 cm)",
+        "Weight (Packaged)": "0.9 lbs (400 g)"
+      },
+      "label": "SA8800 - 1D&2D Wi-Fi Bluetooth Barcode Scanner",
+      "price": 57.99,
+      "regularPrice": 68.98
+    },
+    {
+      "id": 382,
+      "name": "SA8900 – 1D&2D Wi-Fi Bluetooth Barcode Scanner",
+      "slug": "sa8900-series-1d2d-3",
+      "image": "/media/us/2023/10/01-11-300x300.jpg",
+      "specs": {
+        "Key Differentiators": "Built with durable, shock-resistant materials and an ergonomic design, capable of scanning both 1D and 2D codes",
+        "Connection Types": "2.4G Wireless, Bluetooth, Wired",
+        "Barcode Types": "1D, 2D",
+        "Engine Type": "CMOS",
+        "Battery Capacity": "2200mAh",
+        "Prompting Mode": "LED, Buzzer, Vibration",
+        "Light Source": "White LED, Aiming Red LED - wavelength coverage 525nm",
+        "Engine Interface": "FPC 12PIN Pitch 0.5",
+        "Print Contrast": "≥25%",
+        "Shock Resistance Height": "1.5m (5 ft)",
+        "Operating Temperature": "-20℃ to 50℃",
+        "Storage Temperature": "-30℃ to 60℃",
+        "Humidity": "5% to 95% (non-condensing)",
+        "Voltage": "DC 3.3 - 5V",
+        "Electrical Current": "230mA While in Use",
+        "Product Dimensions": "2.5 x 3.35 x 6.89 in (6.3 x 8.5 x 17.5 cm)",
+        "Weight (Packaged)": "0.9 lbs (400 g)"
+      },
+      "label": "SA8900 - 1D&2D Wi-Fi Bluetooth Barcode Scanner",
+      "price": 61.99,
+      "regularPrice": 66.96
+    },
+    {
+      "id": 339,
+      "name": "SA9000 – 1D&2D Wi-Fi Bluetooth Barcode Scanner",
+      "slug": "sa9000-series-pro-1d2d",
+      "image": "/media/us/2023/10/SA9000-Sale-photo-300x300.png",
+      "specs": {
+        "Key Differentiators": "Our Best Seller. Capable of high-volume scanning and can cover most configurations that you'll ever need",
+        "Connection Types": "2.4G Wireless, Bluetooth, Wired",
+        "Barcode Types": "1D, 2D",
+        "Engine Type": "CMOS",
+        "Battery Capacity": "2200mAh",
+        "Prompting Mode": "LED, Buzzer, Vibration",
+        "Light Source": "White LED, Aiming Red LED - wavelength coverage 525nm",
+        "Engine Interface": "FPC 12PIN Pitch 0.5",
+        "Print Contrast": "≥25%",
+        "Shock Resistance Height": "1.5m (5 ft)",
+        "Operating Temperature": "-20℃ to 50℃",
+        "Storage Temperature": "-30℃ to 60℃",
+        "Humidity": "5% to 95% (non-condensing)",
+        "Voltage": "DC 3.3 - 5V",
+        "Electrical Current": "230mA While in Use",
+        "Product Dimensions": "4.3 x 5.5 x 6.5 in (11 x 14 x 16.5 cm)",
+        "Weight (Packaged)": "1 lb (450 g)"
+      },
+      "label": "SA9000 - 1D&2D Wi-Fi Bluetooth Barcode Scanner",
+      "price": 78.97,
+      "regularPrice": 94.98
+    },
+    {
+      "id": 8531,
+      "name": "SA9100 – 1D&2D Wi-Fi Bluetooth Barcode Scanner (2026)",
+      "slug": "sa9100-1d2d-wi-fi-bluetooth-barcode-scanner-2026",
+      "image": "/media/us/2026/07/SA91-01-300x300.jpg",
+      "specs": {
+        "Key Differentiators": "Reliable 1D and 2D barcode scanner with a space-saving design, featuring a removable 2,500 mAh battery that supports long runtimes and convenient replacement.",
+        "Connection Types": "2.4G Wireless, Bluetooth, Wired",
+        "Barcode Types": "1D, 2D",
+        "Engine Type": "CMOS",
+        "Battery Capacity": "2500mAh",
+        "Prompting Mode": "LED, Buzzer, Vibration",
+        "Light Source": "White LED, Aiming Red LED - wavelength coverage 525nm",
+        "Engine Interface": "FPC 12PIN Pitch 0.5",
+        "Print Contrast": "≥25%",
+        "Shock Resistance Height": "1.5m (5 ft)",
+        "Operating Temperature": "-20℃ to 50℃",
+        "Storage Temperature": "-30℃ to 60℃",
+        "Humidity": "5% to 95% (non-condensing)",
+        "Voltage": "DC 3.3 - 5V",
+        "Electrical Current": "220mA While in Use",
+        "Product Dimensions": "2.5 x 3.35 x 6.89 in (6.3 x 8.5 x 17.5 cm)",
+        "Weight (Packaged)": "0.9 lbs (400 g)"
+      },
+      "label": "SA9100 - 1D&2D Wi-Fi Bluetooth Barcode Scanner (2026)",
+      "price": 53.49,
+      "regularPrice": 70.75
+    },
+    {
+      "id": 354,
+      "name": "SA9100 – 1D&2D Wi-Fi Bluetooth Barcode Scanner (Previous Generation)",
+      "slug": "sa9100-series-1d2d",
+      "image": "/media/us/2023/10/9100-01-1-300x300.jpg",
+      "specs": {
+        "Key Differentiators": "Power-efficient 1D and 2D barcode scanner designed for long battery life, with a compact, versatile build and reliable everyday performance.",
+        "Connection Types": "2.4G Wireless, Bluetooth, Wired",
+        "Barcode Types": "1D, 2D",
+        "Engine Type": "CMOS",
+        "Battery Capacity": "2200mAh",
+        "Prompting Mode": "LED, Buzzer, Vibration",
+        "Light Source": "White LED, Aiming Red LED - wavelength coverage 525nm",
+        "Engine Interface": "FPC 12PIN Pitch 0.5",
+        "Print Contrast": "≥25%",
+        "Shock Resistance Height": "1.5m (5 ft)",
+        "Operating Temperature": "-20℃ to 50℃",
+        "Storage Temperature": "-30℃ to 60℃",
+        "Humidity": "5% to 95% (non-condensing)",
+        "Voltage": "DC 3.3 - 5V",
+        "Electrical Current": "220mA While in Use",
+        "Product Dimensions": "2.5 x 3.35 x 6.89 in (6.3 x 8.5 x 17.5 cm)",
+        "Weight (Packaged)": "0.9 lbs (400 g)"
+      },
+      "label": "SA9100 - 1D&2D Wi-Fi Bluetooth Barcode Scanner (Previous Generation)",
+      "price": 48.95,
+      "regularPrice": 58.95
+    },
+    {
+      "id": 477,
+      "name": "SA9200 – 1D&2D Wi-Fi Bluetooth Barcode Scanner",
+      "slug": "sa9200-series-pro-1d2d",
+      "image": "/media/us/2023/10/SA9200-Sale-photo-new-1-300x300.png",
+      "specs": {
+        "Key Differentiators": "Highly customizable configuration settings packed into a modern design, equipped with USB-C charging",
+        "Connection Types": "2.4G Wireless, Bluetooth, Wired",
+        "Barcode Types": "1D, 2D",
+        "Engine Type": "CMOS",
+        "Battery Capacity": "2000mAh",
+        "Prompting Mode": "LED, Buzzer, Vibration",
+        "Light Source": "White LED, Aiming Red LED - wavelength coverage 625±10nm",
+        "Engine Interface": "FPC 12PIN Pitch 0.5",
+        "Print Contrast": "≥20%",
+        "Shock Resistance Height": "1.5m (5 ft)",
+        "Operating Temperature": "-20℃ to 55℃",
+        "Storage Temperature": "-40℃ to 60℃",
+        "Humidity": "5% to 95% (non-condensing)",
+        "Voltage": "DC 3.3 - 5V",
+        "Electrical Current": "230mA While in Use",
+        "Product Dimensions": "3.15 x 4.7 x 6.38 in (8 x 12 x 16.2 cm)",
+        "Weight (Packaged)": "1.4 lbs (635 g)"
+      },
+      "label": "SA9200 - 1D&2D Wi-Fi Bluetooth Barcode Scanner",
+      "price": 77.99,
+      "regularPrice": 88.97
+    },
+    {
+      "id": 6618,
+      "name": "SA9300 – 1D&2D Wi-Fi Bluetooth Industrial IP65 Scanner",
+      "slug": "sa9300-1d2d-wi-fi-bluetooth-industrial-ip65-scanner",
+      "image": "/media/us/2026/03/SA9300-01-with-barcode-no-POS-Warning-v2-300x300.png",
+      "specs": {
+        "Key Differentiators": "A Rugged Industrial IP65 scanner, built with durable, shock-resistant material, and includes a battery indicator and ON/OFF switch.",
+        "Connection Types": "2.4G Wireless, Bluetooth, Wired",
+        "Barcode Types": "1D, 2D",
+        "Engine Type": "CMOS",
+        "Battery Capacity": "2500mAh",
+        "Prompting Mode": "LED, Buzzer, Vibration",
+        "Light Source": "White LED, Aiming Red LED - wavelength coverage 525nm",
+        "Engine Interface": "FPC 12PIN Pitch 0.5",
+        "Print Contrast": "≥15%",
+        "Shock Resistance Height": "1.5m (5 ft)",
+        "Operating Temperature": "-20℃ to 50℃",
+        "Storage Temperature": "-40℃ to 60℃",
+        "Humidity": "5% to 95% (non-condensing)",
+        "Voltage": "DC 3.3 - 5V",
+        "Electrical Current": "250mA While in Use",
+        "Product Dimensions": "7.28 x 5.24 x 3.7 in (18.5 x 13.3 x 9.4 cm)",
+        "Weight (Packaged)": "1.65 lb (744 g)"
+      },
+      "label": "SA9300 – 1D&2D Wi-Fi Bluetooth Industrial IP65 Scanner",
+      "price": 73.99,
+      "regularPrice": 88.99
+    },
+    {
+      "id": 5664,
+      "name": "SA9400 – 1D&2D Wi-Fi Bluetooth Scanner with LCD Display",
+      "slug": "sa9400-1d2d-wi-fi-bluetooth-scanner-with-lcd-display",
+      "image": "/media/us/2025/12/SA9400-photo-new-Copy-300x300.png",
+      "specs": {
+        "Key Differentiators": "Equipped with an LCD display to view recent scans and adjust settings directly from the on-device menu",
+        "Connection Types": "2.4G Wireless, Bluetooth, Wired",
+        "Barcode Types": "1D, 2D",
+        "Engine Type": "CMOS",
+        "Battery Capacity": "2600mAh",
+        "Prompting Mode": "LED, Buzzer, Vibration",
+        "Light Source": "White LED, Aiming Red LED - wavelength coverage 525nm",
+        "Engine Interface": "FPC 12PIN Pitch 0.5",
+        "Print Contrast": "≥20%",
+        "Shock Resistance Height": "1.5m (5 ft)",
+        "Operating Temperature": "-20℃ to 50℃",
+        "Storage Temperature": "-30℃ to 60℃",
+        "Humidity": "5% to 95% (non-condensing)",
+        "Voltage": "DC 3.3 - 5V",
+        "Electrical Current": "220mA While in Use",
+        "Product Dimensions": "3.15 x 4.7 x 6.38 in (8 x 12 x 16.2 cm)",
+        "Weight (Packaged)": "1.4 lbs (635 g)"
+      },
+      "label": "SA9400 - 1D&2D Wi-Fi Bluetooth Scanner with LCD Display",
+      "price": 78.99,
+      "regularPrice": 91.35
+    }
+  ]
+}

@@ -1,0 +1,742 @@
+[
+  {
+    "id": 3753,
+    "date": "2024-11-29T06:30:17",
+    "date_gmt": "2024-11-29T06:30:17",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=review&#038;p=3753"
+    },
+    "modified": "2024-11-29T06:30:19",
+    "modified_gmt": "2024-11-29T06:30:19",
+    "slug": "liana-carter",
+    "status": "publish",
+    "type": "review",
+    "link": "https://scanavenger.com/blog/review/liana-carter/",
+    "title": {
+      "rendered": "Liana Carter"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 3754,
+    "template": "",
+    "class_list": [
+      "post-3753",
+      "review",
+      "type-review",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Liana Carter - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/review/liana-carter/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Liana Carter - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/review/liana-carter/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2024-11-29T06:30:19+00:00\" />\n<meta property=\"og:image\" content=\"https://scanavenger.com/wp-content/uploads/2024/11/Liana-Carter-819x1024-1.jpg\" />\n\t<meta property=\"og:image:width\" content=\"819\" />\n\t<meta property=\"og:image:height\" content=\"1024\" />\n\t<meta property=\"og:image:type\" content=\"image/jpeg\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"1 minute\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/liana-carter\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/liana-carter\\/\",\"name\":\"Liana Carter - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/liana-carter\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/liana-carter\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2024\\/11\\/Liana-Carter-819x1024-1.jpg\",\"datePublished\":\"2024-11-29T06:30:17+00:00\",\"dateModified\":\"2024-11-29T06:30:19+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/liana-carter\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/review\\/liana-carter\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/liana-carter\\/#primaryimage\",\"url\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2024\\/11\\/Liana-Carter-819x1024-1.jpg\",\"contentUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2024\\/11\\/Liana-Carter-819x1024-1.jpg\",\"width\":819,\"height\":1024},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/liana-carter\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Liana Carter\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "Liana Carter - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/review/liana-carter/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Liana Carter - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/review/liana-carter/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2024-11-29T06:30:19+00:00",
+      "og_image": [
+        {
+          "width": 819,
+          "height": 1024,
+          "url": "https://scanavenger.com/wp-content/uploads/2024/11/Liana-Carter-819x1024-1.jpg",
+          "type": "image/jpeg"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "1 minute"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/review/liana-carter/",
+            "url": "https://scanavenger.com/blog/review/liana-carter/",
+            "name": "Liana Carter - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://scanavenger.com/blog/review/liana-carter/#primaryimage"
+            },
+            "image": {
+              "@id": "https://scanavenger.com/blog/review/liana-carter/#primaryimage"
+            },
+            "thumbnailUrl": "https://scanavenger.com/wp-content/uploads/2024/11/Liana-Carter-819x1024-1.jpg",
+            "datePublished": "2024-11-29T06:30:17+00:00",
+            "dateModified": "2024-11-29T06:30:19+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/review/liana-carter/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/review/liana-carter/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://scanavenger.com/blog/review/liana-carter/#primaryimage",
+            "url": "https://scanavenger.com/wp-content/uploads/2024/11/Liana-Carter-819x1024-1.jpg",
+            "contentUrl": "https://scanavenger.com/wp-content/uploads/2024/11/Liana-Carter-819x1024-1.jpg",
+            "width": 819,
+            "height": 1024
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/review/liana-carter/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Liana Carter"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/review/3753",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/review"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/review"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://scanavenger.com/wp-json/wp/v2/media/3754"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=3753"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 3751,
+    "date": "2024-11-29T06:24:35",
+    "date_gmt": "2024-11-29T06:24:35",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=review&#038;p=3751"
+    },
+    "modified": "2024-11-29T06:24:37",
+    "modified_gmt": "2024-11-29T06:24:37",
+    "slug": "noah-carter",
+    "status": "publish",
+    "type": "review",
+    "link": "https://scanavenger.com/blog/review/noah-carter/",
+    "title": {
+      "rendered": "Noah Carter"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 3752,
+    "template": "",
+    "class_list": [
+      "post-3751",
+      "review",
+      "type-review",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Noah Carter - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/review/noah-carter/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Noah Carter - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/review/noah-carter/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2024-11-29T06:24:37+00:00\" />\n<meta property=\"og:image\" content=\"https://scanavenger.com/wp-content/uploads/2024/11/6faf9a483580ab0f47e2c27d8b520fb2-1-scaled.jpeg\" />\n\t<meta property=\"og:image:width\" content=\"2560\" />\n\t<meta property=\"og:image:height\" content=\"1707\" />\n\t<meta property=\"og:image:type\" content=\"image/jpeg\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"1 minute\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/noah-carter\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/noah-carter\\/\",\"name\":\"Noah Carter - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/noah-carter\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/noah-carter\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2024\\/11\\/6faf9a483580ab0f47e2c27d8b520fb2-1-scaled.jpeg\",\"datePublished\":\"2024-11-29T06:24:35+00:00\",\"dateModified\":\"2024-11-29T06:24:37+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/noah-carter\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/review\\/noah-carter\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/noah-carter\\/#primaryimage\",\"url\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2024\\/11\\/6faf9a483580ab0f47e2c27d8b520fb2-1-scaled.jpeg\",\"contentUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2024\\/11\\/6faf9a483580ab0f47e2c27d8b520fb2-1-scaled.jpeg\",\"width\":2560,\"height\":1707},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/noah-carter\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Noah Carter\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "Noah Carter - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/review/noah-carter/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Noah Carter - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/review/noah-carter/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2024-11-29T06:24:37+00:00",
+      "og_image": [
+        {
+          "width": 2560,
+          "height": 1707,
+          "url": "https://scanavenger.com/wp-content/uploads/2024/11/6faf9a483580ab0f47e2c27d8b520fb2-1-scaled.jpeg",
+          "type": "image/jpeg"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "1 minute"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/review/noah-carter/",
+            "url": "https://scanavenger.com/blog/review/noah-carter/",
+            "name": "Noah Carter - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://scanavenger.com/blog/review/noah-carter/#primaryimage"
+            },
+            "image": {
+              "@id": "https://scanavenger.com/blog/review/noah-carter/#primaryimage"
+            },
+            "thumbnailUrl": "https://scanavenger.com/wp-content/uploads/2024/11/6faf9a483580ab0f47e2c27d8b520fb2-1-scaled.jpeg",
+            "datePublished": "2024-11-29T06:24:35+00:00",
+            "dateModified": "2024-11-29T06:24:37+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/review/noah-carter/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/review/noah-carter/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://scanavenger.com/blog/review/noah-carter/#primaryimage",
+            "url": "https://scanavenger.com/wp-content/uploads/2024/11/6faf9a483580ab0f47e2c27d8b520fb2-1-scaled.jpeg",
+            "contentUrl": "https://scanavenger.com/wp-content/uploads/2024/11/6faf9a483580ab0f47e2c27d8b520fb2-1-scaled.jpeg",
+            "width": 2560,
+            "height": 1707
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/review/noah-carter/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Noah Carter"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/review/3751",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/review"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/review"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://scanavenger.com/wp-json/wp/v2/media/3752"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=3751"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 3749,
+    "date": "2024-11-29T06:22:54",
+    "date_gmt": "2024-11-29T06:22:54",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=review&#038;p=3749"
+    },
+    "modified": "2024-11-29T06:22:56",
+    "modified_gmt": "2024-11-29T06:22:56",
+    "slug": "emma-hayes",
+    "status": "publish",
+    "type": "review",
+    "link": "https://scanavenger.com/blog/review/emma-hayes/",
+    "title": {
+      "rendered": "Emma Hayes"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 3750,
+    "template": "",
+    "class_list": [
+      "post-3749",
+      "review",
+      "type-review",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Emma Hayes - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/review/emma-hayes/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Emma Hayes - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/review/emma-hayes/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2024-11-29T06:22:56+00:00\" />\n<meta property=\"og:image\" content=\"https://scanavenger.com/wp-content/uploads/2024/11/4bb1b6ad48d65405d9996182f339e8a3-1-scaled.jpeg\" />\n\t<meta property=\"og:image:width\" content=\"2048\" />\n\t<meta property=\"og:image:height\" content=\"2560\" />\n\t<meta property=\"og:image:type\" content=\"image/jpeg\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"1 minute\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/emma-hayes\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/emma-hayes\\/\",\"name\":\"Emma Hayes - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/emma-hayes\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/emma-hayes\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2024\\/11\\/4bb1b6ad48d65405d9996182f339e8a3-1-scaled.jpeg\",\"datePublished\":\"2024-11-29T06:22:54+00:00\",\"dateModified\":\"2024-11-29T06:22:56+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/emma-hayes\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/review\\/emma-hayes\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/emma-hayes\\/#primaryimage\",\"url\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2024\\/11\\/4bb1b6ad48d65405d9996182f339e8a3-1-scaled.jpeg\",\"contentUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2024\\/11\\/4bb1b6ad48d65405d9996182f339e8a3-1-scaled.jpeg\",\"width\":2048,\"height\":2560},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/emma-hayes\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Emma Hayes\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "Emma Hayes - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/review/emma-hayes/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Emma Hayes - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/review/emma-hayes/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2024-11-29T06:22:56+00:00",
+      "og_image": [
+        {
+          "width": 2048,
+          "height": 2560,
+          "url": "https://scanavenger.com/wp-content/uploads/2024/11/4bb1b6ad48d65405d9996182f339e8a3-1-scaled.jpeg",
+          "type": "image/jpeg"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "1 minute"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/review/emma-hayes/",
+            "url": "https://scanavenger.com/blog/review/emma-hayes/",
+            "name": "Emma Hayes - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://scanavenger.com/blog/review/emma-hayes/#primaryimage"
+            },
+            "image": {
+              "@id": "https://scanavenger.com/blog/review/emma-hayes/#primaryimage"
+            },
+            "thumbnailUrl": "https://scanavenger.com/wp-content/uploads/2024/11/4bb1b6ad48d65405d9996182f339e8a3-1-scaled.jpeg",
+            "datePublished": "2024-11-29T06:22:54+00:00",
+            "dateModified": "2024-11-29T06:22:56+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/review/emma-hayes/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/review/emma-hayes/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://scanavenger.com/blog/review/emma-hayes/#primaryimage",
+            "url": "https://scanavenger.com/wp-content/uploads/2024/11/4bb1b6ad48d65405d9996182f339e8a3-1-scaled.jpeg",
+            "contentUrl": "https://scanavenger.com/wp-content/uploads/2024/11/4bb1b6ad48d65405d9996182f339e8a3-1-scaled.jpeg",
+            "width": 2048,
+            "height": 2560
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/review/emma-hayes/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Emma Hayes"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/review/3749",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/review"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/review"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://scanavenger.com/wp-json/wp/v2/media/3750"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=3749"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 3747,
+    "date": "2024-11-29T06:19:44",
+    "date_gmt": "2024-11-29T06:19:44",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=review&#038;p=3747"
+    },
+    "modified": "2024-11-29T06:19:47",
+    "modified_gmt": "2024-11-29T06:19:47",
+    "slug": "liam-bennett",
+    "status": "publish",
+    "type": "review",
+    "link": "https://scanavenger.com/blog/review/liam-bennett/",
+    "title": {
+      "rendered": "Liam Bennett"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 3748,
+    "template": "",
+    "class_list": [
+      "post-3747",
+      "review",
+      "type-review",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Liam Bennett - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/review/liam-bennett/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Liam Bennett - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/review/liam-bennett/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2024-11-29T06:19:47+00:00\" />\n<meta property=\"og:image\" content=\"https://scanavenger.com/wp-content/uploads/2024/11/cb17172407fd0037af8a81ff72dabc81-2.jpeg\" />\n\t<meta property=\"og:image:width\" content=\"999\" />\n\t<meta property=\"og:image:height\" content=\"1280\" />\n\t<meta property=\"og:image:type\" content=\"image/jpeg\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"1 minute\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/liam-bennett\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/liam-bennett\\/\",\"name\":\"Liam Bennett - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/liam-bennett\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/liam-bennett\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2024\\/11\\/cb17172407fd0037af8a81ff72dabc81-2.jpeg\",\"datePublished\":\"2024-11-29T06:19:44+00:00\",\"dateModified\":\"2024-11-29T06:19:47+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/liam-bennett\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/review\\/liam-bennett\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/liam-bennett\\/#primaryimage\",\"url\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2024\\/11\\/cb17172407fd0037af8a81ff72dabc81-2.jpeg\",\"contentUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2024\\/11\\/cb17172407fd0037af8a81ff72dabc81-2.jpeg\",\"width\":999,\"height\":1280},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/review\\/liam-bennett\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Liam Bennett\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "Liam Bennett - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/review/liam-bennett/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Liam Bennett - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/review/liam-bennett/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2024-11-29T06:19:47+00:00",
+      "og_image": [
+        {
+          "width": 999,
+          "height": 1280,
+          "url": "https://scanavenger.com/wp-content/uploads/2024/11/cb17172407fd0037af8a81ff72dabc81-2.jpeg",
+          "type": "image/jpeg"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "1 minute"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/review/liam-bennett/",
+            "url": "https://scanavenger.com/blog/review/liam-bennett/",
+            "name": "Liam Bennett - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://scanavenger.com/blog/review/liam-bennett/#primaryimage"
+            },
+            "image": {
+              "@id": "https://scanavenger.com/blog/review/liam-bennett/#primaryimage"
+            },
+            "thumbnailUrl": "https://scanavenger.com/wp-content/uploads/2024/11/cb17172407fd0037af8a81ff72dabc81-2.jpeg",
+            "datePublished": "2024-11-29T06:19:44+00:00",
+            "dateModified": "2024-11-29T06:19:47+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/review/liam-bennett/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/review/liam-bennett/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://scanavenger.com/blog/review/liam-bennett/#primaryimage",
+            "url": "https://scanavenger.com/wp-content/uploads/2024/11/cb17172407fd0037af8a81ff72dabc81-2.jpeg",
+            "contentUrl": "https://scanavenger.com/wp-content/uploads/2024/11/cb17172407fd0037af8a81ff72dabc81-2.jpeg",
+            "width": 999,
+            "height": 1280
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/review/liam-bennett/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Liam Bennett"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/review/3747",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/review"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/review"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://scanavenger.com/wp-json/wp/v2/media/3748"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=3747"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]

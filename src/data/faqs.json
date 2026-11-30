@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What payment methods does ScanAvenger support?",
+    "answerHtml": "<p>Paypal, Credit Card and Bank transfer.</p>"
+  },
+  {
+    "question": "How much is the shipping fee?",
+    "answerHtml": "<p>Shipping fee is free for any product you purchase from our website ScanAvenger and is delivered to USA / Canada / Singapore / Australia / United Kingdom / European Union.</p>"
+  },
+  {
+    "question": "How long does it take you to ship my order?",
+    "answerHtml": "<p>Usually orders are shipped within 24-48 hours</p>"
+  },
+  {
+    "question": "How long does it take for my order to be delivered?",
+    "answerHtml": "<p>Usually orders are delivered between 2-6 business days after they have been shipped.</p>"
+  },
+  {
+    "question": "How can I track my order?",
+    "answerHtml": "<p>When you place your order you will receive an email with tracking information along with a link where you can check the progress of your shipment.</p>"
+  },
+  {
+    "question": "What shipping carriers do you use?",
+    "answerHtml": "<p>ScanAvenger uses main nation wide carriers like: USPS / UPS / FedEx / DHL. We also use small local carriers for the more remote areas where our clients are located.</p>"
+  },
+  {
+    "question": "Can I change delivery address after I have placed my order?",
+    "answerHtml": "<p>If you contact us within 5 hours since you have placed your order then we can change your delivery address. More than 5 hours means that you would need to contact the shipping company directly and provide them with the current delivery address and tracking number.</p>"
+  },
+  {
+    "question": "How can I extend my scanner warranty?",
+    "answerHtml": "<p>For any scanner purchased from our website, ScanAvenger offers an extra 6 months warranty. All you need to do is email our helpdesk team at <a href=\"mailto:helpdesk@scanavenger.com\">helpdesk@scanavenger.com</a> with your order number and name.</p>"
+  },
+  {
+    "question": "How can I cancel my order after shipping?",
+    "answerHtml": "<p>Orders cannot be canceled once they are shipped. What you can do is apply for a refund once you have received the scanner.</p>"
+  },
+  {
+    "question": "How can I apply for a refund?",
+    "answerHtml": "<p>We provide 90 day money back guarantee for any products purchased on our website. All you need to do is email our helpdesk team at <a href=\"mailto:helpdesk@scanavenger.com\">helpdesk@scanavenger.com</a> with your order number and name.</p>"
+  }
+]

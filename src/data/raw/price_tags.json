@@ -1,0 +1,486 @@
+[
+  {
+    "id": 39,
+    "count": 4,
+    "description": "",
+    "link": "https://scanavenger.com/blog/price-tag/25-40/",
+    "name": "Between 25 - 40",
+    "slug": "25-40",
+    "taxonomy": "price-tag",
+    "parent": 0,
+    "meta": [],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Between 25 - 40 - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/price-tag/25-40/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Between 25 - 40 - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/price-tag/25-40/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/price-tag\\/25-40\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/price-tag\\/25-40\\/\",\"name\":\"Between 25 - 40 - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/price-tag\\/25-40\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/price-tag\\/25-40\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Between 25 - 40\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "Between 25 - 40 - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/price-tag/25-40/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Between 25 - 40 - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/price-tag/25-40/",
+      "og_site_name": "ScanAvenger",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://scanavenger.com/blog/price-tag/25-40/",
+            "url": "https://scanavenger.com/blog/price-tag/25-40/",
+            "name": "Between 25 - 40 - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/price-tag/25-40/#breadcrumb"
+            },
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/price-tag/25-40/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Between 25 - 40"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/price-tag/39",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/price-tag"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/taxonomies/price-tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/product?price-tag=39"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "count": 16,
+    "description": "",
+    "link": "https://scanavenger.com/blog/price-tag/40-75/",
+    "name": "Between 40 - 75",
+    "slug": "40-75",
+    "taxonomy": "price-tag",
+    "parent": 0,
+    "meta": [],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Between 40 - 75 - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/price-tag/40-75/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Between 40 - 75 - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/price-tag/40-75/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/price-tag\\/40-75\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/price-tag\\/40-75\\/\",\"name\":\"Between 40 - 75 - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/price-tag\\/40-75\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/price-tag\\/40-75\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Between 40 - 75\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "Between 40 - 75 - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/price-tag/40-75/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Between 40 - 75 - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/price-tag/40-75/",
+      "og_site_name": "ScanAvenger",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://scanavenger.com/blog/price-tag/40-75/",
+            "url": "https://scanavenger.com/blog/price-tag/40-75/",
+            "name": "Between 40 - 75 - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/price-tag/40-75/#breadcrumb"
+            },
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/price-tag/40-75/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Between 40 - 75"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/price-tag/38",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/price-tag"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/taxonomies/price-tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/product?price-tag=38"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "count": 2,
+    "description": "",
+    "link": "https://scanavenger.com/blog/price-tag/over-75/",
+    "name": "Over 75",
+    "slug": "over-75",
+    "taxonomy": "price-tag",
+    "parent": 0,
+    "meta": [],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Over 75 - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/price-tag/over-75/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Over 75 - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/price-tag/over-75/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/price-tag\\/over-75\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/price-tag\\/over-75\\/\",\"name\":\"Over 75 - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/price-tag\\/over-75\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/price-tag\\/over-75\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Over 75\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "Over 75 - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/price-tag/over-75/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Over 75 - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/price-tag/over-75/",
+      "og_site_name": "ScanAvenger",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://scanavenger.com/blog/price-tag/over-75/",
+            "url": "https://scanavenger.com/blog/price-tag/over-75/",
+            "name": "Over 75 - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/price-tag/over-75/#breadcrumb"
+            },
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/price-tag/over-75/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Over 75"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/price-tag/37",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/price-tag"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/taxonomies/price-tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/product?price-tag=37"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "count": 2,
+    "description": "",
+    "link": "https://scanavenger.com/blog/price-tag/under-10/",
+    "name": "Under 10",
+    "slug": "under-10",
+    "taxonomy": "price-tag",
+    "parent": 0,
+    "meta": [],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Under 10 - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/price-tag/under-10/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Under 10 - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/price-tag/under-10/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/price-tag\\/under-10\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/price-tag\\/under-10\\/\",\"name\":\"Under 10 - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/price-tag\\/under-10\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/price-tag\\/under-10\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Under 10\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "Under 10 - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/price-tag/under-10/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Under 10 - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/price-tag/under-10/",
+      "og_site_name": "ScanAvenger",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://scanavenger.com/blog/price-tag/under-10/",
+            "url": "https://scanavenger.com/blog/price-tag/under-10/",
+            "name": "Under 10 - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/price-tag/under-10/#breadcrumb"
+            },
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/price-tag/under-10/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Under 10"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/price-tag/40",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/price-tag"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/taxonomies/price-tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/product?price-tag=40"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]

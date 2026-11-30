@@ -1,0 +1,499 @@
+/* ScanAvenger Help Center styles (Help Center page and all guides). Change the colors here once, they apply to the whole page. */
+.sa-page {
+  --sa-accent: #1F3A5F;      /* headings, links, highlights */
+  --sa-accent-soft: #EAF1F8; /* callout backgrounds */
+  --sa-text: #333333;
+  --sa-muted: #666666;
+  --sa-line: #DDE3EA;
+}
+.sa-page *, .sa-page *::before, .sa-page *::after { box-sizing: border-box; }
+.sa-page .oxy-rich-text, .sa-page .ct-text-block { overflow-wrap: anywhere; }
+.sa-page > .ct-section-inner-wrap {
+  max-width: 860px;
+  padding-top: var(--sa-top-offset, 80px); /* set automatically by the page script */
+  padding-bottom: 80px;
+}
+
+/* Each content block (div) */
+.sa-page .ct-div-block {
+  width: 100%;
+  align-items: stretch;
+  margin-bottom: 44px;
+}
+
+/* Page title (H1) */
+.sa-page .sa-title {
+  font-size: 42px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: var(--sa-accent);
+  margin: 0 0 28px;
+}
+
+/* Section headings (H2) */
+.sa-page .ct-headline:not(.sa-title) {
+  font-size: 28px;
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--sa-accent);
+  margin: 0 0 18px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--sa-line);
+}
+
+/* Body text */
+.sa-page .ct-text-block,
+.sa-page .oxy-rich-text {
+  width: 100%;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--sa-text);
+  margin-bottom: 16px;
+}
+.sa-page .oxy-rich-text p { margin: 0 0 14px; }
+.sa-page .oxy-rich-text ul,
+.sa-page .oxy-rich-text ol { margin: 12px 0 16px; padding-left: 1.4em; }
+.sa-page .oxy-rich-text ul:first-child,
+.sa-page .oxy-rich-text ol:first-child { margin-top: 0; }
+.sa-page .oxy-rich-text li { margin-bottom: 10px; padding-left: 4px; }
+.sa-page .oxy-rich-text li::marker { color: var(--sa-accent); font-weight: 700; }
+.sa-page .oxy-rich-text h4 {
+  font-size: 20px;
+  line-height: 1.35;
+  font-weight: 700;
+  color: var(--sa-accent);
+  margin: 26px 0 12px;
+}
+.sa-page .oxy-rich-text h4:first-child { margin-top: 0; }
+.sa-page a { color: var(--sa-accent); font-weight: 600; text-decoration: underline; }
+.sa-page a:hover { opacity: 0.8; }
+
+/* "Yes. ScanAvenger scanners work..." answer callout */
+.sa-page .sa-answer {
+  background: var(--sa-accent-soft);
+  border-left: 4px solid var(--sa-accent);
+  border-radius: 6px;
+  padding: 18px 22px;
+  font-size: 18px;
+}
+
+/* "Tap the field first, then scan" callout in the Admin section */
+.sa-page .sa-admin-tip > p:first-child {
+  background: var(--sa-accent-soft);
+  border: 1px solid #9DB7D5;
+  border-radius: 6px;
+  padding: 16px 20px;
+  color: var(--sa-accent);
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* Bluetooth tip */
+.sa-page .sa-tip {
+  color: var(--sa-muted);
+  font-size: 16px;
+}
+
+/* Image and video placeholders (delete these rules once real images are in) */
+.sa-page .sa-placeholder {
+  background: #F2F2F2;
+  border: 2px dashed #B5B5B5;
+  border-radius: 8px;
+  padding: 48px 20px;
+  text-align: center;
+  font-style: italic;
+  color: #777777;
+  margin: 8px 0 24px;
+}
+
+/* Images and video, once added */
+.sa-page .ct-image,
+.sa-page .ct-video {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 8px 0 24px;
+}
+
+/* Need help? box */
+.sa-page .sa-help {
+  background: var(--sa-accent-soft);
+  border-radius: 10px;
+  padding: 32px 28px;
+  text-align: center;
+  margin-bottom: 0;
+}
+.sa-page .sa-help .ct-headline {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 10px;
+}
+.sa-page .sa-help-links p:last-child { font-size: 18px; margin-bottom: 0; }
+.sa-page .sa-help-links a { white-space: nowrap; }
+
+/* Hide the empty code block wrapper */
+.sa-page .sa-styles { display: none; }
+
+/* "In this article" table of contents (filled in automatically by the page script) */
+.sa-page .sa-toc {
+  background: #F5F8FC;
+  border: 1px solid #D5E1EE;
+  border-radius: 10px;
+  padding: 26px 30px 22px;
+}
+.sa-page .sa-toc:empty { display: none; }
+.sa-page .sa-toc-title {
+  font-size: 22px;
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--sa-accent);
+  margin: 0 0 16px;
+  padding: 0 0 16px;
+}
+.sa-page .sa-toc ol {
+  list-style: none;
+  counter-reset: sa-toc;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: repeat(var(--sa-toc-rows, 4), auto); /* rows set by the page script */
+  grid-auto-flow: column; /* fill down the left column first, then the right */
+  column-gap: 40px;
+  row-gap: 12px;
+}
+.sa-page .sa-toc li {
+  counter-increment: sa-toc;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  font-size: 17px;
+  line-height: 28px; /* same as the number circle, so the first line sits centered on it */
+}
+.sa-page .sa-toc li::before {
+  content: counter(sa-toc);
+  flex: 0 0 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--sa-accent);
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 28px;
+  text-align: center;
+}
+.sa-page .sa-toc a {
+  color: var(--sa-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+.sa-page .sa-toc a:hover { text-decoration: underline; opacity: 1; }
+/* Numbered section headings, matching the numbers in "In this article" (numbers added by the page script) */
+.sa-page .ct-headline.sa-numbered {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.sa-page .ct-headline.sa-numbered::before {
+  content: attr(data-sa-num);
+  flex: 0 0 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--sa-accent);
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 36px;
+  text-align: center;
+}
+/* Leave room for the sticky site header when jumping to a section */
+.sa-page .sa-anchor { display: block; height: 0; scroll-margin-top: calc(var(--sa-header-h, 140px) + 20px); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+/* ================= Help Center main page (sa-hub) ================= */
+.sa-page [id] { scroll-margin-top: calc(var(--sa-header-h, 140px) + 20px); }
+
+/* Hero: title, intro, search */
+.sa-page .sa-hub-hero { text-align: center; align-items: center; margin-bottom: 36px; }
+.sa-page .sa-hub-hero .sa-title { margin-bottom: 12px; }
+.sa-page .sa-hub-intro { font-size: 19px; color: var(--sa-muted); max-width: 620px; margin: 0 auto 26px; text-align: center; }
+
+/* Search box (built by the page script inside an empty Div with the class sa-search) */
+.sa-page .sa-search { position: relative; width: 100%; max-width: 640px; margin: 0 auto 18px; }
+.sa-page .sa-search-input {
+  width: 100%;
+  height: 58px;
+  padding: 0 18px 0 52px;
+  font-size: 18px;
+  color: var(--sa-text);
+  background: #FFFFFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' fill='none' stroke='%231F3A5F' stroke-width='2.4' stroke-linecap='round' viewBox='0 0 24 24'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat 18px center;
+  border: 2px solid #C9D6E4;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(31, 58, 95, 0.08);
+  outline: none;
+}
+.sa-page .sa-search-input:focus { border-color: var(--sa-accent); box-shadow: 0 2px 14px rgba(31, 58, 95, 0.16); }
+.sa-page .sa-search-results {
+  position: absolute; left: 0; right: 0; top: 64px; z-index: 20;
+  list-style: none; margin: 0; padding: 6px;
+  background: #FFFFFF; border: 1px solid #D5E1EE; border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(31, 58, 95, 0.16);
+  max-height: 380px; overflow-y: auto; text-align: left;
+}
+.sa-page .sa-search-results[hidden] { display: none; }
+.sa-page .sa-search-results li { margin: 0; }
+.sa-page .sa-search-results a {
+  display: block; padding: 10px 14px; border-radius: 8px;
+  text-decoration: none; font-weight: 600; color: var(--sa-accent);
+}
+.sa-page .sa-search-results a span { display: block; font-size: 13px; font-weight: 400; color: var(--sa-muted); }
+.sa-page .sa-search-results a:hover,
+.sa-page .sa-search-results a.is-active { background: var(--sa-accent-soft); opacity: 1; }
+.sa-page .sa-search-empty { padding: 12px 14px; color: var(--sa-muted); }
+
+/* Popular links under the search box */
+.sa-page .sa-quick { text-align: center; font-size: 15px; color: var(--sa-muted); }
+.sa-page .sa-quick p { margin: 0; }
+.sa-page .sa-quick a {
+  display: inline-block; margin: 6px 4px 0; padding: 5px 14px;
+  background: var(--sa-accent-soft); border-radius: 999px;
+  font-size: 15px; font-weight: 600; text-decoration: none;
+}
+.sa-page .sa-quick a:hover { opacity: 1; background: #DCE7F3; }
+
+/* "No drivers needed" banner */
+.sa-page .sa-nodriver {
+  background: #EAF6EF;
+  border-left: 4px solid #2E8B57;
+  border-radius: 8px;
+  padding: 18px 22px 18px 58px;
+  position: relative;
+  font-size: 17px;
+  color: #1E4D33;
+}
+.sa-page .sa-nodriver::before {
+  content: "\2713";
+  position: absolute; left: 18px; top: 50%; transform: translateY(-50%);
+  width: 26px; height: 26px; line-height: 26px; text-align: center;
+  border-radius: 50%; background: #2E8B57; color: #FFFFFF; font-weight: 700; font-size: 15px;
+}
+.sa-page .sa-nodriver p { margin: 0; }
+.sa-page .sa-nodriver strong { color: #1E4D33; }
+
+/* Category cards */
+.sa-page .sa-cats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+.sa-page .sa-cats > * { margin: 0; }
+.sa-page .sa-card {
+  background: #FFFFFF;
+  border: 1px solid #D5E1EE;
+  border-top: 4px solid var(--sa-accent);
+  border-radius: 12px;
+  padding: 22px 24px 18px;
+  transition: box-shadow 0.15s ease;
+}
+.sa-page .sa-card:hover { box-shadow: 0 8px 24px rgba(31, 58, 95, 0.12); }
+.sa-page .sa-card h2 { font-size: 22px; line-height: 1.3; font-weight: 700; color: var(--sa-accent); margin: 0 0 6px; }
+.sa-page .sa-card > p { font-size: 15px; color: var(--sa-muted); margin: 0 0 12px; }
+.sa-page .sa-card ul.sa-guides { list-style: none; margin: 0; padding: 0; }
+.sa-page .sa-card ul.sa-guides li { margin: 0; padding: 7px 0; border-top: 1px solid #EEF2F6; }
+.sa-page .sa-card ul.sa-guides li::marker { content: none; }
+.sa-page .sa-card ul.sa-guides a { text-decoration: none; font-weight: 600; font-size: 16px; }
+.sa-page .sa-card ul.sa-guides a::after { content: " \203A"; }
+.sa-page .sa-card ul.sa-guides a:hover { text-decoration: underline; opacity: 1; }
+/* Guides not published yet: delete class="sa-soon" from the link when the guide goes live */
+.sa-page .sa-card ul.sa-guides a.sa-soon { color: var(--sa-muted); font-weight: 500; pointer-events: none; }
+.sa-page .sa-card ul.sa-guides a.sa-soon::after {
+  content: "Coming soon"; margin-left: 8px; padding: 2px 8px;
+  font-size: 12px; font-weight: 600; color: var(--sa-muted);
+  background: #F1F3F6; border-radius: 999px;
+  white-space: nowrap; display: inline-block;
+}
+
+/* Category cards built from Oxygen elements (Heading, Text, and one Link Text per guide). */
+.sa-page .sa-card .ct-headline.sa-card-title { font-size: 22px; line-height: 1.3; font-weight: 700; color: var(--sa-accent); margin: 0 0 6px; padding-bottom: 0; border-bottom: none; }
+.sa-page .sa-card .ct-text-block.sa-card-desc { font-size: 15px; line-height: 1.6; color: var(--sa-muted); margin: 0 0 12px; }
+.sa-page .sa-card .ct-div-block.sa-guides { margin: 0; }
+.sa-page .sa-card > .sa-anchor { scroll-margin-top: calc(var(--sa-header-h, 148px) + 46px); }
+.sa-page .sa-card .sa-guides > a { display: block; margin: 0; padding: 7px 0; border-top: 1px solid #EEF2F6; text-decoration: none; font-weight: 600; font-size: 16px; line-height: 1.5; color: var(--sa-accent); }
+.sa-page .sa-card .sa-guides > a::after { content: " \203A"; }
+.sa-page .sa-card .sa-guides > a:hover { text-decoration: underline; opacity: 1; }
+.sa-page .sa-card .sa-guides > a.sa-soon { color: var(--sa-muted); font-weight: 500; pointer-events: none; }
+.sa-page .sa-card .sa-guides > a.sa-soon::after {
+  content: "Coming soon"; margin-left: 8px; padding: 2px 8px;
+  font-size: 12px; font-weight: 600; color: var(--sa-muted);
+  background: #F1F3F6; border-radius: 999px;
+  white-space: nowrap; display: inline-block;
+}
+
+/* "New to your scanner?" vertical block (matching live heading underline width) */
+.sa-page .sa-new-scanner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.sa-page .sa-new-scanner .oxy-rich-text {
+  margin-bottom: 0;
+}
+
+/* Two-column sections: text on one side, video or photo on the other */
+.sa-page .sa-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+.sa-page .sa-split > * { margin: 0; }
+.sa-page .sa-split > .ct-div-block { margin-bottom: 0; }
+.sa-page .sa-split > .ct-image { margin: 0; }
+.sa-page .sa-split .sa-placeholder { margin: 0; }
+.sa-page .sa-split .oxy-rich-text { margin-bottom: 0; }
+
+/* Resource links */
+.sa-page .oxy-rich-text ul.sa-links,
+.sa-page ul.sa-links { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.sa-page .oxy-rich-text ul.sa-links li,
+.sa-page ul.sa-links li { margin: 0; padding: 0; }
+.sa-page ul.sa-links li::marker { content: none; }
+.sa-page ul.sa-links a {
+  display: block; padding: 14px 18px;
+  border: 1px solid #D5E1EE; border-radius: 10px; background: #F5F8FC;
+  text-decoration: none;
+  color: var(--sa-accent);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.sa-page ul.sa-links a span { display: block; font-size: 14px; font-weight: 400; color: var(--sa-muted); }
+.sa-page ul.sa-links a:hover { background: var(--sa-accent-soft); opacity: 1; }
+
+/* Exact top breathing space below fixed header on Help Center Hub */
+.sa-page.sa-hub > .ct-section-inner-wrap {
+  padding-top: 40px;
+}
+.sa-page.sa-hub .sa-nodriver {
+  margin-bottom: 0;
+}
+.sa-page.sa-hub .sa-help .oxy-rich-text {
+  margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+  .sa-page .sa-hub-intro { font-size: 17px; }
+  .sa-page .sa-cats, .sa-page .sa-split, .sa-page .oxy-rich-text ul.sa-links, .sa-page ul.sa-links { grid-template-columns: 1fr; }
+  .sa-page .sa-search-input { height: 52px; font-size: 16px; }
+  .sa-page .sa-search-results { top: 58px; }
+}
+
+/* ================= Guides: breadcrumb, barcodes, related guides ================= */
+.sa-page.ct-section {
+  width: 100%;
+  background: #ffffff;
+}
+.sa-page > .ct-section-inner-wrap {
+  margin-left: auto;
+  margin-right: auto;
+  padding-top: 64px;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-bottom: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.sa-page .oxygen-vsb-responsive-video-wrapper {
+  position: relative;
+  width: 100%;
+  height: 0;
+  padding-bottom: 56.25%;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #000000;
+}
+.sa-page .oxygen-vsb-responsive-video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+  border: 0;
+}
+.sa-page .ct-video {
+  width: 100%;
+}
+.sa-page .sa-breadcrumb { display: block; font-size: 15px; color: var(--sa-muted); margin-bottom: 10px; }
+.sa-page .sa-breadcrumb p { margin: 0; }
+.sa-page .sa-breadcrumb a { color: var(--sa-accent); font-weight: 600; text-decoration: none; }
+.sa-page .sa-breadcrumb a:hover { text-decoration: underline; opacity: 1; }
+/* Scannable barcodes inside guide steps */
+.sa-page .oxy-rich-text img.sa-barcode-img {
+  display: block;
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  margin: 10px 0 4px;
+  padding: 10px 6px;
+  background: #FFFFFF;
+  border: 1px solid #D5E1EE;
+  border-radius: 8px;
+}
+.sa-page .oxy-rich-text .sa-barcode-label { display: block; font-size: 14px; font-weight: 700; color: var(--sa-accent); margin: 0 0 14px; }
+.sa-page .sa-related .ct-headline { border-bottom: none; padding-bottom: 0; }
+
+/* Phones */
+@media (max-width: 767px) {
+  .sa-page > .ct-section-inner-wrap { padding-top: 28px; padding-left: 20px; padding-right: 20px; padding-bottom: 56px; }
+  .sa-page .sa-title { font-size: 30px; }
+  .sa-page .ct-headline:not(.sa-title) { font-size: 23px; }
+  .sa-page .ct-text-block, .sa-page .oxy-rich-text { font-size: 16px; }
+  .sa-page .ct-div-block { margin-bottom: 34px; }
+  .sa-page .sa-help { padding: 24px 18px; }
+  .sa-page .sa-toc { padding: 20px 18px 14px; }
+  .sa-page .sa-toc-title { font-size: 20px; }
+  .sa-page .sa-toc ol { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; }
+  .sa-page .sa-toc li { font-size: 16px; line-height: 26px; }
+  .sa-page .sa-toc li::before { flex-basis: 26px; height: 26px; line-height: 26px; font-size: 13px; }
+  .sa-page .ct-headline.sa-numbered { gap: 12px; }
+  .sa-page .ct-headline.sa-numbered::before { flex-basis: 30px; height: 30px; line-height: 30px; font-size: 15px; }
+}
+
+/* ScanAvenger Help Center: "In this article" box auto-sizing (#ct_code_block_css_33) */
+.sa-page .ct-div-block.sa-toc { padding-bottom: 26px; }
+@media (min-width: 1024px) {
+  .sa-page .ct-div-block.sa-toc {
+    width: max-content;
+    min-width: 100%;
+    max-width: calc(100vw - 48px);
+    margin-left: 50%;
+    margin-right: 0;
+    transform: translateX(-50%);
+    padding: 28px 40px;
+  }
+  .sa-page .ct-div-block.sa-toc ol { column-gap: 56px; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .sa-page .ct-div-block.sa-toc ol { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; }
+}
+@media (max-width: 767px) {
+  .sa-page .ct-div-block.sa-toc { padding-bottom: 20px; }
+}
+
+/* Live date and time code card (#ct_code_block_css_17) */
+.sa-page .sa-timecode {
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  background: #FFFFFF; border: 2px solid #D5E1EE; border-radius: 12px;
+  padding: 24px 16px 18px; margin: 6px 0 8px; text-align: center;
+}
+.sa-page .sa-timecode-now { margin: 0 0 6px; font-size: 17px; color: var(--sa-text); }
+.sa-page .sa-timecode-now strong { color: var(--sa-accent); }
+.sa-page .sa-timecode-label { font-size: 14px; font-weight: 700; color: var(--sa-accent); margin-top: 8px; }
+.sa-page .sa-timecode #barcode { display: block; max-width: 100%; height: auto; }
+.sa-page .sa-timecode #qrcode { width: 180px; height: 180px; padding: 10px; background: #FFFFFF; }
+.sa-page .sa-timecode #qrcode img, .sa-page .sa-timecode #qrcode canvas { display: block; width: 160px !important; height: 160px !important; }
+.sa-page .sa-timecode-raw { font-family: Menlo, Consolas, monospace; font-size: 13px; color: var(--sa-muted); overflow-wrap: anywhere; }

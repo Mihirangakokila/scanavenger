@@ -1,0 +1,966 @@
+p.price:not(:has(ins)) .list-price {
+    display: none;
+}
+
+.wsf-form input[type=date].wsf-field:hover:enabled:not(:focus), .wsf-form input[type=datetime-local].wsf-field:hover:enabled:not(:focus), .wsf-form input[type=file].wsf-field:hover:enabled:not(:focus), .wsf-form input[type=month].wsf-field:hover:enabled:not(:focus), .wsf-form input[type=password].wsf-field:hover:enabled:not(:focus), .wsf-form input[type=search].wsf-field:hover:enabled:not(:focus), .wsf-form input[type=time].wsf-field:hover:enabled:not(:focus), .wsf-form input[type=week].wsf-field:hover:enabled:not(:focus), .wsf-form input[type=email].wsf-field:hover:enabled:not(:focus), .wsf-form input[type=number].wsf-field:hover:enabled:not(:focus), .wsf-form input[type=tel].wsf-field:hover:enabled:not(:focus), .wsf-form input[type=text].wsf-field:hover:enabled:not(:focus), .wsf-form input[type=url].wsf-field:hover:enabled:not(:focus), .wsf-form select.wsf-field:hover:enabled:not(:focus), .wsf-form textarea.wsf-field:hover:enabled:not(:focus) {
+    color: black!important;
+}
+/* Newsletter*/
+.newsletter-form input[type="email"] {
+    height: 54px!important;
+    padding: 15px!important;
+    border: none!important;
+    border-radius: 100px!important;
+    background-color: #F5F5F5!important;
+}
+
+.newsletter-form div[data-type="submit"] {
+    position: absolute;
+    right: 18px;
+    top: 0px;
+    bottom: 0px;
+    height: 54px;
+    background-image: url('https://scanavenger.com/wp-content/uploads/2024/04/Vector.svg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 24px;
+}
+.newsletter-form div[data-type="submit"] button {
+    font-size: 0px!important;
+    background-color: transparent!important;
+    border : none!important;
+    height: 54px;
+}
+.newsletter-form .wsf-field-wrapper {
+    margin: 0px!important;
+}
+
+.new-cart-table a.remove {
+  font-size : 0px!important;
+}
+
+.new-cart-table a.remove img.remove-icon {
+    width: 20px!important;
+    height: 20px!important;
+    min-height: 20px!important;
+    min-width: 20px!important;
+    border: none!important;
+}
+
+.new-cart-table td.product-remove {
+    display: flex;
+    margin-top: auto;
+    margin-bottom: auto;
+        padding-left: 0px!important;
+    padding-right: 40px!important;
+}
+
+.new-cart-table thead tr {
+    display: none;
+}
+
+.new-cart-table td.product-thumbnail img {
+    min-width: 96px!important;
+    min-height: 96px!important;
+}
+
+.new-cart-table table tr {
+    border-top: 0px!important;
+}
+
+.new-cart-table tbody {
+        display: flex;
+    flex-direction: column;
+}
+
+.new-cart-table .woocommerce-cart-form__cart-item {
+    display: flex;
+    justify-content: space-between;
+}
+
+td.product-price {
+    margin-left: auto;
+}
+
+.new-cart-table .shop_table_responsive tbody tr:is(:not(.cart_item)) {
+    display: none;
+}
+
+
+#div_block-45-3088 .oxy-ou-addtocart div.atc-product form.cart{
+    flex-wrap: unset!important;
+}
+
+@media (min-width: 1064px) {
+    .oxy-dynamic-list :is([data-id="text_block-53-3088"], #incspec) {
+        max-width: 156px;
+    }
+}
+
+
+
+
+
+/* Our Story CSS Begin */
+
+  @media (min-width: 768px) {
+      .ourstory-timeline-repeater .ourstory-timeline-card:nth-of-type(even) .oxy-content-timeline_inner {
+        flex-direction: row-reverse;
+    }
+
+    .ourstory-timeline-repeater .ourstory-timeline-card:nth-of-type(even) .oxy-content-timeline_inner .oxy-content-timeline_content-inner{
+      display: flex;
+      justify-content: flex-end;
+    }
+  }
+
+@media (max-width: 767px) {
+    /* .oxy-content-timeline_inner {
+        display: flex;
+        flex-direction: column-reverse!important;
+    } */
+
+    .timeline-main-card {
+        max-width: 100%;
+        background-color: #fdfdfd;
+    }
+}
+
+   .content-timeline-row .oxy-content-timeline_marker-inner {
+    box-shadow: 0px 4px 25px rgba(6, 2, 193, 0.2)!important;
+    }  
+
+  .oxy-content-timeline_line {
+    box-shadow: 0px 4px 25px rgba(6, 2, 193, 0.2)!important;
+}
+
+/* .our-story-background {
+    background-image: linear-gradient(0deg, rgba(6, 2, 193, 0.3), #0602C1 100%), 
+        url(https://scanavenger.com/jp/wp-content/uploads/2024/10/Rectangle-42038.png)!important;
+    opacity: 0.4;
+} */
+
+/* .our-story-background {
+    position: relative;
+    background-image: url(https://scanavenger.com/jp/wp-content/uploads/2024/10/Rectangle-42038.png)!important;
+    background-size: cover;
+    background-position: center;
+}
+
+.our-story-background::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(0deg, rgba(6, 2, 193, 0.3), #0602C1 100%);
+    opacity: 0.4; 
+    z-index: 1;
+} */
+
+.our-story-background {
+    position: relative;
+    background-image: url(https://scanavenger.com/jp/wp-content/uploads/2024/10/Rectangle-42038.png)!important;
+    background-size: cover;
+    background-position: center;
+    z-index: 0; /* Base layer */
+}
+
+.our-story-background::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(0deg, rgba(6, 2, 193, 0.3), #0602C1 100%);
+    opacity: 0.4; /* Adjusts the overlay opacity */
+    z-index: 1; /* Layer above the base background */
+}
+
+.our-story-background::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url(https://scanavenger.com/jp/wp-content/uploads/2024/11/radial-relative-two.png); /* New topmost image */
+    background-size: cover;
+    background-position: center;
+    opacity: 0.8; /* Adjusts the overlay opacity */
+    z-index: 2; /* Top layer */
+}
+
+.scan-logo-header {
+   z-index: 1;
+}
+
+
+/* .our-story-background > * {
+    position: relative!important;
+    z-index: 2;
+} */
+
+/* .our-story-gradient {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: radial-gradient(ellipse at center, rgba(6, 2, 193, 1) 0%, rgba(6, 2, 193, 0) 100%) !important;
+} */
+
+/* End of Our Story CSS */
+
+
+
+
+
+/* Cart Newest Styles*/
+.product-info {
+  display : flex;
+  flex-direction : row;
+  width : 55%;
+  gap: 20px;
+}
+  .product-price-info {
+    display: flex;
+    flex-direction : row;
+    width : 45%;
+    justify-content : space-between;
+  }
+
+.product-price-info td {
+  padding : 0px!important;
+  margin : 0px!important;
+  width : 33.33%;
+}
+
+  .product-subtotal {
+    justify-content : flex-end;
+  }
+
+@media (max-width: 992px) {
+    .product-info,
+    .product-price-info{
+        width: 100%;
+        flex-direction: column;
+    }
+    .new-cart-table td.product-subtotal {
+        display: none!important;
+    }
+    .new-cart-table .woocommerce-cart-form__cart-item {
+        flex-direction: column!important;
+    }
+    .product-cart-info-wrapper {
+        display: flex;
+        gap : 24px;
+    }
+    .details-wrapper {
+        display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    }
+    td.product-price {
+        padding-left: 0px!important;
+        margin-left: 0px!important;
+    }
+
+    .product-price-info-wrapper {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 12px;
+    }
+    td.product-quantity input {
+        font-size: 20px!important;
+        font-weight: 600;
+    }
+    td.product-quantity {
+        padding-left: 0px!important;
+    }
+    td.product-name > a {
+        font-size: 20px!important;
+        color : #121212!important;
+    }
+    td.product-name {
+        padding-left: 0px!important;
+    }
+}
+
+@media (max-width: 768px){
+    td.product-thumbnail {
+        display: block!important;
+    }
+    .details-wrapper td:before,
+    .product-price-info-wrapper td:before,
+    .product-cart-info-wrapper td:before {
+        display: none;
+    }
+    td.product-price,
+    td.product-name {
+        padding-left: 0px!important;
+    }
+    #-ou_coupon_form-63-3088{
+        flex-direction: column;
+        display: flex;
+    }
+}
+
+.new-cart-summary .cart-subtotal {
+    order: 1;
+}
+
+.new-cart-summary .order-total {
+    display: none;
+}
+.new-cart-summary .rp_wcdpd_promotion_total_saved_label {
+        font-size: 16px;
+    color: #86859B;
+}
+
+
+
+/* Coupon Form */
+
+#-ou_coupon_form-63-3088{
+        align-items: center;
+        padding: 40px 0px;
+        border-top: 1px solid #EDEDED;
+        border-bottom: 1px solid #EDEDED;
+}
+@media (max-width: 1320px) {
+
+    #-ou_coupon_form-63-3088{
+        flex-direction: column;
+        display: flex;
+    }
+}
+
+@media (max-width: 991px) {
+
+    #-ou_coupon_form-63-3088{
+        flex-direction: row;
+        display: flex;
+    }
+}
+
+@media (max-width: 768px) {
+
+    #-ou_coupon_form-63-3088{
+        flex-direction: column;
+        display: flex;
+    }
+}
+
+
+#-ou_cart_totals-62-3088 .wc-proceed-to-checkout a.checkout-button {
+    justify-content: flex-start;
+    position: relative;
+}
+
+#-ou_cart_totals-62-3088 .wc-proceed-to-checkout a.checkout-button::after{
+    content: '';
+    background-image: url('https://scanavenger.com/wp-content/uploads/2024/03/Shape-5-2.svg') ;
+    width: 10px;
+    height: 8px;
+    position: absolute;
+    top: 0;
+    right: 24px;
+    bottom: 0;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.new-cart-summary .ou-input-field {
+    justify-content: flex-start;
+    display: flex;
+    position: relative;
+}
+
+.new-cart-summary .ou-input-field input:focus {
+    border: 1px solid #86859b!important;
+}
+
+.new-cart-summary .ou-input-field::before {
+    content: '';
+    background-image: url('https://scanavenger.com/wp-content/uploads/2024/03/Shape-6-2.svg') ;
+    width: 18px;
+    height: 18px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.new-cart-summary .woocommerce-shipping-totals th {
+    font-size: 20px!important;
+    font-weight: 600!important;
+}
+
+.new-cart-summary .cart-subtotal .woocommerce-Price-amount {
+    font-size: 20px!important;
+    font-weight: 600!important;
+    color: #212121!important;
+}
+
+.new-cart-table .product-name {
+    padding-left: 8px!important;
+}
+
+.new-cart-table .product-subtotal,
+.new-cart-table .product-quantity {
+    padding-right: 0px!important;
+}
+
+.new-cart-table td.product-thumbnail img {
+    border-color: #EDEDED!important;
+}
+
+.new-cart-table .woocommerce-cart-form__cart-item td {
+        display: flex;
+    align-content: center;
+    flex-wrap: wrap;
+}
+
+.new-cart-table .product-price > span {
+    display: flex;
+    flex-direction: column;
+}
+ .new-cart-table .product-price span del span bdi {
+     font-size: 12px!important;
+     color: #B7BACE!important;
+ }
+
+  .new-cart-table .product-price span del span ins {
+     font-size: 20px!important;
+     color: #212121!important;
+ }
+
+  .new-cart-table .woocommerce-Price-amount {
+     font-size: 20px!important;
+     font-weight: 600!important;
+ }
+
+ .new-cart-table td.product-name {
+     font-size: 16px!important;
+ }
+
+ /*Upsells */
+ #_dynamic_list-49-3088 a.add_to_cart_button {
+    justify-content: center!important;
+}
+.upsells-cart-btn span.ouatc-qty-chng {
+    height: 22px!important;
+}
+
+ /* New Checkout */
+
+ .ou-checkout-form .woocommerce-billing-fields > h3 {
+     display: none;
+ }
+
+ .ou-checkout-form .form-row {
+    border: 1px solid #B7BACE!important;
+    border-radius: 8px!important;
+    padding: 5px 16px!important;
+    margin-bottom: 24px!important;
+ }
+
+  .ou-checkout-form p.form-row label {
+      color: #86859B!important;
+      margin: 0px!important;
+  }
+
+  .ou-checkout-form .woocommerce-input-wrapper > input,
+  .ou-checkout-form .select2-selection__rendered,
+  .ou-checkout-form .woocommerce-input-wrapper > textarea {
+      padding: 0px!important;
+      font-size: 20px!important;
+      font-weight: 600!important;
+  }
+
+  .ou-checkout-form .select2-selection {
+      padding: 0px!important;
+  }
+
+  .ou-checkout-form .select2-selection:focus {
+      border: none!important;
+  }
+
+  .ou-checkout-form span.select2-container--focus {
+      box-shadow: none!important;
+  }
+
+.ou-checkout-form .select2-container--default .select2-selection--single .select2-selection__arrow {
+    background-image: url('https://scanavenger.com/wp-content/uploads/2024/04/Chevron-Up-Down.svg')!important;
+    background-size: 24px !important;
+    background-position: 4px 0px!important;
+}
+
+.ou-checkout-form .woocommerce-additional-fields {
+    padding-top: 24px!important;
+    border-top: 2px solid #EDEDED;
+}
+
+
+.ou-checkout-form #ship-to-different-address span {
+    font-size: 16px!important;
+    color: #212121!important;
+}
+
+.ou-checkout-form input[type="checkbox"] {
+    width: 1.8rem !important;
+    height: 1.8rem !important;
+    border: 2px solid blue;
+    border-radius: 3px;
+    appearance : unset!important;
+}
+
+.ou-checkout-form input[type="checkbox"]:checked {
+    background-image: url('https://scanavenger.com/wp-content/uploads/2024/04/Vector.svg')!important;
+    background-size: 15px !important;
+    background-position: center!important;
+    background-repeat: no-repeat;
+}
+
+.woocommerce-shipping-fields:has(.shipping_address[style]) #ship-to-different-address {
+    margin-bottom: 24px!important;
+}
+
+.new-order-summary .cart-item .product-img {
+    display: none;
+}
+
+.new-order-summary #wc_checkout_add_ons {
+    padding-bottom: 24px;
+    margin-bottom: 24px;
+    border-bottom: 2px solid #EDEDED;
+}
+
+.new-order-summary #wc_checkout_add_ons > p:first-of-type {
+    margin-bottom: 30px!important;
+}
+
+/* .new-order-summary #wc_checkout_add_ons input[type="checkbox"] {
+    width: 1.8rem !important;
+    height: 1.8rem !important;
+    border: 2px solid blue;
+    border-radius: 3px;
+    
+} */
+
+/* .new-order-summary #wc_checkout_add_ons input[type="checkbox"] {
+    width: 1.8rem !important;
+    height: 1.8rem !important;
+    border: 2px solid blue;
+    border-radius: 3px;
+    appearance: unset;
+
+}
+/* @supports (-webkit-touch-callout: none) { */
+    /* .new-order-summary #wc_checkout_add_ons input[type="checkbox"] {
+        appearance: auto!important;
+            -webkit-appearance :auto!important;
+    }
+} */ 
+
+.new-order-summary #wc_checkout_add_ons input[type="checkbox"] {
+    width: 1.8rem !important;
+    height: 1.8rem !important;
+    border: 2px solid blue !important; /* Ensure the border is visible */
+    border-radius: 3px !important; /* Rounded corners */
+    appearance: none; /* For Chrome and modern browsers */
+    -webkit-appearance: none; /* For Safari and WebKit-based browsers */
+    display: inline-block; /* Ensures it renders as a block for styling */
+    background-color: white; /* Default background */
+    position: relative;
+    cursor: pointer;
+}
+
+/* Add a checkmark or styling when the checkbox is checked */
+.new-order-summary #wc_checkout_add_ons input[type="checkbox"]:checked::before {
+    content: ''; /* Add checkmark or custom styling */
+    display: block;
+    width: 1rem;
+    height: 1rem;
+    background-color: blue; /* Checkmark color */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 2px; /* Optional: to make the checkmark rounded */
+}
+
+/* Safari-specific fix */
+@supports (-webkit-appearance: checkbox) {
+    .new-order-summary #wc_checkout_add_ons input[type="checkbox"] {
+        -webkit-appearance: none; /* Disable default Safari checkbox style */
+    }
+}
+
+
+
+
+
+.new-order-summary #wc_checkout_add_ons input[type="checkbox"]:checked {
+    background-image: url('https://scanavenger.com/wp-content/uploads/2024/04/Vector-1.svg')!important;
+    background-size: 15px !important;
+    background-position: center!important;
+    background-repeat: no-repeat;
+}
+.new-order-summary .description {
+    font-size: 16px;
+    color: #86859B;
+    margin-left: 28px;
+}
+
+.new-order-summary label.checkbox {
+    font-weight: 600!important;
+}
+
+.new-order-summary .product-total {
+    text-align: right;
+}
+
+.new-order-summary .cart-item .title {
+    font-size: 16px!important;
+}
+
+.new-order-summary .cart-item .woocommerce-Price-amount.amount,
+.new-order-summary .woocommerce-checkout-review-order-table tfoot th{
+    font-weight: 400!important;
+    color: #86859B!important;
+    font-size: 16px!important;
+}
+
+.new-order-summary tfoot tr td:last-of-type,
+.new-order-summary tfoot tr.total th:last-of-type {
+    text-align: right;
+    position: relative;
+}
+
+.new-order-summary table tr td,
+.new-order-summary .woocommerce-shipping-totals th,
+.new-order-summary .order-total th {
+    position: relative;
+}
+
+.new-order-summary tbody tr td:first-of-type,
+.new-order-summary .rp_wcdpd_promotion_total_saved_table_row th {
+    position: relative;
+    font-weight: 400!important;
+    color: #86859B!important;
+}
+.new-order-summary tbody tr td:first-of-type:before,
+.new-order-summary .rp_wcdpd_promotion_total_saved_table_row th:before,
+.new-order-summary .woocommerce-shipping-totals th:before,
+.new-order-summary .order-total th:before {
+    content: '';
+    position: absolute;
+    width: 45%;
+    height: 1px;
+    background-color: #EDEDED;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    margin-bottom: auto;
+    margin-top: auto;
+} 
+
+.new-order-summary tbody tr td:first-of-type {
+    width: 100%;
+}
+
+.new-order-summary .woocommerce-shipping-totals th:before,
+.new-order-summary .order-total th:before {
+    width: 75%;
+}
+
+.woocommerce-checkout-review-order-table tr>td:last-of-type {
+    width: 20% !important;
+}
+
+.new-order-summary tfoot tr.total .woocommerce-Price-amount.amount {
+    font-size: 20px!important;
+    color: #212121!important;
+}
+
+.new-order-summary .cart-subtotal {
+    display: none   ;
+}
+
+.new-order-summary .woocommerce-checkout-review-order > table > thead {
+    display: none;
+}
+
+.new-order-summary .woocommerce-checkout-review-order > table > tbody td,
+.new-order-summary .woocommerce-checkout-review-order > table > tfoot th,
+.new-order-summary .woocommerce-checkout-review-order > table > tfoot td {
+    padding: 0px!important;
+}
+
+.new-order-summary .woocommerce-checkout-review-order > table > tbody td {
+    flex-direction: row;
+    justify-content: flex-start;
+}
+
+/*.new-order-summary .woocommerce-shipping-totals.shipping {
+    display: none;
+}*/
+
+
+.new-order-summary .rp_wcdpd_promotion_total_saved_table_row {
+    margin-bottom: 8px!important;
+}
+
+.new-order-summary .order-total th {
+    font-size: 20px!important;
+    font-weight: 600!important;
+}
+
+#payment > ul > li > label {
+    font-size: 32px!important;
+    font-weight: 600!important;
+}
+
+.woocommerce-checkout #payment div.payment_box {
+    padding: 0px!important;
+}
+
+.new-payment #stripe-payment-data fieldset:last-of-type {
+    padding: 0px !important;
+    margin-top: 8px;
+    border: none;
+}
+.new-payment #stripe-payment-data fieldset:last-of-type p {
+    display: flex;
+}
+/*.new-payment #payment label {
+    font-size: 16px!important;
+}*/
+
+.new-payment #wc-stripe-new-payment-method[type="checkbox"] {
+    width: 1.8rem !important;
+    height: 1.8rem !important;
+    border: 2px solid blue;
+    border-radius: 3px;
+    appearance : unset!important;
+}
+.new-payment #wc-stripe-new-payment-method[type="checkbox"]:checked {
+    background-image: url('https://scanavenger.com/wp-content/uploads/2024/04/Vector.svg')!important;
+    background-size: 15px !important;
+    background-position: center!important;
+    background-repeat: no-repeat;
+}
+
+.new-payment #place_order {
+    align-items: center;
+    gap: 5px;
+}
+
+.new-payment .separator {
+    font-size: 45px;
+    font-weight: 800;
+    line-height: 1;
+    margin-top: -18px;
+}
+
+.rp_wcdpd_promotion_total_saved_table_row  {
+    border-bottom: none!important;
+}
+
+.woocommerce input[type="text"]:focus {
+    border: none;
+    box-shadow: none!important;
+}
+
+.woocommerce-checkout #payment ul.payment_methods li img {
+    margin: -2px 0 0 .3em!important;
+}
+
+.new-card--product .price {
+    gap: 8px;
+}
+
+
+#-ou_billing_form_wrap-28-3090 form.woocommerce-checkout .form-row .input-text {
+    border-radius: 0px!important;
+}
+
+td.product-name {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+td.product-name .variation {
+    border : none!important;
+}
+
+.woocommerce-checkout input:focus {
+    box-shadow: none!important;
+}
+
+
+/*Bulk order table styles*/
+@media (max-width: 768px) {
+.rp_wcdpd_pricing_table tbody {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.rp_wcdpd_pricing_table tbody tr {
+    display: flex;
+    flex-direction: column;
+}
+
+.rp_wcdpd_pricing_table td{
+    height: 39.95px;
+}
+}
+
+.wpsr-total-rating {
+    margin-right: 10px;
+}
+
+.woocommerce-checkout #shipping_method > li:not(:has(input[checked="checked"])),
+.woocommerce-checkout #shipping_method > li > input:not(:has(input[checked="checked"]))  {
+    display: none;
+} 
+
+
+.wpsr-business-info .wpsr-business-info-left .wpsr-business-info-logo{
+    display: none!important;
+}
+
+
+
+.wc-pao-addon-description::after {
+    content: "";
+    display: block;
+    margin-top: 10px; /* Adjust spacing as needed */
+    background-image: url('https://scanavenger.com/wp-content/uploads/2025/01/Group-1000005940.png');
+    background-size: contain; /* Ensures the image is fully visible */
+    background-repeat: no-repeat;
+    width: 116px; /* Adjust width as needed */
+    height: 35px; /* Adjust height as needed */
+}
+
+.oxy-back-to-top_inner{
+    margin-right: 46px;
+}
+
+
+@media (max-width: 991px) {
+    #-slide-menu-90-39 .oxy-slide-menu_list .sub-menu .menu-item a {
+        text-align: end;
+    }
+}
+
+
+.wpsr-business-info .wpsr-business-info-right a.wpsr-write-review{
+    display: none!important;
+}
+
+
+
+.wpsr-reviewer-name-url {
+    pointer-events: none; /* Disables click events */
+    
+}
+
+
+
+/* new cart styles by Siththa */
+
+.oxy-ou-coupon-form .woocommerce-error{
+    background-color: red!important;
+    color: white!important;
+}
+
+.wpsr-fixed-height .wpsr-business-info {
+    display: none;
+
+}
+
+
+.oumc-cart-items ul.product_list_widget li dl{
+        padding-left: 0px!important;
+        display: flex!important;
+        gap: 0px!important;
+        border: none!important;
+        
+    }
+
+
+.oumc-cart-items .product_list_widget .mini_cart_item .variation dd{
+    padding: 0px!important;
+}
+
+
+/* checkout styles  */
+.new-order-summary .woocommerce-checkout-review-order > table > tbody td{
+
+    flex-direction: column;
+
+}
+
+
+.new-order-summary .woocommerce-checkout-review-order > table > tbody td .variation
+{
+
+    margin-top: 0px!important;
+
+}
+
+.woocommerce td.product-name dl.variation:last-child{
+    margin-bottom: 10px!important;
+}
+
+
+/* #menu-item-3095{
+
+    width: 500px!important;
+
+} */
+
+
+#-ou_place_payment-48-3090 #payment .payment_methods li input{
+    margin-top: 28px!important;
+}
+
+
+
+.training-card-wrapper:hover .training-card{
+    background-color: red!important;
+}
+
+.training-card:hover .training-card-image{
+    display: none!important;
+}
+
+#div_block-358-39,
+#div_block-374-39{
+    background: #0703fc;
+}
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,134 @@
+[
+  {
+    "id": 82,
+    "name": "Accessories",
+    "slug": "accessories",
+    "description": "",
+    "parent": 0,
+    "count": 5,
+    "image": null,
+    "review_count": 0,
+    "permalink": "https://scanavenger.com/barcode-scanners/accessories/"
+  },
+  {
+    "id": 69,
+    "name": "Barcode Scanners For Warehouses",
+    "slug": "barcode-scanners-for-warehouses",
+    "description": "",
+    "parent": 0,
+    "count": 13,
+    "image": null,
+    "review_count": 0,
+    "permalink": "https://scanavenger.com/barcode-scanners/barcode-scanners-for-warehouses/"
+  },
+  {
+    "id": 66,
+    "name": "Bluetooth Barcode Scanners for iPads",
+    "slug": "bluetooth-barcode-scanners-for-ipads",
+    "description": "",
+    "parent": 0,
+    "count": 13,
+    "image": null,
+    "review_count": 0,
+    "permalink": "https://scanavenger.com/barcode-scanners/bluetooth-barcode-scanners-for-ipads/"
+  },
+  {
+    "id": 67,
+    "name": "Long Range Bluetooth Barcode Scanners",
+    "slug": "long-range-barcode-scanners",
+    "description": "",
+    "parent": 0,
+    "count": 12,
+    "image": null,
+    "review_count": 0,
+    "permalink": "https://scanavenger.com/barcode-scanners/long-range-barcode-scanners/"
+  },
+  {
+    "id": 81,
+    "name": "Open Box",
+    "slug": "open-box",
+    "description": "",
+    "parent": 0,
+    "count": 9,
+    "image": null,
+    "review_count": 0,
+    "permalink": "https://scanavenger.com/barcode-scanners/open-box/"
+  },
+  {
+    "id": 15,
+    "name": "Uncategorized",
+    "slug": "uncategorized",
+    "description": "",
+    "parent": 0,
+    "count": 17,
+    "image": null,
+    "review_count": 0,
+    "permalink": "https://scanavenger.com/barcode-scanners/uncategorized/"
+  },
+  {
+    "id": 68,
+    "name": "Wholesale Barcode Scanners",
+    "slug": "wholesale-barcode-scanners",
+    "description": "",
+    "parent": 0,
+    "count": 13,
+    "image": null,
+    "review_count": 0,
+    "permalink": "https://scanavenger.com/barcode-scanners/wholesale-barcode-scanners/"
+  },
+  {
+    "id": 70,
+    "name": "Wireless 1D Barcode Scanners",
+    "slug": "wireless-1d-barcode-scanners",
+    "description": "",
+    "parent": 0,
+    "count": 13,
+    "image": null,
+    "review_count": 0,
+    "permalink": "https://scanavenger.com/barcode-scanners/wireless-1d-barcode-scanners/"
+  },
+  {
+    "id": 71,
+    "name": "Wireless 2D Barcode Scanners",
+    "slug": "wireless-2d-barcode-scanners",
+    "description": "",
+    "parent": 0,
+    "count": 10,
+    "image": null,
+    "review_count": 0,
+    "permalink": "https://scanavenger.com/barcode-scanners/wireless-2d-barcode-scanners/"
+  },
+  {
+    "id": 72,
+    "name": "Wireless Barcode Scanners for Clover",
+    "slug": "wireless-barcode-scanners-for-clover",
+    "description": "",
+    "parent": 0,
+    "count": 13,
+    "image": null,
+    "review_count": 0,
+    "permalink": "https://scanavenger.com/barcode-scanners/wireless-barcode-scanners-for-clover/"
+  },
+  {
+    "id": 73,
+    "name": "Wireless POS Scanners",
+    "slug": "wireless-pos-scanners",
+    "description": "",
+    "parent": 0,
+    "count": 13,
+    "image": null,
+    "review_count": 0,
+    "permalink": "https://scanavenger.com/barcode-scanners/wireless-pos-scanners/"
+  },
+  {
+    "id": 74,
+    "name": "Wireless USB Barcode Scanners",
+    "slug": "wireless-usb-barcode-scanners",
+    "description": "",
+    "parent": 0,
+    "count": 13,
+    "image": null,
+    "review_count": 0,
+    "permalink": "https://scanavenger.com/barcode-scanners/wireless-usb-barcode-scanners/"
+  }
+]

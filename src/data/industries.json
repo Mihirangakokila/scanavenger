@@ -1,0 +1,1535 @@
+{
+  "aerospace-defense": {
+    "slug": "aerospace-defense",
+    "group": "Manufacturing & Industrial",
+    "pageTitle": "Aerospace & Defense - ScanAvenger",
+    "title": "Aerospace & Defense",
+    "heroTitle": "Barcode Scanners for Aerospace & Defense Applications",
+    "heroSubtitle": "Aerospace traceability requirements don't leave room for a missed scan. Every part has to be tracked from raw material to final assembly, which means the barcode scanner has to read etched or stamped Direct Part Marking (DPM) codes on small, metallic components reliably. ScanAvenger's industrial-grade barcode scanners are built for that precision, holding up to demanding manufacturing environments while maintaining full part-level traceability.",
+    "heroCta": "Shop All Aerospace & Defense Barcode Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_silhouette-airplane-with-beautiful-colorful-sunset-sky_12999071-scaled.png",
+    "includesHeading": "Shop all Barcode Scanners for Aerospace & Defense Applications",
+    "includesSubheading": "Our Aerospace & Defense Barcode Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Vibration-Resistant Housings for Demanding Environments",
+        "text": "Built to withstand the conditions of aerospace manufacturing and testing."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Reliable Reads on Etched and Stamped Components",
+        "text": "Captures Data Matrix and Direct Part Marking (DPM) codes accurately on metallic aerospace parts."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless Scanning for Assembly and Inspection",
+        "text": "Supports precise, hands-free scanning during quality inspection."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_close-up-of-airplane-engine-in-an-airfield_5131599-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Aerospace & Defense Environments",
+    "useCases": [
+      {
+        "title": "Full Traceability From Raw Material to Assembly",
+        "text": "Tracks parts through every stage for compliance and audit purposes."
+      },
+      {
+        "title": "Component Quality Inspection",
+        "text": "Flags a defective or mismatched component before assembly continues."
+      },
+      {
+        "title": "Work-in-Process Tracking on Complex Builds",
+        "text": "Keeps visibility into build progress across multi-stage assembly."
+      },
+      {
+        "title": "Maintenance and Overhaul Parts Tracking (MRO)",
+        "text": "Tracks parts accurately through repair and overhaul cycles."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Barcode Scanners for Aerospace & Defense Applications Catalog",
+    "shopHeading": "Shop All Aerospace & Defense Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "automotive-manufacturing-dealerships": {
+    "slug": "automotive-manufacturing-dealerships",
+    "group": "Manufacturing & Industrial",
+    "pageTitle": "Automotive Manufacturing & Dealerships - ScanAvenger",
+    "title": "Automotive Manufacturing & Dealerships",
+    "heroTitle": "Automotive Manufacturing & Dealerships Barcode Scanners",
+    "heroSubtitle": "Matching the right part to the right vehicle is the whole job, whether that's a VIN scan at intake or a component barcode on the assembly line. ScanAvenger's rugged barcode scanners read VIN, Data Matrix, and parts barcodes reliably, even on components covered in grease or sitting under dim shop lighting, so service bays and parts counters don't lose time hunting for a clean read.",
+    "heroCta": "Shop All Automotive Manufacturing & Dealerships Barcode Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_a-mechanic-looks-under-the-hood-of-a-customer-s-car-in_1103223-scaled.png",
+    "includesHeading": "Barcode Scanners for Automotive Manufacturing & Dealerships",
+    "includesSubheading": "Our Automotive Manufacturing & Dealerships Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Rugged Housings for the Shop Floor",
+        "text": "Withstand drops, grease, and daily handling in service bays and parts departments."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Scans VIN and Parts Barcodes in Low Light",
+        "text": "Captures accurate data even on greasy or dimly lit components."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless Scanning for Intake and the Parts Counter",
+        "text": "Speeds up vehicle check-in, parts lookup, and work order updates."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/Automotive-manufacturing-generated-image.png",
+    "useCasesHeading": "Barcode Scanners for Automotive Manufacturing & Dealership Applications",
+    "useCases": [
+      {
+        "title": "Instant Vehicle Intake From a VIN Scan",
+        "text": "Pulls up service history and specs the moment a vehicle checks in."
+      },
+      {
+        "title": "Parts Inventory That Doesn't Slow Down Repairs",
+        "text": "Keeps stock counts accurate so techs aren't waiting on a part that's already in the building."
+      },
+      {
+        "title": "Work Order Tracking Through the Service Bay",
+        "text": "Keeps technicians and service advisors aligned on job status without extra phone calls."
+      },
+      {
+        "title": "Dealership Lot and Asset Tracking",
+        "text": "Tracks vehicle inventory from arrival through sale."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Barcode Scanners for Automotive Manufacturing & Dealerships Catalog",
+    "shopHeading": "Shop All Barcode Scanners for Automotive Manufacturing & Dealerships",
+    "reviewsAtBottom": false
+  },
+  "electronics-manufacturing": {
+    "slug": "electronics-manufacturing",
+    "group": "Manufacturing & Industrial",
+    "pageTitle": "Electronics Manufacturing - ScanAvenger",
+    "title": "Electronics Manufacturing",
+    "heroTitle": "Barcode Scanners for Electronics Manufacturing",
+    "heroSubtitle": "Electronics assembly runs on components small enough that a barcode scanner has to read reflective, densely printed labels without a second attempt. A single mismatched part can stop a line. ScanAvenger's scanners handle Data Matrix and DPM codes reliably on circuit boards and small components, feeding serial and lot data straight into production tracking.",
+    "heroCta": "Shop All Electronics Manufacturing Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_fixing-microchip-with-soldering-iron_10234291-scaled.png",
+    "includesHeading": "Shop for Electronics Manufacturing Industry",
+    "includesSubheading": "Our Electronics Manufacturing Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "ESD-Safe Design for Assembly Floor Requirements",
+        "text": "Meets electrostatic discharge safety standards common in electronics manufacturing."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Accurate Scanning of Standard and Inverse Barcodes",
+        "text": "Reliable scanning of standard and inverse 1D and 2D barcodes on components, labels and circuit boards."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Hands-free operation matches the pace of fast-moving assembly and test lines.",
+        "text": "Speeds up vehicle check-in, parts lookup, and work order updates."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_students-doing-practice-in-the-electronic-classroom-top-view_12713860-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Electronics Manufacturing Environments",
+    "useCases": [
+      {
+        "title": "Component Traceability From Receiving to Final Assembly",
+        "text": "Tracks individual parts through every stage of production."
+      },
+      {
+        "title": "PCB Barcode Scanning & Verification",
+        "text": "Confirms the correct board and revision at each test station."
+      },
+      {
+        "title": "Work-in-Process Visibility on the Line",
+        "text": "Flags bottlenecks before they slow down the whole production run."
+      },
+      {
+        "title": "Serialized Shipping Verification",
+        "text": "Confirms finished unit serial numbers match the order before shipment."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Barcode Scanners for Electronics Manufacturing",
+    "shopHeading": "Shop All Barcode Scanners for Electronics Manufacturing",
+    "reviewsAtBottom": false
+  },
+  "food-beverage-processing": {
+    "slug": "food-beverage-processing",
+    "group": "Manufacturing & Industrial",
+    "pageTitle": "Food & Beverage Processing - ScanAvenger",
+    "title": "Food & Beverage Processing",
+    "heroTitle": "Food & Beverage Processing Barcode Scanners",
+    "heroSubtitle": "Food and beverage operations live and die by lot tracking. A recall, an audit, or a routine expiration check all come back to the same question: can you trace this item to its lot number in seconds? ScanAvenger's barcode scanners read GS1 DataBar and expiration barcodes reliably in cold, wet processing environments, so plants and distributors stay audit-ready without slowing down the line.",
+    "heroCta": "Shop All Food & Beverage Processing Barcode Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_production-process-of-sauce-in-a-food-packaging-facility_78321419-scaled.png",
+    "includesHeading": "Barcode Scanners for the Food & Beverage Processing Industry",
+    "includesSubheading": "Our Food & Beverage Processing Barcode Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Built to Survive Washdown and Cold Storage",
+        "text": "Housings hold up to sanitation procedures and freezer conditions without failing."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Reads Lot and Expiration Barcodes Under Pressure",
+        "text": "Captures GS1 DataBar and date-coded labels accurately, even on wet or condensation-covered packaging."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless Scanning From the Cooler to the Loading Dock",
+        "text": "One scanner works across production, cold storage, and shipping without switching devices."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_young-man-worker-or-quality-inspector-in-workwear-and-with-a_14553030-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Food & Beverage Processing Environments",
+    "useCases": [
+      {
+        "title": "Lot and Expiration Tracking You Can Trust",
+        "text": "Supports first-expired, first-out rotation and cuts down on spoilage losses."
+      },
+      {
+        "title": "Cold Chain Inventory Without Leaving the Cooler",
+        "text": "Scan accurately in freezer conditions instead of pulling stock out to check it."
+      },
+      {
+        "title": "Distribution and Shelf Restocking",
+        "text": "Keeps downstream retail partners stocked with accurate, current inventory."
+      },
+      {
+        "title": "Recall Readiness When It Counts",
+        "text": "Lot-level tracking means a recall takes hours to trace, not days."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Food & Beverage Processing Scanners Catalog",
+    "shopHeading": "Shop All Food & Beverage Processing Scanners",
+    "reviewsAtBottom": false
+  },
+  "general-manufacturing": {
+    "slug": "general-manufacturing",
+    "group": "Manufacturing & Industrial",
+    "pageTitle": "General Manufacturing - ScanAvenger",
+    "title": "General Manufacturing",
+    "heroTitle": "Barcode Scanners for General Manufacturing",
+    "heroSubtitle": "On a production floor, traceability isn't optional. Every component needs to be tied to a work order, a lot, and eventually a finished unit, which means the barcode scanner has to read a Data Matrix or DPM code on a part that's small, curved, or stamped rather than printed. ScanAvenger's industrial barcode scanners are built for that job, holding up to dust and machine oil while feeding serial and lot data straight into your ERP or quality system.",
+    "heroCta": "Shop All Barcode Scanners for General Manufacturing",
+    "heroImage": "/media/us/2026/09/vecteezy_industry-engineering-wearing-safety-uniform-control_6724874-scaled.png",
+    "includesHeading": "Shop Barcode Scanners for General Manufacturing",
+    "includesSubheading": "Our Barcode Scanners for General Manufacturing Include",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Reliable Performance Throughout the Workday",
+        "text": "Built to provide fast, consistent scanning across a wide range of manufacturing tasks."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Reads Data Matrix and DPM Codes on Small Components",
+        "text": "Captures serial numbers accurately on etched or stamped parts, not just printed labels."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Hands-Free Scanning That Doesn't Slow the Line",
+        "text": "Cordless design lets operators scan and keep working without breaking rhythm."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_industry-engineering-wearing-safety-uniform-control_6724786-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for General Manufacturing Environments",
+    "useCases": [
+      {
+        "title": "Work Order and Work-in-Process Tracking",
+        "text": "Confirms progress at each station and flags bottlenecks before they cause a backup."
+      },
+      {
+        "title": "Quality Control You Can Trace Back",
+        "text": "Component-level scans support lot traceability when a quality issue needs to be tracked to its source."
+      },
+      {
+        "title": "Raw Material and Component Inventory",
+        "text": "Keeps supply counts accurate so a missing part doesn't stop the line."
+      },
+      {
+        "title": "Finished Goods Verification Before Shipping",
+        "text": "Confirms serial numbers and quantities match the order before the truck leaves."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Manufacturing Barcode Scanners Catalog",
+    "shopHeading": "Shop All Barcode Scanners for General Manufacturing",
+    "reviewsAtBottom": false
+  },
+  "medical-device-manufacturing": {
+    "slug": "medical-device-manufacturing",
+    "group": "Manufacturing & Industrial",
+    "pageTitle": "Medical Device Manufacturing - ScanAvenger",
+    "title": "Medical Device Manufacturing",
+    "heroTitle": "Medical Device Manufacturing Barcode Scanners",
+    "heroSubtitle": "UDI compliance means every device has to be traceable, unit by unit, from raw component to shipped product. That traceability starts with a barcode scanner that can read Data Matrix and UDI codes reliably on small or curved device surfaces without missing a digit. ScanAvenger's cleanroom-compatible barcode scanners are built for that level of precision on the production line.",
+    "heroCta": "Shop All Medical Device Manufacturing Barcode Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_technician-worker-wearing-protective-suite-glove-are_13116017-scaled.png",
+    "includesHeading": "Shop Medical Device Manufacturing Barcode Scanners",
+    "includesSubheading": "Our Medical Device Manufacturing Barcode Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Low-Particulate Housings for Cleanroom Environments",
+        "text": "Designed to meet the demands of controlled manufacturing spaces."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Accurate Reads on Small, Curved Device Surfaces",
+        "text": "Captures serialized UDI data reliably at every production stage."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless Scanning That Keeps Pace With Production",
+        "text": "Hands-free design supports fast-moving assembly and packaging lines."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/medical-device-manufacturing-generated-image.png",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Medical Device Manufacturing Environments",
+    "useCases": [
+      {
+        "title": "UDI Compliance From Line to Shipment",
+        "text": "Supports FDA Unique Device Identification tracking without slowing production."
+      },
+      {
+        "title": "Component-Level Quality Checks",
+        "text": "Flags a mismatched or defective part before assembly continues down the line."
+      },
+      {
+        "title": "Packaging Verification Before It Ships",
+        "text": "Confirms the correct device and lot are packaged and labeled correctly."
+      },
+      {
+        "title": "Sterilization Batch Traceability",
+        "text": "Tracks devices through sterilization cycles for a complete audit trail."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Medical Device Manufacturing Barcode Scanners Catalog",
+    "shopHeading": "Shop All Medical Device Manufacturing Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "textile-apparel-manufacturing": {
+    "slug": "textile-apparel-manufacturing",
+    "group": "Manufacturing & Industrial",
+    "pageTitle": "Textile & Apparel Manufacturing - ScanAvenger",
+    "title": "Textile & Apparel Manufacturing",
+    "heroTitle": "Textile & Apparel Manufacturing Barcode Scanners",
+    "heroSubtitle": "Textile production moves raw material through spinning, dyeing, and cutting before it ever becomes a finished garment, and lot tracking has to hold up through every stage. ScanAvenger's barcode scanners read Code 128 and Data Matrix barcodes reliably on fabric rolls and cut-piece tags, keeping quality control traceable from receiving through shipping.",
+    "heroCta": "Shop All Textile & Apparel Manufacturing Barcode Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_hands-of-seamstress-using-sewing-machine_11932815-scaled.png",
+    "includesHeading": "Shop Barcode Scanners for Textile & Apparel Manufacturing",
+    "includesSubheading": "Our Textile & Apparel Manufacturing Barcode Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Housings Resistant to Lint and Textile Dust",
+        "text": "Built to withstand the fibers and dust common in mill environments."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Reads Fabric Roll and Cut-Piece Tags Reliably",
+        "text": "Captures Code 128 and Data Matrix data accurately through production."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless Scanning on the Production Floor",
+        "text": "Keeps pace with fast-moving cutting and sewing operations."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_a-tailor-cutting-a-cloth-according-to-the-tradition-of_54337869-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Textile & Apparel Manufacturing Environments",
+    "useCases": [
+      {
+        "title": "Raw Material Tracking From Receiving Forward",
+        "text": "Tracks fabric rolls accurately from intake through production."
+      },
+      {
+        "title": "Work-in-Process Visibility",
+        "text": "Follows progress through spinning, dyeing, and cutting stages."
+      },
+      {
+        "title": "Quality Control You Can Trace by Lot",
+        "text": "Supports lot-level traceability when a quality issue needs tracking."
+      },
+      {
+        "title": "Finished Goods Verification",
+        "text": "Confirms finished goods match orders before they ship."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Catalog of Textile & Apparel Manufacturing Barcode Scanners",
+    "shopHeading": "Shop All Textile & Apparel Manufacturing Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "apparel-fashion": {
+    "slug": "apparel-fashion",
+    "group": "Retail & Hospitality",
+    "pageTitle": "Apparel & Fashion - ScanAvenger",
+    "title": "Apparel & Fashion",
+    "heroTitle": "Apparel & Fashion Barcode Scanners",
+    "heroSubtitle": "Apparel inventory gets complicated fast once you factor in size, color, and seasonal SKU counts. Retail and warehouse teams need a barcode scanner that keeps that variation straight, from the sales floor to the stockroom. ScanAvenger's barcode scanners read UPC and GS1 labels accurately on soft, curved tags, which matters more than it sounds like it should when you're scanning folded shirts all day.",
+    "heroCta": "Shop All Apparel & Fashion Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_abstract-blurred-background-of-interior-clothing-store-at_34454507-scaled.png",
+    "includesHeading": "Shop Barcode Scanners for Apparel & Fashion",
+    "includesSubheading": "Our Apparel & Fashion Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Lightweight Housing for Sales Floor and Fitting Rooms",
+        "text": "Comfortable for extended use during floor counts and customer assistance."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Accurate Reads on Size and Color Variant Tags",
+        "text": "Captures SKU-level detail correctly across large variant counts."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless Scanning for Store and Stockroom",
+        "text": "One scanner covers both sales-floor and stockroom counting."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_elegant-jeans-folded-on-store-shelf-closet-with_77159417-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Apparel & Fashion Environments",
+    "useCases": [
+      {
+        "title": "Sales Floor Counts That Stay Current",
+        "text": "Keeps real-time visibility into what's actually on the floor."
+      },
+      {
+        "title": "Size and Color Variant Accuracy",
+        "text": "Reduces the mismatches that come with large SKU counts."
+      },
+      {
+        "title": "Faster Seasonal Markdowns",
+        "text": "Speeds up pricing updates during transitions between seasons."
+      },
+      {
+        "title": "Reliable Omnichannel Fulfillment",
+        "text": "Supports accurate picking whether the order is in-store or online."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Apparel & Fashion Barcode Scanners Catalog",
+    "shopHeading": "Shop All Apparel & Fashion Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "convenience-stores": {
+    "slug": "convenience-stores",
+    "group": "Retail & Hospitality",
+    "pageTitle": "Convenience Stores - ScanAvenger",
+    "title": "Convenience Stores",
+    "heroTitle": "Convenience Stores Barcode Scanners",
+    "heroSubtitle": "In a convenience store, checkout speed is the whole business model. Staff need a compact barcode scanner that reads UPC and EAN codes instantly in a tight counter space, without adding a second of delay during a rush. ScanAvenger's compact scanners are built for exactly that footprint, and they hold up to the fast pace of a high-turnover counter.",
+    "heroCta": "Shop All Convenience Stores Scanners",
+    "heroImage": "/media/us/2026/09/woman-cash-register-talking-with-sales-clerk-scaled.png",
+    "includesHeading": "Shop Barcode Scanners for Convenience Stores",
+    "includesSubheading": "Our Convenience Stores Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Compact Design That Fits a Small Counter",
+        "text": "Built for the tight layout of a convenience store checkout."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Fast, Accurate UPC and EAN Reads",
+        "text": "Keeps up with high-speed scanning during busy periods."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless Scanning for Fast Checkout",
+        "text": "Lets staff keep the line moving without reaching for a wired unit."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/convenience-store-generated-image.png",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Convenience Store Environments",
+    "useCases": [
+      {
+        "title": "High-Speed Checkout That Doesn't Bottleneck",
+        "text": "Confirms pricing and product matches instantly."
+      },
+      {
+        "title": "Age-Restricted Product Verification",
+        "text": "Supports ID checks alongside product scanning for restricted items."
+      },
+      {
+        "title": "Inventory Management in a Small Footprint",
+        "text": "Keeps limited shelf space stocked accurately without a full-scale WMS."
+      },
+      {
+        "title": "Faster Vendor Delivery Checks",
+        "text": "Confirms incoming deliveries match the order before they're shelved."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Catalog of Convenience Store Barcode Scanners",
+    "shopHeading": "Shop All Convenience Store Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "e-commerce-online-fulfillment": {
+    "slug": "e-commerce-online-fulfillment",
+    "group": "Retail & Hospitality",
+    "pageTitle": "E-commerce & Online Fulfillment - ScanAvenger",
+    "title": "E-commerce & Online Fulfillment",
+    "heroTitle": "E-commerce & Online Fulfillment Barcode Scanners",
+    "heroSubtitle": "A single mis-pick in a fulfillment center turns into a return, a refund, and a bad review. Fulfillment teams need a scanner fast enough to keep up with pick rates and flexible enough to read a barcode straight off a mobile screen, not just a printed label. ScanAvenger's handheld barcode scanners are built for repetitive, all-day scanning, and they read UPC, QR, and shipping labels accurately whether they're printed, taped, or displayed on a phone.",
+    "heroCta": "Shop All E-commerce & Online Fulfillment Scanners",
+    "heroImage": "/media/us/2026/09/pexels-kampus-7289746-scaled.png",
+    "includesHeading": "Shop for E-commerce & Online Fulfillment Industry",
+    "includesSubheading": "Our E-commerce & Online Fulfillment Barcode Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Ergonomic Design for All-Day Fulfillment Shifts",
+        "text": "Lightweight housing reduces wrist strain across long picking and packing shifts."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Scans Printed Labels and Mobile Screens Equally Well",
+        "text": "Reads barcodes directly off customer phones and packing slips without a second attempt."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Wireless Speed That Matches Pick Rate",
+        "text": "Bluetooth scanning keeps pace with high-volume order fulfillment instead of slowing pickers down."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/pexels-tima-miroshnichenko-6170100-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for E-commerce & Online Fulfillment Environments",
+    "useCases": [
+      {
+        "title": "Order Picking Without Guesswork",
+        "text": "Confirms the right SKU is pulled for every line before it reaches the pack station."
+      },
+      {
+        "title": "Pack Station Verification",
+        "text": "Matches packed contents against the order before the box is sealed and labeled."
+      },
+      {
+        "title": "Returns Processing That Doesn't Bottleneck",
+        "text": "Speeds up intake so returned items get back into sellable inventory faster."
+      },
+      {
+        "title": "Shipping Label and Carrier Confirmation",
+        "text": "Verifies the correct label and carrier barcode are applied before a package leaves the dock."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded E-commerce & Online Fulfillment Barcode Scanners Catalog",
+    "shopHeading": "Shop All E-commerce & Online Fulfillment Barcode Scanners",
+    "reviewsAtBottom": true
+  },
+  "grocery-store-supermarket": {
+    "slug": "grocery-store-supermarket",
+    "group": "Retail & Hospitality",
+    "pageTitle": "Grocery Store & Supermarket - ScanAvenger",
+    "title": "Grocery Store & Supermarket",
+    "heroTitle": "Grocery Store & Supermarket Barcode Scanners",
+    "heroSubtitle": "Grocery margins are thin, and a mispriced item at checkout or a missed expiration date on the shelf both cost money. Store teams need a barcode scanner that delivers fast, accurate scanning at the register while standing up to the spills and frequent cleaning of a grocery environment. ScanAvenger barcode scanners reliably read 1D and 2D barcodes on product packaging and shelf labels, helping maintain pricing accuracy from receiving through checkout.",
+    "heroCta": "Shop All Grocery & Supermarkets Barcodes Scanners",
+    "heroImage": "/media/us/2026/09/woman-cash-register-talking-with-sales-clerk-scaled.png",
+    "includesHeading": "Shop Barcode Scannersfor Grocery & Supermarket Industry",
+    "includesSubheading": "Our Grocery & Supermarket Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Housings That Handle Spills and Daily Sanitizing",
+        "text": "Built to withstand the wipe-downs and occasional spills common in grocery settings."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Reliable Barcode Capture for Grocery Stores",
+        "text": "Accurately scans product packaging and shelf labels throughout the store."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Wireless Scanning for Checkout and Stocking Alike",
+        "text": "One scanner covers the register, the aisle, and the receiving dock."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/Grocery-Store-Aisle-generated-image.png",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Grocery & Supermarket Environments",
+    "useCases": [
+      {
+        "title": "Accurate Pricing at Every Register",
+        "text": "Confirms correct pricing on packaged and variable-weight items alike."
+      },
+      {
+        "title": "Freshness Tracking That Actually Gets Used",
+        "text": "Scanning lot and expiration data supports first-in, first-out rotation without extra paperwork."
+      },
+      {
+        "title": "Shelf Restocking on a Tighter Cycle",
+        "text": "Keeps shelf counts current and cuts down on out-of-stocks during peak hours."
+      },
+      {
+        "title": "Faster Receiving and Vendor Verification",
+        "text": "Confirms deliveries match purchase orders before product hits the floor."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Grocery Store & Supermarket Barcode Scanners Catalog",
+    "shopHeading": "Shop All Grocery Store & Supermarket Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "hotel-hospitality": {
+    "slug": "hotel-hospitality",
+    "group": "Retail & Hospitality",
+    "pageTitle": "Hotel & Hospitality - ScanAvenger",
+    "title": "Hotel & Hospitality",
+    "heroTitle": "Hotel & Hospitality Barcode Scanners",
+    "heroSubtitle": "Hotels manage a constant flow of supplies, from housekeeping essentials and linens to minibar items and maintenance equipment. Keeping inventory accurate across dozens or hundreds of rooms requires a barcode scanner that is compact, reliable, and easy to use in guest-facing areas. ScanAvenger barcode scanners read UPC, EAN, and QR codes across supply rooms, housekeeping areas, minibars, and equipment rooms.",
+    "heroCta": "Shop All Hotel & Hospitality Barcode Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_hotel-reception-bell_12505847-scaled.png",
+    "includesHeading": "Shop Barcode Scanners for Hotel & Hospitality Industry",
+    "includesSubheading": "Our Hospitality & Hotel Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Compact, Discreet Design for Guest-Facing Areas",
+        "text": "Built for use in guest rooms and common areas without drawing attention."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Accurate Reads on Supply and Amenity Barcodes",
+        "text": "Captures inventory data reliably across a wide range of hotel supplies."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless Scanning for Housekeeping Rounds",
+        "text": "Speeds up restocking without adding steps to a housekeeping shift."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_coctail-and-banquet-catering-party-event_12532554-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Hotel & Hospitality Environments",
+    "useCases": [
+      {
+        "title": "Linen and Supply Tracking That Holds Up",
+        "text": "Keeps housekeeping supply counts accurate across every floor."
+      },
+      {
+        "title": "Minibar and Amenity Restocking",
+        "text": "Tracks consumption and restocking accurately without manual counts."
+      },
+      {
+        "title": "Equipment Checkout Accountability",
+        "text": "Confirms who has checked out shared equipment at any time."
+      },
+      {
+        "title": "Inventory Consistency Across Multiple Properties",
+        "text": "Keeps supply data synced accurately for multi-property operators."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Hotel & Hospitality Barcode Scanners Catalog",
+    "shopHeading": "Shop All Hotel & Hospitality Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "restaurants-food-service": {
+    "slug": "restaurants-food-service",
+    "group": "Retail & Hospitality",
+    "pageTitle": "Restaurants & Food Service - ScanAvenger",
+    "title": "Restaurants & Food Service",
+    "heroTitle": "Restaurants & Food Service Barcode Scanners",
+    "heroSubtitle": "Food cost control starts with knowing exactly what came in the door and when it expires. A barcode scanner that can handle a busy back-of-house without getting damaged by grease or splashes makes that tracking realistic instead of aspirational. ScanAvenger's barcode scanners read UPC and lot-date barcodes reliably in kitchen conditions, so ingredient tracking doesn't add friction to prep.",
+    "heroCta": "Shop All Restaurant & Food Service Barcode Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_wooden-board-empty-table-top-in-front-of-blurred-cafe-or_13746611-scaled.png",
+    "includesHeading": "Shop Barcode Scanners for Restaurants & Food Service Industry",
+    "includesSubheading": "Our Restaurants & Food Service Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Splash and Grease-Resistant Housing",
+        "text": "Built to withstand daily wear in a busy back-of-house."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Reads UPC and Lot-Date Codes for Ingredient Tracking",
+        "text": "Captures freshness data accurately on every delivery."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless Scanning at Receiving and Prep",
+        "text": "Speeds up inventory checks without adding a step to prep workflows."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_team-cooks-and-chefs-preparing-meal_12710044-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Restaurants & Food Service Environments",
+    "useCases": [
+      {
+        "title": "Faster, More Accurate Receiving",
+        "text": "Confirms deliveries match orders and keeps stock counts current."
+      },
+      {
+        "title": "Expiration Tracking Built Into the Workflow",
+        "text": "Supports food safety compliance without extra paperwork."
+      },
+      {
+        "title": "Catching Vendor Delivery Errors Early",
+        "text": "Flags discrepancies between what was ordered and what arrived."
+      },
+      {
+        "title": "Consistent Stock Levels Across Locations",
+        "text": "Keeps multi-location inventory synced accurately."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Restaurants & Food Service Barcode Scanners Catalog",
+    "shopHeading": "Shop All Restaurants & Food Service Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "retail": {
+    "slug": "retail",
+    "group": "Retail & Hospitality",
+    "pageTitle": "Retail - ScanAvenger",
+    "title": "Retail",
+    "heroTitle": "Retail Barcode Scanners",
+    "heroSubtitle": "Retail depends on fast, accurate scanning to keep checkout lines moving and inventory under control. ScanAvenger wireless barcode scanners quickly read UPC, EAN, and QR codes at checkout, on the sales floor, and in the stockroom. Designed for high-volume retail environments, they help reduce manual data entry and keep pricing and inventory information accurate.",
+    "heroCta": "Shop All Retail Barcode Scanners",
+    "heroImage": "/media/us/2026/09/woman-cash-register-talking-with-sales-clerk-scaled.png",
+    "includesHeading": "Shop Barcode Scanners for Retail Industry",
+    "includesSubheading": "Our Retail Barcode Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Built for Busy Retail Checkout Counters",
+        "text": "Wireless and Bluetooth connectivity gives cashiers greater freedom to move."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Reads UPC, EAN & QR Codes Without a Second Try",
+        "text": "Handles worn, curved, or partially torn labels that slow down cheaper scanners."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Bluetooth Freedom From the Counter to the Sales Floor",
+        "text": "Cordless design lets staff scan at checkout, on the floor, or during a price check without walking back to a wired station."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/man-shopping-shirt-clothing-store-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Retail Environments",
+    "useCases": [
+      {
+        "title": "Checkout Accuracy That Keeps Lines Moving",
+        "text": "Fast, reliable scans reduce the price mismatches that slow down every register."
+      },
+      {
+        "title": "Inventory Counts Without Closing the Store",
+        "text": "A wireless barcode scanner lets staff count stock during open hours instead of after close."
+      },
+      {
+        "title": "Markdown & Price Change Management",
+        "text": "Update pricing on the floor and verify it's reflected correctly before the next customer picks it up."
+      },
+      {
+        "title": "Fewer Discrepancies at Receiving and Returns",
+        "text": "Scan every item in and out to catch shrinkage before it becomes a write-off."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Retail Barcode Scanners Catalog",
+    "shopHeading": "Shop All Retail Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "agriculture-farm-supply": {
+    "slug": "agriculture-farm-supply",
+    "group": "Logistics & Supply Chain",
+    "pageTitle": "Agriculture & Farm Supply - ScanAvenger",
+    "title": "Agriculture & Farm Supply",
+    "heroTitle": "Agriculture & Farm Supply Barcode Scanners",
+    "heroSubtitle": "Farm and agricultural supply operations track inventory across some of the most demanding outdoor conditions there are. Dust, moisture, and rough field handling all take a toll on equipment that isn't built for it. ScanAvenger's barcode scanners read Code 128 and QR tags reliably in the field and in storage, keeping seed, feed, and equipment tracking accurate no matter the conditions.",
+    "heroCta": "Shop All Agriculture & Farm Supply Barcode Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_paddy-rice-and-rice-seed-in-farm-organic-rice-field-and_3334408-scaled.png",
+    "includesHeading": "Shop Agriculture & Farm Supply Barcode Scanners",
+    "includesSubheading": "Our Agriculture & Farm Supply Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Dust and Weather-Resistant Housing for Field Use",
+        "text": "Built to withstand dust, moisture, and outdoor handling."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Reads Seed, Feed & Equipment Tags Reliably",
+        "text": "Captures barcode data accurately in the field and in storage."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Long-Range Cordless Scanning Across Large Areas",
+        "text": "Supports tracking across sprawling outdoor and storage facilities."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_red-barn-with-white-silo-in-warwick-ny_3373488-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Agriculture & Farm Supply Environments",
+    "useCases": [
+      {
+        "title": "Seed and Crop Lot Tracking",
+        "text": "Tracks lots accurately from planting through harvest."
+      },
+      {
+        "title": "Equipment and Asset Management",
+        "text": "Keeps location and maintenance data current for farm equipment."
+      },
+      {
+        "title": "Feed and Supply Inventory Control",
+        "text": "Keeps stock levels accurate to avoid supply gaps."
+      },
+      {
+        "title": "Harvest and Distribution Tracking",
+        "text": "Tracks harvested goods accurately as they move into distribution."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Agriculture & Farm Supply Barcode Scanners Catalog",
+    "shopHeading": "Shop All Agriculture & Farm Supply Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "cold-chain-refrigerated-logistics": {
+    "slug": "cold-chain-refrigerated-logistics",
+    "group": "Logistics & Supply Chain",
+    "pageTitle": "Cold Chain & Refrigerated Logistics - ScanAvenger",
+    "title": "Cold Chain & Refrigerated Logistics",
+    "heroTitle": "Cold Chain & Refrigerated Logistics Barcode Scanners",
+    "heroSubtitle": "Cold chain operations depend on accurate inventory tracking throughout refrigerated storage and transportation. ScanAvenger barcode scanners read Code 128 and GS1-128 labels reliably, helping teams track temperature-sensitive products, lot numbers, and shipments throughout the cold chain.",
+    "heroCta": "Shop Cold Chain & Refrigerated Logistics Barcode Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_frozen-mixed-berries-on-white-background_1738469-scaled.png",
+    "includesHeading": "Shop Cold Chain & Refrigerated Logistics Barcode Scanners",
+    "includesSubheading": "Our Cold Chain & Refrigerated Logistics Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Durable Design for Cold Storage Environments",
+        "text": "Built to operate reliably in cooler and freezer conditions without fogging or failing."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Reliable Scanning for Cold Chain Labels",
+        "text": "Captures lot and tracking data reliably even in cold, humid environments."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Glove-Friendly Cordless Scanning",
+        "text": "Designed to work with heavy cold-storage gloves, not just bare hands."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/Refrigerated-storage-generated-image-1.png",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Cold Chain & Refrigerated Logistics Environments",
+    "useCases": [
+      {
+        "title": "Inventory Counts Without Leaving the Cooler",
+        "text": "Keeps freezer and cooler stock accurate without pulling product out to check it."
+      },
+      {
+        "title": "Temperature-Sensitive Lot Tracking",
+        "text": "Tracks lot numbers accurately as goods move through the cold chain."
+      },
+      {
+        "title": "Receiving and Dispatch Verification",
+        "text": "Confirms cold shipments match orders at both ends of the supply chain."
+      },
+      {
+        "title": "Recall Readiness for Perishable Goods",
+        "text": "Lot-level tracking supports fast, accurate recall response when it matters."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Cold Chain & Refrigerated Logistics Barcode Scanners Catalog",
+    "shopHeading": "Shop Cold Chain & Refrigerated Logistics Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "construction-field-services": {
+    "slug": "construction-field-services",
+    "group": "Logistics & Supply Chain",
+    "pageTitle": "Construction & Field Services - ScanAvenger",
+    "title": "Construction & Field Services",
+    "heroTitle": "Construction & Field Services Barcode Scanners",
+    "heroSubtitle": "Tools and equipment go missing on job sites more often than anyone wants to admit, and it adds up over a year. A rugged barcode scanner that can survive dust and drops makes it realistic to actually track what's checked out to which crew. ScanAvenger's barcode scanners read Code 128 and QR tags reliably in outdoor jobsite conditions, which is where most equipment tracking systems fall apart.",
+    "heroCta": "Shop All Construction & Field Services Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_silhouettes-of-tower-construction-cranes-with-yellow-sky-at_14737507-scaled.png",
+    "includesHeading": "Shop Barcode Scanners for Construction & Field Services Industry",
+    "includesSubheading": "",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Weatherproof Housings for Jobsite Conditions",
+        "text": "Built to withstand drops, dust, and outdoor exposure."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Built to withstand drops, dust, and outdoor exposure.",
+        "text": "Captures barcode data accurately even in dusty or low-light conditions."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Long-Range Cordless Scanning Across the Site",
+        "text": "Supports tracking across large outdoor job sites without repositioning equipment."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_engineer-is-inspecting-his-work-in-building-construction-site_8860658-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Construction & Field Services Environments",
+    "useCases": [
+      {
+        "title": "Tool Checkout Accountability",
+        "text": "Confirms which crew has which tool, reducing the tools that go missing."
+      },
+      {
+        "title": "Jobsite Material Inventory",
+        "text": "Keeps material counts accurate across active sites."
+      },
+      {
+        "title": "Heavy Equipment and Fleet Tracking",
+        "text": "Tracks location and maintenance schedules for major equipment."
+      },
+      {
+        "title": "Transfers Between Job Sites",
+        "text": "Tracks tools and materials as they move from one site to another."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Construction & Field Services Barcode Scanners Catalog",
+    "shopHeading": "Shop All Construction & Field Services Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "freight-shipping-parcel-delivery": {
+    "slug": "freight-shipping-parcel-delivery",
+    "group": "Logistics & Supply Chain",
+    "pageTitle": "Freight & Shipping / Parcel Delivery - ScanAvenger",
+    "title": "Freight & Shipping / Parcel Delivery",
+    "heroTitle": "Freight & Shipping / Parcel Delivery Barcode Scanners",
+    "heroSubtitle": "A misrouted parcel doesn't just delay one delivery, it can back up an entire sort line. Carriers need a barcode scanner that reads Code 128 shipping labels at high speed and still works when the label is torn, wet, or half-covered in tape. ScanAvenger's reliable, portable barcode scanners are built for exactly that, holding up to outdoor dock conditions while keeping sort and delivery routes moving.",
+    "heroCta": "Shop All Freight & Shipping / Parcel Delivery Barcode Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_delivery-man-delivering-holding-parcel-box-to-customer_7951021-scaled.png",
+    "includesHeading": "Shop All Freight & Shipping / Parcel Delivery Barcode Scanners",
+    "includesSubheading": "Our Freight & Shipping / Parcel Delivery Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Built for Daily Logistics Operations",
+        "text": "Delivers dependable barcode scanning for receiving, inventory, and outbound shipments."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "High-Speed Reads on Damaged or Torn Labels",
+        "text": "Keeps scan rates up even when labels aren't in perfect condition."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Long-Range Cordless Scanning for Sorting and Delivery",
+        "text": "Covers both the sort line and the last-mile stop without switching devices."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_anchored-container-ship-in-port-in-roadstead-in-vladivostok_2030246-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Freight & Shipping / Parcel Delivery Environments",
+    "useCases": [
+      {
+        "title": "Accurate Sorting at Sort-Line Speed",
+        "text": "Reduces misrouted packages during high-volume sorting shifts."
+      },
+      {
+        "title": "Proof of Delivery You Can Rely On",
+        "text": "Confirms accurate delivery with a scan-based record instead of a signature alone."
+      },
+      {
+        "title": "Dock and Trailer Loading Verification",
+        "text": "Confirms freight loads onto the correct outbound trailer."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Freight & Shipping / Parcel Delivery Barcode Scanners Catalog",
+    "shopHeading": "Shop All Freight & Shipping / Parcel Delivery Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "postal-services": {
+    "slug": "postal-services",
+    "group": "Logistics & Supply Chain",
+    "pageTitle": "Postal Services - ScanAvenger",
+    "title": "Postal Services",
+    "heroTitle": "Postal Services Barcode Scanners",
+    "heroSubtitle": "Postal sorting facilities process millions of packages every day, making speed and accuracy essential. ScanAvenger's scanners deliver fast, reliable barcode scanning for package tracking, sorting, and delivery confirmation throughout the shipping process.",
+    "heroCta": "Shop All Postal Services Barcode Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_soft-focus-of-office-clerk-or-secretary-is-preparing_17733448-scaled.png",
+    "includesHeading": "Shop Barcode Scanners for the Postal Services Industry",
+    "includesSubheading": "Our Postal Services Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Drop-Tested Housings for Sorting Facility Use",
+        "text": "Built to withstand constant handling in high-volume sorting environments."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Fast Scanning for Delivery Workflows",
+        "text": "Quickly captures package barcodes to support efficient delivery operations."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless Scanning From Sort to Delivery",
+        "text": "Covers both sorting facilities and delivery routes without switching devices."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_american-mail-box-in-winter-time-season_6889274.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Postal Services Environments",
+    "useCases": [
+      {
+        "title": "Sorting Accuracy That Reduces Misrouted Mail",
+        "text": "Cuts down on routing errors during high-volume sorting."
+      },
+      {
+        "title": "Real-Time Delivery Route Tracking",
+        "text": "Gives visibility into delivery progress throughout the day."
+      },
+      {
+        "title": "Confirmed Proof of Delivery",
+        "text": "Backs up delivery confirmation with scan-based records."
+      },
+      {
+        "title": "Faster Undeliverable and Return Processing",
+        "text": "Speeds up handling of items that come back through the system."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Postal Services Barcode Scanners Catalog",
+    "shopHeading": "Shop All Postal Services Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "third-party-logistics-3pl": {
+    "slug": "third-party-logistics-3pl",
+    "group": "Logistics & Supply Chain",
+    "pageTitle": "Third-Party Logistics (3PL) - ScanAvenger",
+    "title": "Third-Party Logistics (3PL)",
+    "heroTitle": "Third-Party Logistics (3PL) Barcode Scanners",
+    "heroSubtitle": "A 3PL is only as good as its inventory accuracy across multiple client accounts at once. Mixed labeling formats, cross-docked freight, and client-specific billing all depend on a barcode scanner that reads consistently no matter whose pallet it's on. ScanAvenger's scanners handle Code 128 and GS1-128 labels reliably across varied formats, providing reliable barcode data for inventory and warehouse management workflows.",
+    "heroCta": "Shop All Third-Party Logistics (3PL) Scanners",
+    "heroImage": "/media/us/2026/09/stock-photo-man-driving-forklift-warehouse-all-shelves-boxes.png",
+    "includesHeading": "Shop Barcode Scanners for Third-Party Logistics (3PL) Industry",
+    "includesSubheading": "Our Third-Party Logistics (3PL) Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Built for Continuous Use on Multi-Client Floors",
+        "text": "Impact-resistant housings hold up to high-volume, round-the-clock warehouse activity."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Handles Mixed Labeling Formats Across Client Accounts",
+        "text": "Reads Code 128 and GS1-128 reliably regardless of which client's packaging standard is in use."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Long-Range Cordless Scanning for Cross-Docking",
+        "text": "Speeds up transload operations where freight moves fast between inbound and outbound."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_warehouse-worker-pull-pallet-truck-after-inspects-goods-in_18973528-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Third-Party Logistics (3PL) Environments",
+    "useCases": [
+      {
+        "title": "Keeping Client Inventories Separate and Accurate",
+        "text": "Reduces the mix-ups that come with managing multiple accounts in one facility."
+      },
+      {
+        "title": "Cross-Dock and Transload Accuracy",
+        "text": "Confirms freight is routed to the correct outbound carrier before it leaves the dock."
+      },
+      {
+        "title": "Reliable Scan Data for Client Operations",
+        "text": "Provides accurate barcode data that can be used within inventory, warehouse, and billing systems."
+      },
+      {
+        "title": "Faster Returns and Reverse Logistics",
+        "text": "Speeds up intake and sorting when goods come back through the facility."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Third-Party Logistics (3PL) Barcode Scanners Catalog",
+    "shopHeading": "Our Expanded Third-Party Logistics (3PL) Barcode Scanners Catalog",
+    "reviewsAtBottom": false
+  },
+  "warehousing-distribution": {
+    "slug": "warehousing-distribution",
+    "group": "Logistics & Supply Chain",
+    "pageTitle": "Warehousing & Distribution - ScanAvenger",
+    "title": "Warehousing & Distribution",
+    "heroTitle": "Warehousing & Distribution Barcode Scanners",
+    "heroSubtitle": "One mis-scanned pallet can throw off put away, cycle counts, and outbound shipping for an entire shift. Warehouses need a barcode scanner that keeps up with high-volume receiving and picking without forcing workers to walk back to a fixed station every time a label is scuffed or hard to reach. ScanAvenger's long-range wireless barcode scanners read Code 128 and GS1-128 labels accurately, which matters when you're scanning top-shelf pallets or moving fast through a pick run.",
+    "heroCta": "Shop All Warehousing & Distribution Barcode Scanners",
+    "heroImage": "/media/us/2026/09/stock-photo-man-driving-forklift-warehouse-all-shelves-boxes.png",
+    "includesHeading": "Shop for Warehousing & Distribution Industry",
+    "includesSubheading": "Our Warehousing & Distribution Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Built for Demanding Warehouse Environments",
+        "text": "Impact-resistant housings are built for the daily wear of a working warehouse."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Fast Scanning for Receiving and Inventory",
+        "text": "Quickly reads barcode labels during receiving, picking, packing, and inventory counts."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless Scanning That Keeps Pace With Your WMS",
+        "text": "Bluetooth connectivity syncs scans directly to your inventory management or WMS software without missing a beat."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_warehouse-worker-pull-pallet-truck-after-inspects-goods-in_18973528-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Warehousing & Distribution Environments",
+    "useCases": [
+      {
+        "title": "Faster, More Accurate Receiving",
+        "text": "Match incoming freight against purchase orders and route it to put away without paper checklists."
+      },
+      {
+        "title": "Pick, Pack & Ship Accuracy",
+        "text": "Scan verification at each step cuts down on mis-picks before they reach the customer."
+      },
+      {
+        "title": "Cycle Counting Without Shutting Down Operations",
+        "text": "Handheld scanning keeps inventory counts current without pulling the floor offline."
+      },
+      {
+        "title": "Fast Scanning for Cross-Docking and Transload",
+        "text": "Track pallets as they move from inbound trailer to outbound dock in real time."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Warehousing & Distribution Barcode Scanners Catalog",
+    "shopHeading": "Shop All Warehousing & Distribution Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "banking-financial-services": {
+    "slug": "banking-financial-services",
+    "group": "Public Sector, Healthcare & Finance",
+    "pageTitle": "Banking & Financial Services - ScanAvenger",
+    "title": "Banking & Financial Services",
+    "heroTitle": "Banking & Financial Services Barcode Scanners",
+    "heroSubtitle": "Financial institutions handle a steady flow of documents and forms where custody and compliance both matter. A barcode scanner built for professional office environments makes it possible to track that paper trail without disrupting the branch experience. ScanAvenger's barcode scanners read Code 128 and QR barcodes reliably on document folders and asset tags, supporting audit trails without adding friction to back-office work.",
+    "heroCta": "Shop All Banking & Financial Services Barcode Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_bank-account-in-book-note-with-fountain-pen-for-business_24480870-scaled.png",
+    "includesHeading": "Shop Barcode Scanners for the Banking & Financial Services Industry",
+    "includesSubheading": "Our Banking & Financial Services Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Professional, Low-Profile Housing for Branch Use",
+        "text": "Designed to fit naturally into branch and back-office environments."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Reads Document and Asset Barcodes Accurately",
+        "text": "Captures tracking data reliably for compliance-driven recordkeeping."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless Scanning for Back-Office Workflows",
+        "text": "Speeds up document processing without adding extra steps."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_team-of-business-professionals-working-together-at-office_3185784-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Banking & Financial Services Environments",
+    "useCases": [
+      {
+        "title": "Document Custody Tracking",
+        "text": "Tracks physical document movement for compliance purposes."
+      },
+      {
+        "title": "Branch Equipment and Asset Management",
+        "text": "Keeps branch-level equipment inventories accurate."
+      },
+      {
+        "title": "Scan-Based Audit Trail Support",
+        "text": "Backs up compliance reporting with defensible, scan-level records."
+      },
+      {
+        "title": "Secure Item Checkout Accountability",
+        "text": "Confirms custody of secure files and items at every handoff."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Banking & Financial Services Barcode Scanners Catalog",
+    "shopHeading": "Shop All Banking & Financial Services Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "clinical-diagnostic-laboratories": {
+    "slug": "clinical-diagnostic-laboratories",
+    "group": "Public Sector, Healthcare & Finance",
+    "pageTitle": "Clinical & Diagnostic Laboratories - ScanAvenger",
+    "title": "Clinical & Diagnostic Laboratories",
+    "heroTitle": "Clinical & Diagnostic Laboratories Barcode Scanners",
+    "heroSubtitle": "Laboratories rely on accurate barcode scanning to identify specimens, documents, equipment, and supplies throughout their daily operations. ScanAvenger's barcode scanners provide fast, reliable 1D and 2D scanning for laboratory environments, with cordless models offering flexibility when moving between workstations and processing areas.",
+    "heroCta": "Shop All Clinical & Diagnostic Laboratories Barcode Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_female-doctor-explaining-to-patient-results-of-model-the_46671483-scaled.png",
+    "includesHeading": "Shop Barcode Scanners for the Clinical & Diagnostic Laboratories Industry",
+    "includesSubheading": "Our Clinical & Diagnostic Laboratories Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Durable Housings for Laboratory Use",
+        "text": "Withstand frequent cleaning and exposure to common lab chemicals."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Accurate Reads on Small, Curved Specimen Tubes",
+        "text": "Captures Data Matrix and GS1 labels reliably where other scanners struggle."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless Scanning for High-Volume Sample Processing",
+        "text": "Speeds up specimen handling during busy testing cycles."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_clinic-tablet-and-hands-of-doctor-with-patient-for_52500167-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Clinical & Diagnostic Laboratories Environments",
+    "useCases": [
+      {
+        "title": "Barcode Scanning for Specimen Labels",
+        "text": "Confirms accurate barcode data capture from labeled tubes, containers, and other laboratory items."
+      },
+      {
+        "title": "Sample Tracking Through Every Testing Stage",
+        "text": "Keeps specimens accounted for as they move through the lab workflow."
+      },
+      {
+        "title": "Reagent and Lab Inventory That Stays Current",
+        "text": "Keeps supply levels accurate and audit-ready."
+      },
+      {
+        "title": "Fewer Mismatches Between Specimens and Results",
+        "text": "Scan-verified tracking reduces the risk of a results mix-up."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Clinical & Diagnostic Laboratories Barcode Scanners Catalog",
+    "shopHeading": "Shop All Clinical & Diagnostic Laboratories Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "dental-practices": {
+    "slug": "dental-practices",
+    "group": "Public Sector, Healthcare & Finance",
+    "pageTitle": "Dental Practices - ScanAvenger",
+    "title": "Dental Practices",
+    "heroTitle": "Dental Practices Barcode Scanners",
+    "heroSubtitle": "Sterilization compliance and supply tracking both come down to the same daily habit: scanning instruments and materials consistently. ScanAvenger's barcode scanners read GS1 barcodes reliably on small instrument and supply labels, and the housings withstand the disinfecting that happens between every patient.",
+    "heroCta": "Shop All Dental Practices Barcode Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_composition-of-xray-photo-and-dentist-equipment-and-row-of_39637338-scaled.png",
+    "includesHeading": "Shop Barcode Scanners for Dental Practices",
+    "includesSubheading": "Our Dental Practices Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Easy-to-Clean Design for Clinical Environments",
+        "text": "Suitable for the frequent cleaning required in busy dental practice environments."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Reads 1D & 2D Barcodes on Small Labels",
+        "text": "Captures instrument and supply data accurately for compliance tracking."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless Scanning for Chairside and Sterilization Use",
+        "text": "Speeds up tracking without adding steps to clinical workflow."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/Dentists-office-generated-image-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Dental Practices Environments",
+    "useCases": [
+      {
+        "title": "Dental Supply Inventory Scanning",
+        "text": "Tracks instruments accurately through every sterilization cycle."
+      },
+      {
+        "title": "Dental Supply Inventory That Stays Current",
+        "text": "Keeps stock levels accurate and reduces last-minute reorders."
+      },
+      {
+        "title": "Patient Record and Chart Verification",
+        "text": "Supports accurate matching between records and patients."
+      },
+      {
+        "title": "Equipment Maintenance Scheduling",
+        "text": "Tracks maintenance timelines for clinical equipment."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Dental Practices Barcode Scanners Catalog",
+    "shopHeading": "Shop All Dental Practices Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "education": {
+    "slug": "education",
+    "group": "Public Sector, Healthcare & Finance",
+    "pageTitle": "Education - ScanAvenger",
+    "title": "Education",
+    "heroTitle": "Education Barcode Scanners",
+    "heroSubtitle": "Schools and universities juggle textbooks, laptops, and lab equipment across thousands of students, and a barcode scanner is the fastest way to keep that inventory straight. ScanAvenger's barcode scanners read Code 39 and QR barcodes reliably on textbook and equipment tags, speeding up check-in and check-out at the start and end of every term.",
+    "heroCta": "Shop All Education Barcode Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_book-with-green-board-background_3446045-scaled.png",
+    "includesHeading": "Shop Barcode Scanners for the Education Industry",
+    "includesSubheading": "",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Durable Housing Built for Daily Classroom Use",
+        "text": "Holds up to regular use across classrooms, libraries, and administrative offices."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Reads Textbook and Equipment Tags Accurately",
+        "text": "Compatible with Code 39 and QR standards common across campus systems."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless Scanning for Check-In and Check-Out",
+        "text": "Speeds up high-volume distribution at the start and end of terms."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_an-apple-on-the-books-on-the-table-with-bookshelf-in-the_14239540-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Education Environments",
+    "useCases": [
+      {
+        "title": "Textbook Distribution That Doesn't Bottleneck",
+        "text": "Speeds up check-out and return during the busiest weeks of the term."
+      },
+      {
+        "title": "Technology Asset Tracking Across Campus",
+        "text": "Keeps laptops, tablets, and AV equipment accounted for."
+      },
+      {
+        "title": "Campus Library Circulation",
+        "text": "Speeds up transactions at the library circulation desk."
+      },
+      {
+        "title": "Departmental Inventory Audits",
+        "text": "Keeps asset records accurate and ready for review across departments."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Education Barcode Scanners Catalog",
+    "shopHeading": "Shop All Education Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "government-public-sector": {
+    "slug": "government-public-sector",
+    "group": "Public Sector, Healthcare & Finance",
+    "pageTitle": "Government & Public Sector - ScanAvenger",
+    "title": "Government & Public Sector",
+    "heroTitle": "Barcode Scanners for Government & Public Sector",
+    "heroSubtitle": "Government agencies answer to audits, and audits go faster when asset tracking is accurate from the start. ScanAvenger's barcode scanners read Code 128 and QR barcodes reliably on asset tags and records, giving public sector teams a straightforward way to track equipment and documents across departments without a heavy software lift.",
+    "heroCta": "Shop All Government & Public Sector Barcode Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_the-united-states-of-america-capitol-building-on-a-sunny_2968363-scaled.png",
+    "includesHeading": "Shop Government & Public Sector Barcode Scanners",
+    "includesSubheading": "Our Government & Public Sector Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Durable Housing for Government Work Environments",
+        "text": "Designed for reliable daily use across offices, facilities, and field environments."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Reads Code 128 and QR Tags for Asset Tracking",
+        "text": "Captures asset and records data accurately for audit purposes."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless Scanning for Both Office and Field Work",
+        "text": "Supports asset checks whether staff are at a desk or in the field."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_travel-to-the-cities-of-the-usa_3648944-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Government & Public Sector Environments",
+    "useCases": [
+      {
+        "title": "Asset Tracking & Inventory Management",
+        "text": "Keeps equipment and property records accurate year over year."
+      },
+      {
+        "title": "Document and Records Tracking",
+        "text": "Tracks physical file movement and custody across departments."
+      },
+      {
+        "title": "Equipment Checkout Accountability",
+        "text": "Confirms who has what equipment checked out at any given time."
+      },
+      {
+        "title": "Facilities and Fleet Asset Management",
+        "text": "Tracks vehicles and facility equipment across multiple locations."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Government & Public Sector Barcode Scanners Catalog",
+    "shopHeading": "Shop All Government & Public Sector Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "healthcare-pharmaceutical": {
+    "slug": "healthcare-pharmaceutical",
+    "group": "Public Sector, Healthcare & Finance",
+    "pageTitle": "Healthcare & Pharmaceutical - ScanAvenger",
+    "title": "Healthcare & Pharmaceutical",
+    "heroTitle": "Barcode Scanners for Healthcare & Pharmaceutical Environments",
+    "heroSubtitle": "The healthcare industry protects and improves people's health, quality of life, and ability to participate in society, and accuracy is everything. Our medical barcode scanners help hospitals, pharmacies, labs, and pharmaceutical distributors reduce medication errors, verify patient identity, and track inventory in real time. ScanAvenger's healthcare-grade barcode scanners are built to read GS1 DataMatrix, UDI, and NDC barcodes reliably, even on curved vials and damaged labels, so clinical staff can focus on patient care instead of fighting with equipment.",
+    "heroCta": "Shop All Healthcare & Pharma Scanners",
+    "heroImage": "/media/us/2026/09/Doctor-Symbol-Caduceus.png",
+    "includesHeading": "Shop Healthcare & Pharmaceutical Barcode Scanning Solutions",
+    "includesSubheading": "Our Healthcare & Pharma Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Easy-to-Clean Housing",
+        "text": "Designed for environments where regular cleaning and sanitation are part of the daily workflow."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "GS1 DataMatrix, UDI & NDC Barcode Compatibility",
+        "text": "Every scanner in this range reads the 2D symbologies used across the medical supply chain, including GS1 DataMatrix for pharmaceuticals, FDA Unique Device Identification (UDI) codes, and National Drug Codes (NDC), so lot numbers, expiration dates, and serial numbers are captured accurately every time."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless, Hands-Free Scanning for Clinical Workflows",
+        "text": "Lightweight, cordless designs support barcode medication administration (BCMA), patient wristband verification, and lab specimen tracking, letting nurses, pharmacists, and lab technicians scan quickly at the point of care without added strain."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/pexels-cottonbro-7578800-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Medical & Pharmaceutical Environments",
+    "useCases": [
+      {
+        "title": "Medication Safety at the Point of Care",
+        "text": "Barcode scanning can help healthcare teams efficiently capture patient and medication identification data within compatible clinical workflows."
+      },
+      {
+        "title": "Pharmacy & Hospital Inventory Management",
+        "text": "Barcode scanning helps pharmacy and hospital teams track medication and supply inventory, maintain accurate stock records, and streamline replenishment workflows."
+      },
+      {
+        "title": "Lab Specimen & Sample Tracking",
+        "text": "Reliable 2D imaging reads small, curved, or low-contrast labels on vials and specimen containers, reducing mislabeling risk in busy lab environments."
+      },
+      {
+        "title": "Medical Device & Equipment Asset Tracking",
+        "text": "UDI-compatible scanning helps hospitals track equipment location, maintenance schedules, and usage history across departments."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Healthcare & Pharma Barcode Scanners Catalog",
+    "shopHeading": "Shop All Healthcare & Pharma Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "law-enforcement-evidence-management-barcode": {
+    "slug": "law-enforcement-evidence-management-barcode",
+    "group": "Public Sector, Healthcare & Finance",
+    "pageTitle": "Law Enforcement & Evidence Management Barcode - ScanAvenger",
+    "title": "Law Enforcement & Evidence Management Barcode",
+    "heroTitle": "Law Enforcement & Evidence Management Barcode Scanners",
+    "heroSubtitle": "Chain of custody either holds up or it doesn't, and that comes down to whether evidence tracking is accurate at every handoff. ScanAvenger's rugged barcode scanners read Code 128 and QR barcodes reliably on evidence tags, giving evidence room and field personnel a dependable way to document custody from collection through disposition.",
+    "heroCta": "Shop All Law Enforcement & Evidence Management Barcode Scanners",
+    "heroImage": "/media/us/2026/09/vecteezy_police-car-flashing-lights-closeup-of-photo-with-shallow_35067335-scaled.png",
+    "includesHeading": "Shop for Law Enforcement & Evidence Management Industry",
+    "includesSubheading": "Our Law Enforcement & Evidence Management Scanning Equipment Includes",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Rugged Housings for Field and Evidence Room Use",
+        "text": "Built for reliable performance in both field conditions and controlled storage."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Reads Evidence Tags Accurately at Every Handoff",
+        "text": "Captures tracking data reliably to support a defensible chain of custody."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless Scanning Across Field and Facility Workflows",
+        "text": "Supports scanning wherever evidence is collected, stored, or transferred."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/Law-Enforcement.png",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Law Enforcement & Evidence Management Environments",
+    "useCases": [
+      {
+        "title": "Chain of Custody From Collection Onward",
+        "text": "Tracks evidence accurately from the moment it's collected."
+      },
+      {
+        "title": "Evidence Room Inventory Audits",
+        "text": "Keeps evidence inventories accurate and ready for review."
+      },
+      {
+        "title": "Case File and Property Tracking",
+        "text": "Tracks case-related items through their full lifecycle."
+      },
+      {
+        "title": "Documented Transfer and Release",
+        "text": "Confirms accurate records when evidence is transferred or released."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Law Enforcement & Evidence Management Barcode Scanners Catalog",
+    "shopHeading": "Shop All Law Enforcement & Evidence Management Barcode Scanners",
+    "reviewsAtBottom": false
+  },
+  "libraries": {
+    "slug": "libraries",
+    "group": "Public Sector, Healthcare & Finance",
+    "pageTitle": "Libraries - ScanAvenger",
+    "title": "Libraries",
+    "heroTitle": "Libraries Barcode Scanners",
+    "heroSubtitle": "A library's collection only works if the catalog matches what's actually on the shelf. Circulation desks need a barcode scanner that checks items in and out quickly during rush periods, and shelving staff need the same device to move fast during inventory sweeps. ScanAvenger's scanners read Code 39 and Codabar reliably, the barcode standards most integrated library systems are built around, and the compact housing works well at a public-facing service desk.",
+    "heroCta": "Shop All Barcode Scanners for Libraries",
+    "heroImage": "/media/us/2026/09/vecteezy_greece-2022-books-in-library_11622703-scaled.png",
+    "includesHeading": "Shop Barcode Scanners for Libraries",
+    "includesSubheading": "Why Choose ScanAvenger for Libraries",
+    "includesSlides": [
+      {
+        "icon": "/media/us/2026/09/clean-1.png",
+        "title": "Disinfectant-Ready",
+        "text": "Built for fast, unobtrusive scanning at a busy circulation counter."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-10.svg",
+        "title": "Reads Code 39 and Codabar for Library Systems",
+        "text": "Compatible with the barcode standards most ILS platforms use."
+      },
+      {
+        "icon": "/media/us/2024/03/Shape-9.svg",
+        "title": "Cordless Scanning for Circulation and Shelving",
+        "text": "Speeds up check-in, check-out, and shelf-reading without a wired station."
+      }
+    ],
+    "useCasesImage": "/media/us/2026/09/vecteezy_abstract-blur-and-defocused-bookshelf-in-library_2797003-scaled.jpg",
+    "useCasesHeading": "ScanAvenger Barcode Scanners for Libraries",
+    "useCases": [
+      {
+        "title": "Faster Patron Check-In and Check-Out",
+        "text": "Cuts down on wait times at the circulation desk during peak hours."
+      },
+      {
+        "title": "Shelf Inventory and Collection Audits",
+        "text": "Turns a routine shelf-read into a faster, more accurate process."
+      },
+      {
+        "title": "Interlibrary Loan Tracking",
+        "text": "Keeps items accounted for as they move between branches and partner systems."
+      },
+      {
+        "title": "Overdue and Lost Item Management",
+        "text": "Flags missing or overdue items automatically during routine scans."
+      }
+    ],
+    "useCasesCta": "Explore more",
+    "catalogHeading": "Our Expanded Libraries Barcode Scanners Catalog",
+    "shopHeading": "Shop All Barcode Scanners for Libraries",
+    "reviewsAtBottom": false
+  }
+}

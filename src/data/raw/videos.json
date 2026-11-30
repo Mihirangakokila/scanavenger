@@ -1,0 +1,2595 @@
+[
+  {
+    "id": 7454,
+    "date": "2026-06-10T09:17:38",
+    "date_gmt": "2026-06-10T09:17:38",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=videos&#038;p=7454"
+    },
+    "modified": "2026-06-10T09:40:47",
+    "modified_gmt": "2026-06-10T09:40:47",
+    "slug": "common-questions",
+    "status": "publish",
+    "type": "videos",
+    "link": "https://scanavenger.com/blog/videos/common-questions/",
+    "title": {
+      "rendered": "ScanAvenger &#8211; Common Scanner Questions"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 0,
+    "template": "",
+    "class_list": [
+      "post-7454",
+      "videos",
+      "type-videos",
+      "status-publish",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>ScanAvenger - Common Scanner Questions - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/videos/common-questions/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"ScanAvenger - Common Scanner Questions - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/videos/common-questions/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2026-06-10T09:40:47+00:00\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/common-questions\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/common-questions\\/\",\"name\":\"ScanAvenger - Common Scanner Questions - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"datePublished\":\"2026-06-10T09:17:38+00:00\",\"dateModified\":\"2026-06-10T09:40:47+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/common-questions\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/common-questions\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/common-questions\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Videos\",\"item\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"ScanAvenger &#8211; Common Scanner Questions\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "ScanAvenger - Common Scanner Questions - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/videos/common-questions/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "ScanAvenger - Common Scanner Questions - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/videos/common-questions/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2026-06-10T09:40:47+00:00",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/videos/common-questions/",
+            "url": "https://scanavenger.com/blog/videos/common-questions/",
+            "name": "ScanAvenger - Common Scanner Questions - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "datePublished": "2026-06-10T09:17:38+00:00",
+            "dateModified": "2026-06-10T09:40:47+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/videos/common-questions/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/videos/common-questions/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/videos/common-questions/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Videos",
+                "item": "https://scanavenger.com/blog/videos/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "ScanAvenger &#8211; Common Scanner Questions"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos/7454",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/videos"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=7454"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 3843,
+    "date": "2024-12-11T09:05:37",
+    "date_gmt": "2024-12-11T09:05:37",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=videos&#038;p=3843"
+    },
+    "modified": "2024-12-11T09:05:39",
+    "modified_gmt": "2024-12-11T09:05:39",
+    "slug": "scanavenger-how-to-completely-reset-your-barcode-scanner-to-factory-settings",
+    "status": "publish",
+    "type": "videos",
+    "link": "https://scanavenger.com/blog/videos/scanavenger-how-to-completely-reset-your-barcode-scanner-to-factory-settings/",
+    "title": {
+      "rendered": "ScanAvenger &#8211; how to completely reset your barcode scanner to factory settings"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 0,
+    "template": "",
+    "class_list": [
+      "post-3843",
+      "videos",
+      "type-videos",
+      "status-publish",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>ScanAvenger - how to completely reset your barcode scanner to factory settings - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/videos/scanavenger-how-to-completely-reset-your-barcode-scanner-to-factory-settings/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"ScanAvenger - how to completely reset your barcode scanner to factory settings - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/videos/scanavenger-how-to-completely-reset-your-barcode-scanner-to-factory-settings/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2024-12-11T09:05:39+00:00\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-how-to-completely-reset-your-barcode-scanner-to-factory-settings\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-how-to-completely-reset-your-barcode-scanner-to-factory-settings\\/\",\"name\":\"ScanAvenger - how to completely reset your barcode scanner to factory settings - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"datePublished\":\"2024-12-11T09:05:37+00:00\",\"dateModified\":\"2024-12-11T09:05:39+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-how-to-completely-reset-your-barcode-scanner-to-factory-settings\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-how-to-completely-reset-your-barcode-scanner-to-factory-settings\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-how-to-completely-reset-your-barcode-scanner-to-factory-settings\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Videos\",\"item\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"ScanAvenger &#8211; how to completely reset your barcode scanner to factory settings\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "ScanAvenger - how to completely reset your barcode scanner to factory settings - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/videos/scanavenger-how-to-completely-reset-your-barcode-scanner-to-factory-settings/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "ScanAvenger - how to completely reset your barcode scanner to factory settings - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/videos/scanavenger-how-to-completely-reset-your-barcode-scanner-to-factory-settings/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2024-12-11T09:05:39+00:00",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/videos/scanavenger-how-to-completely-reset-your-barcode-scanner-to-factory-settings/",
+            "url": "https://scanavenger.com/blog/videos/scanavenger-how-to-completely-reset-your-barcode-scanner-to-factory-settings/",
+            "name": "ScanAvenger - how to completely reset your barcode scanner to factory settings - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "datePublished": "2024-12-11T09:05:37+00:00",
+            "dateModified": "2024-12-11T09:05:39+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/videos/scanavenger-how-to-completely-reset-your-barcode-scanner-to-factory-settings/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/videos/scanavenger-how-to-completely-reset-your-barcode-scanner-to-factory-settings/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/videos/scanavenger-how-to-completely-reset-your-barcode-scanner-to-factory-settings/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Videos",
+                "item": "https://scanavenger.com/blog/videos/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "ScanAvenger &#8211; how to completely reset your barcode scanner to factory settings"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos/3843",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/videos"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=3843"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 3842,
+    "date": "2024-12-11T09:04:31",
+    "date_gmt": "2024-12-11T09:04:31",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=videos&#038;p=3842"
+    },
+    "modified": "2024-12-11T09:04:33",
+    "modified_gmt": "2024-12-11T09:04:33",
+    "slug": "how-to-connect-your-scanner-with-your-phone-through-bluetooth",
+    "status": "publish",
+    "type": "videos",
+    "link": "https://scanavenger.com/blog/videos/how-to-connect-your-scanner-with-your-phone-through-bluetooth/",
+    "title": {
+      "rendered": "How to connect your scanner with your phone through Bluetooth"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 0,
+    "template": "",
+    "class_list": [
+      "post-3842",
+      "videos",
+      "type-videos",
+      "status-publish",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>How to connect your scanner with your phone through Bluetooth - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/videos/how-to-connect-your-scanner-with-your-phone-through-bluetooth/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"How to connect your scanner with your phone through Bluetooth - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/videos/how-to-connect-your-scanner-with-your-phone-through-bluetooth/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2024-12-11T09:04:33+00:00\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-your-scanner-with-your-phone-through-bluetooth\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-your-scanner-with-your-phone-through-bluetooth\\/\",\"name\":\"How to connect your scanner with your phone through Bluetooth - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"datePublished\":\"2024-12-11T09:04:31+00:00\",\"dateModified\":\"2024-12-11T09:04:33+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-your-scanner-with-your-phone-through-bluetooth\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-your-scanner-with-your-phone-through-bluetooth\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-your-scanner-with-your-phone-through-bluetooth\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Videos\",\"item\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to connect your scanner with your phone through Bluetooth\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "How to connect your scanner with your phone through Bluetooth - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/videos/how-to-connect-your-scanner-with-your-phone-through-bluetooth/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "How to connect your scanner with your phone through Bluetooth - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/videos/how-to-connect-your-scanner-with-your-phone-through-bluetooth/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2024-12-11T09:04:33+00:00",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-your-scanner-with-your-phone-through-bluetooth/",
+            "url": "https://scanavenger.com/blog/videos/how-to-connect-your-scanner-with-your-phone-through-bluetooth/",
+            "name": "How to connect your scanner with your phone through Bluetooth - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "datePublished": "2024-12-11T09:04:31+00:00",
+            "dateModified": "2024-12-11T09:04:33+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-your-scanner-with-your-phone-through-bluetooth/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/videos/how-to-connect-your-scanner-with-your-phone-through-bluetooth/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-your-scanner-with-your-phone-through-bluetooth/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Videos",
+                "item": "https://scanavenger.com/blog/videos/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "How to connect your scanner with your phone through Bluetooth"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos/3842",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/videos"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=3842"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 3841,
+    "date": "2024-12-11T09:03:31",
+    "date_gmt": "2024-12-11T09:03:31",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=videos&#038;p=3841"
+    },
+    "modified": "2024-12-11T09:03:33",
+    "modified_gmt": "2024-12-11T09:03:33",
+    "slug": "scanavenger-wireless-bluetooth-troubleshooting-steps",
+    "status": "publish",
+    "type": "videos",
+    "link": "https://scanavenger.com/blog/videos/scanavenger-wireless-bluetooth-troubleshooting-steps/",
+    "title": {
+      "rendered": "ScanAvenger Wireless/Bluetooth troubleshooting steps"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 0,
+    "template": "",
+    "class_list": [
+      "post-3841",
+      "videos",
+      "type-videos",
+      "status-publish",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>ScanAvenger Wireless/Bluetooth troubleshooting steps - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/videos/scanavenger-wireless-bluetooth-troubleshooting-steps/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"ScanAvenger Wireless/Bluetooth troubleshooting steps - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/videos/scanavenger-wireless-bluetooth-troubleshooting-steps/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2024-12-11T09:03:33+00:00\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-wireless-bluetooth-troubleshooting-steps\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-wireless-bluetooth-troubleshooting-steps\\/\",\"name\":\"ScanAvenger Wireless\\/Bluetooth troubleshooting steps - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"datePublished\":\"2024-12-11T09:03:31+00:00\",\"dateModified\":\"2024-12-11T09:03:33+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-wireless-bluetooth-troubleshooting-steps\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-wireless-bluetooth-troubleshooting-steps\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-wireless-bluetooth-troubleshooting-steps\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Videos\",\"item\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"ScanAvenger Wireless\\/Bluetooth troubleshooting steps\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "ScanAvenger Wireless/Bluetooth troubleshooting steps - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/videos/scanavenger-wireless-bluetooth-troubleshooting-steps/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "ScanAvenger Wireless/Bluetooth troubleshooting steps - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/videos/scanavenger-wireless-bluetooth-troubleshooting-steps/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2024-12-11T09:03:33+00:00",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/videos/scanavenger-wireless-bluetooth-troubleshooting-steps/",
+            "url": "https://scanavenger.com/blog/videos/scanavenger-wireless-bluetooth-troubleshooting-steps/",
+            "name": "ScanAvenger Wireless/Bluetooth troubleshooting steps - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "datePublished": "2024-12-11T09:03:31+00:00",
+            "dateModified": "2024-12-11T09:03:33+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/videos/scanavenger-wireless-bluetooth-troubleshooting-steps/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/videos/scanavenger-wireless-bluetooth-troubleshooting-steps/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/videos/scanavenger-wireless-bluetooth-troubleshooting-steps/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Videos",
+                "item": "https://scanavenger.com/blog/videos/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "ScanAvenger Wireless/Bluetooth troubleshooting steps"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos/3841",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/videos"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=3841"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 3829,
+    "date": "2024-12-09T14:57:20",
+    "date_gmt": "2024-12-09T14:57:20",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=videos&#038;p=3829"
+    },
+    "modified": "2024-12-09T14:57:21",
+    "modified_gmt": "2024-12-09T14:57:21",
+    "slug": "scanavenger-sa9200-1d2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps",
+    "status": "publish",
+    "type": "videos",
+    "link": "https://scanavenger.com/blog/videos/scanavenger-sa9200-1d2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/",
+    "title": {
+      "rendered": "ScanAvenger SA9200 1D&#038;2D QR code Handheld barcode scanner &#8211; Wireless Connection Factory Reset Steps"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 0,
+    "template": "",
+    "class_list": [
+      "post-3829",
+      "videos",
+      "type-videos",
+      "status-publish",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>ScanAvenger SA9200 1D&amp;2D QR code Handheld barcode scanner - Wireless Connection Factory Reset Steps - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/videos/scanavenger-sa9200-1d2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"ScanAvenger SA9200 1D&amp;2D QR code Handheld barcode scanner - Wireless Connection Factory Reset Steps - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/videos/scanavenger-sa9200-1d2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2024-12-09T14:57:21+00:00\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-sa9200-1d2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-sa9200-1d2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps\\/\",\"name\":\"ScanAvenger SA9200 1D&2D QR code Handheld barcode scanner - Wireless Connection Factory Reset Steps - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"datePublished\":\"2024-12-09T14:57:20+00:00\",\"dateModified\":\"2024-12-09T14:57:21+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-sa9200-1d2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-sa9200-1d2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-sa9200-1d2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Videos\",\"item\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"ScanAvenger SA9200 1D&#038;2D QR code Handheld barcode scanner &#8211; Wireless Connection Factory Reset Steps\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "ScanAvenger SA9200 1D&2D QR code Handheld barcode scanner - Wireless Connection Factory Reset Steps - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/videos/scanavenger-sa9200-1d2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "ScanAvenger SA9200 1D&2D QR code Handheld barcode scanner - Wireless Connection Factory Reset Steps - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/videos/scanavenger-sa9200-1d2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2024-12-09T14:57:21+00:00",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/videos/scanavenger-sa9200-1d2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/",
+            "url": "https://scanavenger.com/blog/videos/scanavenger-sa9200-1d2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/",
+            "name": "ScanAvenger SA9200 1D&2D QR code Handheld barcode scanner - Wireless Connection Factory Reset Steps - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "datePublished": "2024-12-09T14:57:20+00:00",
+            "dateModified": "2024-12-09T14:57:21+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/videos/scanavenger-sa9200-1d2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/videos/scanavenger-sa9200-1d2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/videos/scanavenger-sa9200-1d2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Videos",
+                "item": "https://scanavenger.com/blog/videos/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "ScanAvenger SA9200 1D&#038;2D QR code Handheld barcode scanner &#8211; Wireless Connection Factory Reset Steps"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos/3829",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/videos"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=3829"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 309,
+    "date": "2023-10-05T23:43:01",
+    "date_gmt": "2023-10-05T23:43:01",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=videos&#038;p=309"
+    },
+    "modified": "2024-09-10T14:44:20",
+    "modified_gmt": "2024-09-10T14:44:20",
+    "slug": "how-to-connect-scanavenger-barcode-scanner-to-pc-via-wireless-usb-cable-bluetooth-sa1100-sa8800-sa8900-sa9000",
+    "status": "publish",
+    "type": "videos",
+    "link": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-barcode-scanner-to-pc-via-wireless-usb-cable-bluetooth-sa1100-sa8800-sa8900-sa9000/",
+    "title": {
+      "rendered": "How to connect ScanAvenger barcode scaner to PC via wireless/USB cable/Bluetooth (SA1100, SA8800, SA8900, SA9000)"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 0,
+    "template": "",
+    "class_list": [
+      "post-309",
+      "videos",
+      "type-videos",
+      "status-publish",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>How to connect ScanAvenger barcode scaner to PC via wireless/USB cable/Bluetooth (SA1100, SA8800, SA8900, SA9000) - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/videos/how-to-connect-scanavenger-barcode-scanner-to-pc-via-wireless-usb-cable-bluetooth-sa1100-sa8800-sa8900-sa9000/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"How to connect ScanAvenger barcode scaner to PC via wireless/USB cable/Bluetooth (SA1100, SA8800, SA8900, SA9000) - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/videos/how-to-connect-scanavenger-barcode-scanner-to-pc-via-wireless-usb-cable-bluetooth-sa1100-sa8800-sa8900-sa9000/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2024-09-10T14:44:20+00:00\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-barcode-scanner-to-pc-via-wireless-usb-cable-bluetooth-sa1100-sa8800-sa8900-sa9000\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-barcode-scanner-to-pc-via-wireless-usb-cable-bluetooth-sa1100-sa8800-sa8900-sa9000\\/\",\"name\":\"How to connect ScanAvenger barcode scaner to PC via wireless\\/USB cable\\/Bluetooth (SA1100, SA8800, SA8900, SA9000) - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"datePublished\":\"2023-10-05T23:43:01+00:00\",\"dateModified\":\"2024-09-10T14:44:20+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-barcode-scanner-to-pc-via-wireless-usb-cable-bluetooth-sa1100-sa8800-sa8900-sa9000\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-barcode-scanner-to-pc-via-wireless-usb-cable-bluetooth-sa1100-sa8800-sa8900-sa9000\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-barcode-scanner-to-pc-via-wireless-usb-cable-bluetooth-sa1100-sa8800-sa8900-sa9000\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Videos\",\"item\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to connect ScanAvenger barcode scaner to PC via wireless\\/USB cable\\/Bluetooth (SA1100, SA8800, SA8900, SA9000)\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "How to connect ScanAvenger barcode scaner to PC via wireless/USB cable/Bluetooth (SA1100, SA8800, SA8900, SA9000) - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-barcode-scanner-to-pc-via-wireless-usb-cable-bluetooth-sa1100-sa8800-sa8900-sa9000/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "How to connect ScanAvenger barcode scaner to PC via wireless/USB cable/Bluetooth (SA1100, SA8800, SA8900, SA9000) - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-barcode-scanner-to-pc-via-wireless-usb-cable-bluetooth-sa1100-sa8800-sa8900-sa9000/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2024-09-10T14:44:20+00:00",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-barcode-scanner-to-pc-via-wireless-usb-cable-bluetooth-sa1100-sa8800-sa8900-sa9000/",
+            "url": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-barcode-scanner-to-pc-via-wireless-usb-cable-bluetooth-sa1100-sa8800-sa8900-sa9000/",
+            "name": "How to connect ScanAvenger barcode scaner to PC via wireless/USB cable/Bluetooth (SA1100, SA8800, SA8900, SA9000) - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "datePublished": "2023-10-05T23:43:01+00:00",
+            "dateModified": "2024-09-10T14:44:20+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-barcode-scanner-to-pc-via-wireless-usb-cable-bluetooth-sa1100-sa8800-sa8900-sa9000/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-barcode-scanner-to-pc-via-wireless-usb-cable-bluetooth-sa1100-sa8800-sa8900-sa9000/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-barcode-scanner-to-pc-via-wireless-usb-cable-bluetooth-sa1100-sa8800-sa8900-sa9000/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Videos",
+                "item": "https://scanavenger.com/blog/videos/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "How to connect ScanAvenger barcode scaner to PC via wireless/USB cable/Bluetooth (SA1100, SA8800, SA8900, SA9000)"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos/309",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/videos"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=309"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 308,
+    "date": "2023-10-05T23:42:51",
+    "date_gmt": "2023-10-05T23:42:51",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=videos&#038;p=308"
+    },
+    "modified": "2024-12-11T08:57:12",
+    "modified_gmt": "2024-12-11T08:57:12",
+    "slug": "how-to-connect-scanavenger-sa9100-series-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link",
+    "status": "publish",
+    "type": "videos",
+    "link": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9100-series-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/",
+    "title": {
+      "rendered": "ScanAvenger SA8800 1D&#038;2D QR code Handheld barcode scanner &#8211; Bluetooth Connection Factory Reset Steps"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 0,
+    "template": "",
+    "class_list": [
+      "post-308",
+      "videos",
+      "type-videos",
+      "status-publish",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>ScanAvenger SA8800 1D&amp;2D QR code Handheld barcode scanner - Bluetooth Connection Factory Reset Steps - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9100-series-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"ScanAvenger SA8800 1D&amp;2D QR code Handheld barcode scanner - Bluetooth Connection Factory Reset Steps - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9100-series-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2024-12-11T08:57:12+00:00\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9100-series-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9100-series-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link\\/\",\"name\":\"ScanAvenger SA8800 1D&2D QR code Handheld barcode scanner - Bluetooth Connection Factory Reset Steps - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"datePublished\":\"2023-10-05T23:42:51+00:00\",\"dateModified\":\"2024-12-11T08:57:12+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9100-series-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9100-series-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9100-series-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Videos\",\"item\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"ScanAvenger SA8800 1D&#038;2D QR code Handheld barcode scanner &#8211; Bluetooth Connection Factory Reset Steps\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "ScanAvenger SA8800 1D&2D QR code Handheld barcode scanner - Bluetooth Connection Factory Reset Steps - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9100-series-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "ScanAvenger SA8800 1D&2D QR code Handheld barcode scanner - Bluetooth Connection Factory Reset Steps - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9100-series-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2024-12-11T08:57:12+00:00",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9100-series-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/",
+            "url": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9100-series-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/",
+            "name": "ScanAvenger SA8800 1D&2D QR code Handheld barcode scanner - Bluetooth Connection Factory Reset Steps - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "datePublished": "2023-10-05T23:42:51+00:00",
+            "dateModified": "2024-12-11T08:57:12+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9100-series-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9100-series-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9100-series-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Videos",
+                "item": "https://scanavenger.com/blog/videos/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "ScanAvenger SA8800 1D&#038;2D QR code Handheld barcode scanner &#8211; Bluetooth Connection Factory Reset Steps"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos/308",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/videos"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=308"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 307,
+    "date": "2023-10-05T23:42:41",
+    "date_gmt": "2023-10-05T23:42:41",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=videos&#038;p=307"
+    },
+    "modified": "2024-09-10T14:46:46",
+    "modified_gmt": "2024-09-10T14:46:46",
+    "slug": "scanavenger-sa8800-1d-and-2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps",
+    "status": "publish",
+    "type": "videos",
+    "link": "https://scanavenger.com/blog/videos/scanavenger-sa8800-1d-and-2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/",
+    "title": {
+      "rendered": "ScanAvenger SA8800 1D&#038;2D QR code Handheld barcode scanner &#8211; Wireless Connection Factory Reset Steps"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 0,
+    "template": "",
+    "class_list": [
+      "post-307",
+      "videos",
+      "type-videos",
+      "status-publish",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>ScanAvenger SA8800 1D&amp;2D QR code Handheld barcode scanner - Wireless Connection Factory Reset Steps - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/videos/scanavenger-sa8800-1d-and-2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"ScanAvenger SA8800 1D&amp;2D QR code Handheld barcode scanner - Wireless Connection Factory Reset Steps - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/videos/scanavenger-sa8800-1d-and-2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2024-09-10T14:46:46+00:00\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-sa8800-1d-and-2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-sa8800-1d-and-2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps\\/\",\"name\":\"ScanAvenger SA8800 1D&2D QR code Handheld barcode scanner - Wireless Connection Factory Reset Steps - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"datePublished\":\"2023-10-05T23:42:41+00:00\",\"dateModified\":\"2024-09-10T14:46:46+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-sa8800-1d-and-2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-sa8800-1d-and-2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/scanavenger-sa8800-1d-and-2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Videos\",\"item\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"ScanAvenger SA8800 1D&#038;2D QR code Handheld barcode scanner &#8211; Wireless Connection Factory Reset Steps\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "ScanAvenger SA8800 1D&2D QR code Handheld barcode scanner - Wireless Connection Factory Reset Steps - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/videos/scanavenger-sa8800-1d-and-2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "ScanAvenger SA8800 1D&2D QR code Handheld barcode scanner - Wireless Connection Factory Reset Steps - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/videos/scanavenger-sa8800-1d-and-2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2024-09-10T14:46:46+00:00",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/videos/scanavenger-sa8800-1d-and-2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/",
+            "url": "https://scanavenger.com/blog/videos/scanavenger-sa8800-1d-and-2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/",
+            "name": "ScanAvenger SA8800 1D&2D QR code Handheld barcode scanner - Wireless Connection Factory Reset Steps - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "datePublished": "2023-10-05T23:42:41+00:00",
+            "dateModified": "2024-09-10T14:46:46+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/videos/scanavenger-sa8800-1d-and-2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/videos/scanavenger-sa8800-1d-and-2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/videos/scanavenger-sa8800-1d-and-2d-qr-code-handheld-barcode-scanner-wireless-connection-factory-reset-steps/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Videos",
+                "item": "https://scanavenger.com/blog/videos/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "ScanAvenger SA8800 1D&#038;2D QR code Handheld barcode scanner &#8211; Wireless Connection Factory Reset Steps"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos/307",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/videos"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=307"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 157,
+    "date": "2023-09-25T08:08:06",
+    "date_gmt": "2023-09-25T08:08:06",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=videos&#038;p=157"
+    },
+    "modified": "2024-12-09T15:47:46",
+    "modified_gmt": "2024-12-09T15:47:46",
+    "slug": "how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7",
+    "status": "publish",
+    "type": "videos",
+    "link": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7/",
+    "title": {
+      "rendered": "ScanAvenger AS8900 Series &#8211; How to Pair with Cable / Wireless Dongle- Barcode Scanner"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 159,
+    "template": "",
+    "class_list": [
+      "post-157",
+      "videos",
+      "type-videos",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>ScanAvenger AS8900 Series - How to Pair with Cable / Wireless Dongle- Barcode Scanner - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"ScanAvenger AS8900 Series - How to Pair with Cable / Wireless Dongle- Barcode Scanner - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2024-12-09T15:47:46+00:00\" />\n<meta property=\"og:image\" content=\"https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-252.png\" />\n\t<meta property=\"og:image:width\" content=\"363\" />\n\t<meta property=\"og:image:height\" content=\"242\" />\n\t<meta property=\"og:image:type\" content=\"image/png\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"1 minute\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7\\/\",\"name\":\"ScanAvenger AS8900 Series - How to Pair with Cable \\/ Wireless Dongle- Barcode Scanner - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/Rectangle-252.png\",\"datePublished\":\"2023-09-25T08:08:06+00:00\",\"dateModified\":\"2024-12-09T15:47:46+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7\\/#primaryimage\",\"url\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/Rectangle-252.png\",\"contentUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/Rectangle-252.png\",\"width\":363,\"height\":242},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Videos\",\"item\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"ScanAvenger AS8900 Series &#8211; How to Pair with Cable \\/ Wireless Dongle- Barcode Scanner\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "ScanAvenger AS8900 Series - How to Pair with Cable / Wireless Dongle- Barcode Scanner - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "ScanAvenger AS8900 Series - How to Pair with Cable / Wireless Dongle- Barcode Scanner - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2024-12-09T15:47:46+00:00",
+      "og_image": [
+        {
+          "width": 363,
+          "height": 242,
+          "url": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-252.png",
+          "type": "image/png"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "1 minute"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7/",
+            "url": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7/",
+            "name": "ScanAvenger AS8900 Series - How to Pair with Cable / Wireless Dongle- Barcode Scanner - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7/#primaryimage"
+            },
+            "image": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7/#primaryimage"
+            },
+            "thumbnailUrl": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-252.png",
+            "datePublished": "2023-09-25T08:08:06+00:00",
+            "dateModified": "2024-12-09T15:47:46+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7/#primaryimage",
+            "url": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-252.png",
+            "contentUrl": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-252.png",
+            "width": 363,
+            "height": 242
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-7/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Videos",
+                "item": "https://scanavenger.com/blog/videos/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "ScanAvenger AS8900 Series &#8211; How to Pair with Cable / Wireless Dongle- Barcode Scanner"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos/157",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/videos"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://scanavenger.com/wp-json/wp/v2/media/159"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=157"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 158,
+    "date": "2023-09-25T08:07:26",
+    "date_gmt": "2023-09-25T08:07:26",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=videos&#038;p=158"
+    },
+    "modified": "2024-12-09T15:56:14",
+    "modified_gmt": "2024-12-09T15:56:14",
+    "slug": "how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6",
+    "status": "publish",
+    "type": "videos",
+    "link": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6/",
+    "title": {
+      "rendered": "ScanAvenger SA3500 &#038; SA3600 1D Barcode Scanners &#8211; Wireless Connection Factory Reset Steps"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 159,
+    "template": "",
+    "class_list": [
+      "post-158",
+      "videos",
+      "type-videos",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>ScanAvenger SA3500 &amp; SA3600 1D Barcode Scanners - Wireless Connection Factory Reset Steps - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"ScanAvenger SA3500 &amp; SA3600 1D Barcode Scanners - Wireless Connection Factory Reset Steps - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2024-12-09T15:56:14+00:00\" />\n<meta property=\"og:image\" content=\"https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-252.png\" />\n\t<meta property=\"og:image:width\" content=\"363\" />\n\t<meta property=\"og:image:height\" content=\"242\" />\n\t<meta property=\"og:image:type\" content=\"image/png\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"1 minute\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6\\/\",\"name\":\"ScanAvenger SA3500 & SA3600 1D Barcode Scanners - Wireless Connection Factory Reset Steps - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/Rectangle-252.png\",\"datePublished\":\"2023-09-25T08:07:26+00:00\",\"dateModified\":\"2024-12-09T15:56:14+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6\\/#primaryimage\",\"url\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/Rectangle-252.png\",\"contentUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/Rectangle-252.png\",\"width\":363,\"height\":242},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Videos\",\"item\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"ScanAvenger SA3500 &#038; SA3600 1D Barcode Scanners &#8211; Wireless Connection Factory Reset Steps\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "ScanAvenger SA3500 & SA3600 1D Barcode Scanners - Wireless Connection Factory Reset Steps - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "ScanAvenger SA3500 & SA3600 1D Barcode Scanners - Wireless Connection Factory Reset Steps - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2024-12-09T15:56:14+00:00",
+      "og_image": [
+        {
+          "width": 363,
+          "height": 242,
+          "url": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-252.png",
+          "type": "image/png"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "1 minute"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6/",
+            "url": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6/",
+            "name": "ScanAvenger SA3500 & SA3600 1D Barcode Scanners - Wireless Connection Factory Reset Steps - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6/#primaryimage"
+            },
+            "image": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6/#primaryimage"
+            },
+            "thumbnailUrl": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-252.png",
+            "datePublished": "2023-09-25T08:07:26+00:00",
+            "dateModified": "2024-12-09T15:56:14+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6/#primaryimage",
+            "url": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-252.png",
+            "contentUrl": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-252.png",
+            "width": 363,
+            "height": 242
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-6/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Videos",
+                "item": "https://scanavenger.com/blog/videos/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "ScanAvenger SA3500 &#038; SA3600 1D Barcode Scanners &#8211; Wireless Connection Factory Reset Steps"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos/158",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/videos"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://scanavenger.com/wp-json/wp/v2/media/159"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=158"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 156,
+    "date": "2023-09-25T08:07:06",
+    "date_gmt": "2023-09-25T08:07:06",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=videos&#038;p=156"
+    },
+    "modified": "2024-12-11T08:59:03",
+    "modified_gmt": "2024-12-11T08:59:03",
+    "slug": "how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5",
+    "status": "publish",
+    "type": "videos",
+    "link": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5/",
+    "title": {
+      "rendered": "ScanAvenger SA3500 &#038; SA3600 1D Barcode Scanners &#8211; Bluetooth Connection Factory Reset Steps"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 48,
+    "template": "",
+    "class_list": [
+      "post-156",
+      "videos",
+      "type-videos",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>ScanAvenger SA3500 &amp; SA3600 1D Barcode Scanners - Bluetooth Connection Factory Reset Steps - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"ScanAvenger SA3500 &amp; SA3600 1D Barcode Scanners - Bluetooth Connection Factory Reset Steps - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2024-12-11T08:59:03+00:00\" />\n<meta property=\"og:image\" content=\"https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-33-1.png\" />\n\t<meta property=\"og:image:width\" content=\"245\" />\n\t<meta property=\"og:image:height\" content=\"245\" />\n\t<meta property=\"og:image:type\" content=\"image/png\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"1 minute\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5\\/\",\"name\":\"ScanAvenger SA3500 & SA3600 1D Barcode Scanners - Bluetooth Connection Factory Reset Steps - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/Rectangle-33-1.png\",\"datePublished\":\"2023-09-25T08:07:06+00:00\",\"dateModified\":\"2024-12-11T08:59:03+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5\\/#primaryimage\",\"url\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/Rectangle-33-1.png\",\"contentUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/Rectangle-33-1.png\",\"width\":245,\"height\":245},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Videos\",\"item\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"ScanAvenger SA3500 &#038; SA3600 1D Barcode Scanners &#8211; Bluetooth Connection Factory Reset Steps\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "ScanAvenger SA3500 & SA3600 1D Barcode Scanners - Bluetooth Connection Factory Reset Steps - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "ScanAvenger SA3500 & SA3600 1D Barcode Scanners - Bluetooth Connection Factory Reset Steps - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2024-12-11T08:59:03+00:00",
+      "og_image": [
+        {
+          "width": 245,
+          "height": 245,
+          "url": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-33-1.png",
+          "type": "image/png"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "1 minute"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5/",
+            "url": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5/",
+            "name": "ScanAvenger SA3500 & SA3600 1D Barcode Scanners - Bluetooth Connection Factory Reset Steps - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5/#primaryimage"
+            },
+            "image": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5/#primaryimage"
+            },
+            "thumbnailUrl": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-33-1.png",
+            "datePublished": "2023-09-25T08:07:06+00:00",
+            "dateModified": "2024-12-11T08:59:03+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5/#primaryimage",
+            "url": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-33-1.png",
+            "contentUrl": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-33-1.png",
+            "width": 245,
+            "height": 245
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-5/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Videos",
+                "item": "https://scanavenger.com/blog/videos/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "ScanAvenger SA3500 &#038; SA3600 1D Barcode Scanners &#8211; Bluetooth Connection Factory Reset Steps"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos/156",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/videos"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://scanavenger.com/wp-json/wp/v2/media/48"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=156"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 155,
+    "date": "2023-09-25T08:06:59",
+    "date_gmt": "2023-09-25T08:06:59",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=videos&#038;p=155"
+    },
+    "modified": "2024-12-11T08:38:44",
+    "modified_gmt": "2024-12-11T08:38:44",
+    "slug": "how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4",
+    "status": "publish",
+    "type": "videos",
+    "link": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4/",
+    "title": {
+      "rendered": "SA1100 ScanAvenger QR Mini Barcode Scanner &#8211; Bluetooth Connection Factory Reset Steps"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 44,
+    "template": "",
+    "class_list": [
+      "post-155",
+      "videos",
+      "type-videos",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>SA1100 ScanAvenger QR Mini Barcode Scanner - Bluetooth Connection Factory Reset Steps - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"SA1100 ScanAvenger QR Mini Barcode Scanner - Bluetooth Connection Factory Reset Steps - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2024-12-11T08:38:44+00:00\" />\n<meta property=\"og:image\" content=\"https://scanavenger.com/wp-content/uploads/2023/09/001-no-icons-2.png\" />\n\t<meta property=\"og:image:width\" content=\"439\" />\n\t<meta property=\"og:image:height\" content=\"475\" />\n\t<meta property=\"og:image:type\" content=\"image/png\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"1 minute\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4\\/\",\"name\":\"SA1100 ScanAvenger QR Mini Barcode Scanner - Bluetooth Connection Factory Reset Steps - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/001-no-icons-2.png\",\"datePublished\":\"2023-09-25T08:06:59+00:00\",\"dateModified\":\"2024-12-11T08:38:44+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4\\/#primaryimage\",\"url\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/001-no-icons-2.png\",\"contentUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/001-no-icons-2.png\",\"width\":439,\"height\":475},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Videos\",\"item\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"SA1100 ScanAvenger QR Mini Barcode Scanner &#8211; Bluetooth Connection Factory Reset Steps\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "SA1100 ScanAvenger QR Mini Barcode Scanner - Bluetooth Connection Factory Reset Steps - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "SA1100 ScanAvenger QR Mini Barcode Scanner - Bluetooth Connection Factory Reset Steps - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2024-12-11T08:38:44+00:00",
+      "og_image": [
+        {
+          "width": 439,
+          "height": 475,
+          "url": "https://scanavenger.com/wp-content/uploads/2023/09/001-no-icons-2.png",
+          "type": "image/png"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "1 minute"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4/",
+            "url": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4/",
+            "name": "SA1100 ScanAvenger QR Mini Barcode Scanner - Bluetooth Connection Factory Reset Steps - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4/#primaryimage"
+            },
+            "image": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4/#primaryimage"
+            },
+            "thumbnailUrl": "https://scanavenger.com/wp-content/uploads/2023/09/001-no-icons-2.png",
+            "datePublished": "2023-09-25T08:06:59+00:00",
+            "dateModified": "2024-12-11T08:38:44+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4/#primaryimage",
+            "url": "https://scanavenger.com/wp-content/uploads/2023/09/001-no-icons-2.png",
+            "contentUrl": "https://scanavenger.com/wp-content/uploads/2023/09/001-no-icons-2.png",
+            "width": 439,
+            "height": 475
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-4/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Videos",
+                "item": "https://scanavenger.com/blog/videos/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "SA1100 ScanAvenger QR Mini Barcode Scanner &#8211; Bluetooth Connection Factory Reset Steps"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos/155",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/videos"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://scanavenger.com/wp-json/wp/v2/media/44"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=155"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 154,
+    "date": "2023-09-25T08:06:50",
+    "date_gmt": "2023-09-25T08:06:50",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=videos&#038;p=154"
+    },
+    "modified": "2024-12-11T08:41:57",
+    "modified_gmt": "2024-12-11T08:41:57",
+    "slug": "how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3",
+    "status": "publish",
+    "type": "videos",
+    "link": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3/",
+    "title": {
+      "rendered": "SA1000 ScanAvenger 1D Mini Barcode Scanner &#8211; Wireless Connection Factory Reset Steps"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 159,
+    "template": "",
+    "class_list": [
+      "post-154",
+      "videos",
+      "type-videos",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>SA1000 ScanAvenger 1D Mini Barcode Scanner - Wireless Connection Factory Reset Steps - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"SA1000 ScanAvenger 1D Mini Barcode Scanner - Wireless Connection Factory Reset Steps - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2024-12-11T08:41:57+00:00\" />\n<meta property=\"og:image\" content=\"https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-252.png\" />\n\t<meta property=\"og:image:width\" content=\"363\" />\n\t<meta property=\"og:image:height\" content=\"242\" />\n\t<meta property=\"og:image:type\" content=\"image/png\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"1 minute\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3\\/\",\"name\":\"SA1000 ScanAvenger 1D Mini Barcode Scanner - Wireless Connection Factory Reset Steps - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/Rectangle-252.png\",\"datePublished\":\"2023-09-25T08:06:50+00:00\",\"dateModified\":\"2024-12-11T08:41:57+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3\\/#primaryimage\",\"url\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/Rectangle-252.png\",\"contentUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/Rectangle-252.png\",\"width\":363,\"height\":242},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Videos\",\"item\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"SA1000 ScanAvenger 1D Mini Barcode Scanner &#8211; Wireless Connection Factory Reset Steps\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "SA1000 ScanAvenger 1D Mini Barcode Scanner - Wireless Connection Factory Reset Steps - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "SA1000 ScanAvenger 1D Mini Barcode Scanner - Wireless Connection Factory Reset Steps - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2024-12-11T08:41:57+00:00",
+      "og_image": [
+        {
+          "width": 363,
+          "height": 242,
+          "url": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-252.png",
+          "type": "image/png"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "1 minute"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3/",
+            "url": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3/",
+            "name": "SA1000 ScanAvenger 1D Mini Barcode Scanner - Wireless Connection Factory Reset Steps - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3/#primaryimage"
+            },
+            "image": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3/#primaryimage"
+            },
+            "thumbnailUrl": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-252.png",
+            "datePublished": "2023-09-25T08:06:50+00:00",
+            "dateModified": "2024-12-11T08:41:57+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3/#primaryimage",
+            "url": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-252.png",
+            "contentUrl": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-252.png",
+            "width": 363,
+            "height": 242
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-3/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Videos",
+                "item": "https://scanavenger.com/blog/videos/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "SA1000 ScanAvenger 1D Mini Barcode Scanner &#8211; Wireless Connection Factory Reset Steps"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos/154",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/videos"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://scanavenger.com/wp-json/wp/v2/media/159"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=154"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 153,
+    "date": "2023-09-25T08:06:41",
+    "date_gmt": "2023-09-25T08:06:41",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=videos&#038;p=153"
+    },
+    "modified": "2024-12-11T08:48:37",
+    "modified_gmt": "2024-12-11T08:48:37",
+    "slug": "how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2",
+    "status": "publish",
+    "type": "videos",
+    "link": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2/",
+    "title": {
+      "rendered": "ScanAvenger QR Mini Barcode Scanner &#8211; Wireless Connection Factory Reset Steps"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 48,
+    "template": "",
+    "class_list": [
+      "post-153",
+      "videos",
+      "type-videos",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>ScanAvenger QR Mini Barcode Scanner - Wireless Connection Factory Reset Steps - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"ScanAvenger QR Mini Barcode Scanner - Wireless Connection Factory Reset Steps - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2024-12-11T08:48:37+00:00\" />\n<meta property=\"og:image\" content=\"https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-33-1.png\" />\n\t<meta property=\"og:image:width\" content=\"245\" />\n\t<meta property=\"og:image:height\" content=\"245\" />\n\t<meta property=\"og:image:type\" content=\"image/png\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"1 minute\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2\\/\",\"name\":\"ScanAvenger QR Mini Barcode Scanner - Wireless Connection Factory Reset Steps - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/Rectangle-33-1.png\",\"datePublished\":\"2023-09-25T08:06:41+00:00\",\"dateModified\":\"2024-12-11T08:48:37+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2\\/#primaryimage\",\"url\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/Rectangle-33-1.png\",\"contentUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/Rectangle-33-1.png\",\"width\":245,\"height\":245},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Videos\",\"item\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"ScanAvenger QR Mini Barcode Scanner &#8211; Wireless Connection Factory Reset Steps\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "ScanAvenger QR Mini Barcode Scanner - Wireless Connection Factory Reset Steps - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "ScanAvenger QR Mini Barcode Scanner - Wireless Connection Factory Reset Steps - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2024-12-11T08:48:37+00:00",
+      "og_image": [
+        {
+          "width": 245,
+          "height": 245,
+          "url": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-33-1.png",
+          "type": "image/png"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "1 minute"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2/",
+            "url": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2/",
+            "name": "ScanAvenger QR Mini Barcode Scanner - Wireless Connection Factory Reset Steps - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2/#primaryimage"
+            },
+            "image": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2/#primaryimage"
+            },
+            "thumbnailUrl": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-33-1.png",
+            "datePublished": "2023-09-25T08:06:41+00:00",
+            "dateModified": "2024-12-11T08:48:37+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2/#primaryimage",
+            "url": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-33-1.png",
+            "contentUrl": "https://scanavenger.com/wp-content/uploads/2023/09/Rectangle-33-1.png",
+            "width": 245,
+            "height": 245
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link-2/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Videos",
+                "item": "https://scanavenger.com/blog/videos/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "ScanAvenger QR Mini Barcode Scanner &#8211; Wireless Connection Factory Reset Steps"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos/153",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/videos"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://scanavenger.com/wp-json/wp/v2/media/48"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=153"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 152,
+    "date": "2023-09-25T08:04:09",
+    "date_gmt": "2023-09-25T08:04:09",
+    "guid": {
+      "rendered": "https://scanavenger.com/?post_type=videos&#038;p=152"
+    },
+    "modified": "2024-12-11T09:01:12",
+    "modified_gmt": "2024-12-11T09:01:12",
+    "slug": "how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link",
+    "status": "publish",
+    "type": "videos",
+    "link": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/",
+    "title": {
+      "rendered": "How to pair ScanAvenger barcode scanner with USB Wireless Dongle"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "featured_media": 44,
+    "template": "",
+    "class_list": [
+      "post-152",
+      "videos",
+      "type-videos",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "acf": [],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>How to pair ScanAvenger barcode scanner with USB Wireless Dongle - ScanAvenger</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"How to pair ScanAvenger barcode scanner with USB Wireless Dongle - ScanAvenger\" />\n<meta property=\"og:url\" content=\"https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/\" />\n<meta property=\"og:site_name\" content=\"ScanAvenger\" />\n<meta property=\"article:modified_time\" content=\"2024-12-11T09:01:12+00:00\" />\n<meta property=\"og:image\" content=\"https://scanavenger.com/wp-content/uploads/2023/09/001-no-icons-2.png\" />\n\t<meta property=\"og:image:width\" content=\"439\" />\n\t<meta property=\"og:image:height\" content=\"475\" />\n\t<meta property=\"og:image:type\" content=\"image/png\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"1 minute\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link\\/\",\"url\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link\\/\",\"name\":\"How to pair ScanAvenger barcode scanner with USB Wireless Dongle - ScanAvenger\",\"isPartOf\":{\"@id\":\"https:\\/\\/scanavenger.com\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/001-no-icons-2.png\",\"datePublished\":\"2023-09-25T08:04:09+00:00\",\"dateModified\":\"2024-12-11T09:01:12+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link\\/#primaryimage\",\"url\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/001-no-icons-2.png\",\"contentUrl\":\"https:\\/\\/scanavenger.com\\/wp-content\\/uploads\\/2023\\/09\\/001-no-icons-2.png\",\"width\":439,\"height\":475},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/scanavenger.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Videos\",\"item\":\"https:\\/\\/scanavenger.com\\/blog\\/videos\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to pair ScanAvenger barcode scanner with USB Wireless Dongle\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/scanavenger.com\\/#website\",\"url\":\"https:\\/\\/scanavenger.com\\/\",\"name\":\"ScanAvenger\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/scanavenger.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "How to pair ScanAvenger barcode scanner with USB Wireless Dongle - ScanAvenger",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "How to pair ScanAvenger barcode scanner with USB Wireless Dongle - ScanAvenger",
+      "og_url": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/",
+      "og_site_name": "ScanAvenger",
+      "article_modified_time": "2024-12-11T09:01:12+00:00",
+      "og_image": [
+        {
+          "width": 439,
+          "height": 475,
+          "url": "https://scanavenger.com/wp-content/uploads/2023/09/001-no-icons-2.png",
+          "type": "image/png"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "1 minute"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/",
+            "url": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/",
+            "name": "How to pair ScanAvenger barcode scanner with USB Wireless Dongle - ScanAvenger",
+            "isPartOf": {
+              "@id": "https://scanavenger.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/#primaryimage"
+            },
+            "image": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/#primaryimage"
+            },
+            "thumbnailUrl": "https://scanavenger.com/wp-content/uploads/2023/09/001-no-icons-2.png",
+            "datePublished": "2023-09-25T08:04:09+00:00",
+            "dateModified": "2024-12-11T09:01:12+00:00",
+            "breadcrumb": {
+              "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/#primaryimage",
+            "url": "https://scanavenger.com/wp-content/uploads/2023/09/001-no-icons-2.png",
+            "contentUrl": "https://scanavenger.com/wp-content/uploads/2023/09/001-no-icons-2.png",
+            "width": 439,
+            "height": 475
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://scanavenger.com/blog/videos/how-to-connect-scanavenger-sa9000-series-pro-1d2d-series-pro-barcode-scanner-to-pc-phone-via-wireless-usb-cable-bluetooth-link/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://scanavenger.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Videos",
+                "item": "https://scanavenger.com/blog/videos/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "How to pair ScanAvenger barcode scanner with USB Wireless Dongle"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://scanavenger.com/#website",
+            "url": "https://scanavenger.com/",
+            "name": "ScanAvenger",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://scanavenger.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos/152",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/videos"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/types/videos"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://scanavenger.com/wp-json/wp/v2/media/44"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://scanavenger.com/wp-json/wp/v2/media?parent=152"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]
