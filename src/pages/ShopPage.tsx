@@ -3,17 +3,19 @@ import { Link, useSearchParams } from 'react-router-dom';
 import productsData from '../data/products.json';
 import { Product } from '../types';
 import { ProductCard } from '../components/ProductCard';
+import { useStore } from '../context/StoreContext';
 
 interface ShopPageProps {
   openBoxOnly?: boolean;
   categorySlug?: string;
+  is404?: boolean;
 }
 
 const PRICE_BUCKETS = [
-  { id: '25-40', label: 'Between 25 - 40' },
-  { id: '40-75', label: 'Between 40 - 75' },
-  { id: 'over-75', label: 'Over 75' },
-  { id: 'under-10', label: 'Under 10' },
+  { id: '25-40', min: 25, max: 40 },
+  { id: '40-75', min: 40, max: 75 },
+  { id: 'over-75', min: 75 },
+  { id: 'under-10', max: 10 },
 ];
 
 const SCANNER_TYPES = [
@@ -76,17 +78,20 @@ const normalizeSort = (raw: string | null): string => {
   return '';
 };
 
-export const ShopPage: React.FC<ShopPageProps> = ({ openBoxOnly = false, categorySlug }) => {
+export const ShopPage: React.FC<ShopPageProps> = ({ openBoxOnly = false, categorySlug, is404 = false }) => {
   const [searchParams, setSearchParams] = useSearchParams();
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
+  const { currency } = useStore();
 
   const allProducts = productsData as Product[];
 
   useEffect(() => {
-    document.title = openBoxOnly
+    document.title = is404
+      ? 'Page not found - ScanAvenger'
+      : openBoxOnly
       ? 'Open Box - Like New Scanners - ScanAvenger'
       : 'Wireless Bluetooth Barcode Scanners | ScanAvenger';
-  }, [openBoxOnly]);
+  }, [openBoxOnly, is404]);
 
   const standardProducts = useMemo(
     () => allProducts.filter((p) => !p.isOpenBox),
@@ -159,12 +164,23 @@ export const ShopPage: React.FC<ShopPageProps> = ({ openBoxOnly = false, categor
         p.barcodeTypes.some((t) => selectedBarcodeTypes.includes(t));
       return okScanner && okBarcode;
     });
-    return PRICE_BUCKETS.map((b) => ({
-      ...b,
-      count: pool.filter((p) => p.priceBucket === b.id).length,
-      checked: selectedPrices.includes(b.id),
-    })).filter((item) => openBoxOnly || item.count > 0 || item.checked);
-  }, [facetSource, selectedScannerTypes, selectedBarcodeTypes, selectedPrices, openBoxOnly]);
+    const fmtNum = (n: number) =>
+      Math.round(n * currency.rate).toLocaleString(currency.locale);
+    return PRICE_BUCKETS.map((b) => {
+      const label =
+        b.min !== undefined && b.max !== undefined
+          ? `Between ${fmtNum(b.min)} - ${fmtNum(b.max)}`
+          : b.min !== undefined
+          ? `Over ${fmtNum(b.min)}`
+          : `Under ${fmtNum(b.max ?? 10)}`;
+      return {
+        id: b.id,
+        label,
+        count: pool.filter((p) => p.priceBucket === b.id).length,
+        checked: selectedPrices.includes(b.id),
+      };
+    }).filter((item) => openBoxOnly || item.count > 0 || item.checked);
+  }, [facetSource, selectedScannerTypes, selectedBarcodeTypes, selectedPrices, openBoxOnly, currency]);
 
   const scannerFacetItems = useMemo(() => {
     const pool = facetSource.filter((p) => {
@@ -196,7 +212,9 @@ export const ShopPage: React.FC<ShopPageProps> = ({ openBoxOnly = false, categor
     })).filter((item) => openBoxOnly || item.count > 0 || item.checked);
   }, [facetSource, selectedPrices, selectedScannerTypes, selectedBarcodeTypes, openBoxOnly]);
 
-  const breadcrumbCurrent = openBoxOnly
+  const breadcrumbCurrent = is404
+    ? 'Error 404: Page not found'
+    : openBoxOnly
     ? 'Open Box – Like New Scanners'
     : categorySlug
     ? categorySlug
@@ -246,7 +264,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({ openBoxOnly = false, categor
 
       {priceFacetItems.length > 0 && (
         <div className="sa-shop-filter-group">
-          <div className="sa-shop-filter-heading">Price (USD)</div>
+          <div className="sa-shop-filter-heading">Price ({currency.code})</div>
           <ul className="sa-wpgb-list">
             {priceFacetItems.map((item) => (
               <li key={item.id}>

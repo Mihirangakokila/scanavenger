@@ -7,6 +7,7 @@ import {
   FOOTER_USEFUL_LINKS,
 } from '../data/navigation';
 import popularSearches from '../data/popularSearches.json';
+import { useStore } from '../context/StoreContext';
 
 interface ChatMsg {
   from: 'bot' | 'user';
@@ -42,6 +43,7 @@ export const Footer: React.FC = () => {
   const [showPopular, setShowPopular] = useState(false);
   const [email, setEmail] = useState('');
   const [subscribed, setSubscribed] = useState(false);
+  const { formatPrice } = useStore();
   const [showTop, setShowTop] = useState(false);
   const [chatOpen, setChatOpen] = useState(false);
   const [showGreeting, setShowGreeting] = useState(true);
@@ -59,9 +61,23 @@ export const Footer: React.FC = () => {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  const handleSubscribe = (e: React.FormEvent) => {
+  useEffect(() => {
+    if (!chatOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setChatOpen(false);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [chatOpen]);
+
+  const handleSubscribe = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!email.trim()) return;
+    await fetch('/api/newsletter/subscribe', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: email.trim(), source: 'footer' }),
+    }).catch(() => {});
     setSubscribed(true);
     setEmail('');
   };
@@ -83,7 +99,7 @@ export const Footer: React.FC = () => {
         'Automatic bulk discounts of 5%–10% apply right in your cart starting at 2+ units! For 100+ units, email contact@scanavenger.com.';
     } else if (lower.includes('ship') || lower.includes('track')) {
       reply =
-        'Standard shipping is FREE (1–6 business days). Express shipping is $10.99 (1–3 days). Orders ship within 24–48 hours with USPS/UPS/FedEx/DHL tracking.';
+        `Standard shipping is FREE (1–6 business days). Express shipping is ${formatPrice(10.99)} (1–3 days). Orders ship within 24–48 hours with USPS/UPS/FedEx/DHL tracking.`;
     }
     setMessages((prev) => [...prev, { from: 'user', text: clean }, { from: 'bot', text: reply }]);
     setChatInput('');
@@ -366,6 +382,7 @@ export const Footer: React.FC = () => {
             <input
               type="text"
               placeholder="Write a message..."
+              aria-label="Write a message"
               value={chatInput}
               onChange={(e) => setChatInput(e.target.value)}
             />

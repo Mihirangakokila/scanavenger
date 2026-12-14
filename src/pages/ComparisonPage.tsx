@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import comparisonData from '../data/comparison.json';
+import { useStore } from '../context/StoreContext';
 
 interface ComparisonItem {
   id: number;
@@ -28,6 +29,7 @@ const SliderArrowSvg: React.FC = () => (
 export const ComparisonPage: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
   const [videoIdx, setVideoIdx] = useState(0);
+  const { formatPrice } = useStore();
 
   useEffect(() => {
     document.title = 'Side-by-Side Comparison - ScanAvenger';
@@ -77,14 +79,14 @@ export const ComparisonPage: React.FC = () => {
             <>
               <del aria-hidden="true">
                 <span className="woocommerce-Price-amount amount">
-                  ${model.regularPrice.toFixed(2)}
+                  {formatPrice(model.regularPrice)}
                 </span>
               </del>{' '}
             </>
           )}
           <ins aria-hidden="true">
             <span className="woocommerce-Price-amount amount">
-              ${model.price.toFixed(2)}
+              {formatPrice(model.price)}
             </span>
           </ins>
         </p>

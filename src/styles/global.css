@@ -117,6 +117,56 @@ p {
   min-height: 70vh;
 }
 
+.sa-main:focus {
+  outline: none;
+}
+
+/* WCAG 2.1 AA Skip Link & Global Keyboard Focus Ring */
+.sa-skip-link {
+  position: fixed;
+  top: -120px;
+  left: 16px;
+  z-index: 20000;
+  background-color: var(--action);
+  color: var(--white);
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  box-shadow: 0 6px 20px rgba(6, 2, 193, 0.35);
+  transition: top 0.15s ease;
+}
+
+.sa-skip-link:focus {
+  top: 12px;
+  outline: 3px solid #ffc439;
+  outline-offset: 2px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--action);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 /* ==========================================================================
    BUTTONS & TRUST PILLS
    ========================================================================== */
@@ -1315,30 +1365,90 @@ p {
   background: rgba(255, 255, 255, 0.2);
 }
 
-.sa-social-btns {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+.sa-nsl-buttons {
+  display: flex;
+  flex-direction: column;
   gap: 10px;
+  width: 100%;
   margin-bottom: 18px;
 }
 
-.sa-social-btn {
+.sa-nsl-btn {
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 8px;
-  height: 42px;
-  border-radius: 8px;
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  background: rgba(255, 255, 255, 0.1);
-  color: var(--white);
-  font-size: 13.5px;
-  font-weight: 600;
+  gap: 12px;
+  width: 100%;
+  height: 44px;
+  padding: 0 16px;
+  border-radius: 4px;
+  font-size: 14.5px;
+  font-weight: 400;
   cursor: pointer;
+  transition: opacity 0.15s ease, filter 0.15s ease;
 }
 
-.sa-social-btn:hover {
-  background: rgba(255, 255, 255, 0.2);
+.sa-nsl-facebook {
+  background-color: #1877f2;
+  color: #ffffff;
+  border: none;
+}
+
+.sa-nsl-facebook:hover {
+  filter: brightness(0.95);
+}
+
+.sa-nsl-google {
+  background-color: #ffffff;
+  color: #3c4043;
+  border: 1px solid #dadce0;
+}
+
+.sa-nsl-google:hover {
+  background-color: #f8f9fa;
+}
+
+.sa-nsl-svg {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.sa-nsl-label {
+  flex: 1;
+  text-align: center;
+  letter-spacing: 0.2px;
+}
+
+.sa-inline-auth-sec {
+  background-color: var(--white);
+  padding: 80px 0;
+}
+
+.sa-inline-auth-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sa-auth-inline-card {
+  width: 75%;
+  max-width: 960px;
+  max-height: none;
+  box-shadow: 0 12px 38px rgba(1, 1, 50, 0.14);
+}
+
+.sa-wishlist-shop-link {
+  color: var(--action);
+  font-weight: 600;
+  text-decoration: underline;
+  font-size: 15px;
+}
+
+@media (max-width: 991px) {
+  .sa-auth-inline-card {
+    width: 100%;
+  }
 }
 
 .sa-auth-switch {

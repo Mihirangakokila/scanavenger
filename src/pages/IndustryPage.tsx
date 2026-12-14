@@ -10,6 +10,7 @@ import industriesData from '../data/industries.json';
 import productsData from '../data/products.json';
 import { Product } from '../types';
 import { ProductCard } from '../components/ProductCard';
+import { useStore } from '../context/StoreContext';
 
 interface IndustryEntry {
   slug: string;
@@ -201,6 +202,7 @@ const SliderArrowSvg: React.FC = () => (
 );
 
 export const IndustryPage: React.FC<{ slug: string }> = ({ slug }) => {
+  const { convertPriceText } = useStore();
   const map = industriesData as Record<string, IndustryEntry>;
   const data = map[slug] || Object.values(map)[0];
   const allProducts = productsData as Product[];
@@ -313,7 +315,7 @@ export const IndustryPage: React.FC<{ slug: string }> = ({ slug }) => {
                 <div className="sa-ind-cmp-label">{row.label}</div>
                 {row.values.map((val, idx) => (
                   <div key={idx} className="sa-ind-cmp-cell">
-                    {val}
+                    {row.label === 'Price' ? convertPriceText(val) : val}
                   </div>
                 ))}
               </div>

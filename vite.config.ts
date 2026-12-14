@@ -6,5 +6,27 @@ export default defineConfig({
   server: {
     port: 5173,
     host: true,
+    proxy: {
+      '/api': {
+        target: 'http://127.0.0.1:4000',
+        changeOrigin: true,
+      },
+    },
+  },
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes('node_modules')) {
+            if (id.includes('react-router') || id.includes('react-dom') || id.includes('/react/')) {
+              return 'vendor-react';
+            }
+            if (id.includes('swiper')) return 'vendor-swiper';
+            if (id.includes('lucide-react')) return 'vendor-icons';
+            if (id.includes('jsbarcode') || id.includes('qrcode')) return 'vendor-barcode';
+          }
+        },
+      },
+    },
   },
 });

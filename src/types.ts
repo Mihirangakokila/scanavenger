@@ -156,6 +156,7 @@ export interface OrderRecord {
   savings: number;
   shippingMethod: 'free' | 'express';
   paymentMethod: 'card' | 'paypal';
+  stripePaymentIntentId?: string;
   billing: {
     firstName: string;
     lastName: string;

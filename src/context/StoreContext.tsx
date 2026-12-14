@@ -1,10 +1,27 @@
 import React, { createContext, useContext, useEffect, useMemo, useState } from 'react';
 import { CartItem, OrderRecord, Product, RegionCode } from '../types';
+import { api, getAuthToken, setAuthToken } from '../utils/api';
+import {
+  CurrencyInfo,
+  convertUsdPriceText,
+  formatCurrency,
+  getCurrencyInfo,
+} from '../utils/currency';
 
 export interface UserProfile {
+  id?: number;
   firstName: string;
   lastName: string;
   email: string;
+  role?: 'customer' | 'admin';
+  phone?: string;
+  billingAddress?: {
+    street: string;
+    city: string;
+    state: string;
+    zip: string;
+    country: string;
+  };
 }
 
 export type AuthModalMode = null | 'login' | 'register' | 'forgot';
@@ -36,7 +53,7 @@ interface StoreContextValue {
   // Coupons
   couponCode: string;
   couponDiscount: number;
-  applyCoupon: (code: string) => { ok: boolean; message: string };
+  applyCoupon: (code: string) => Promise<{ ok: boolean; message: string }>;
   removeCoupon: () => void;
 
   // Shipping & bumps
@@ -61,15 +78,40 @@ interface StoreContextValue {
   authModal: AuthModalMode;
   setAuthModal: (m: AuthModalMode) => void;
   user: UserProfile | null;
-  login: (email: string, password: string) => { ok: boolean; message?: string };
-  register: (firstName: string, lastName: string, email: string, password: string) => { ok: boolean; message?: string };
+  login: (email: string, password: string) => Promise<{ ok: boolean; message?: string }>;
+  register: (
+    firstName: string,
+    lastName: string,
+    email: string,
+    password: string
+  ) => Promise<{ ok: boolean; message?: string }>;
+  updateProfile: (payload: {
+    firstName?: string;
+    lastName?: string;
+    phone?: string;
+    billingAddress?: {
+      street?: string;
+      city?: string;
+      state?: string;
+      zip?: string;
+      country?: string;
+    };
+  }) => Promise<{ ok: boolean; message?: string }>;
   logout: () => void;
   orders: OrderRecord[];
-  placeOrder: (billing: OrderRecord['billing'], paymentMethod: 'card' | 'paypal') => OrderRecord;
+  placeOrder: (
+    billing: OrderRecord['billing'],
+    paymentMethod: 'card' | 'paypal',
+    subscribeNewsletter?: boolean,
+    cardNumber?: string
+  ) => Promise<OrderRecord>;
 
-  // Region
+  // Region & Currency
   region: RegionCode;
   setRegion: (r: RegionCode) => void;
+  currency: CurrencyInfo;
+  formatPrice: (usdAmount: number, decimals?: number) => string;
+  convertPriceText: (text: string) => string;
 
   // Toast
   toastMessage: string | null;
@@ -78,11 +120,12 @@ interface StoreContextValue {
 
 const StoreContext = createContext<StoreContextValue | null>(null);
 
-const COUPONS: Record<string, { percent: number; label: string }> = {
+const FALLBACK_COUPONS: Record<string, { percent: number; label: string }> = {
   SAVE10: { percent: 10, label: '10% off your order' },
   SCAN10: { percent: 10, label: '10% off your order' },
   WELCOME5: { percent: 5, label: '5% welcome discount' },
   BULK15: { percent: 15, label: '15% bulk partner discount' },
+  CLOVER07: { percent: 7, label: '7% Clover partner discount' },
 };
 
 export function getBulkDiscountPercent(totalScannerQty: number): number {
@@ -111,6 +154,10 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   const [orders, setOrders] = useState<OrderRecord[]>(() => readJson<OrderRecord[]>('sa_orders', []));
   const [region, setRegion] = useState<RegionCode>(() => readJson<RegionCode>('sa_region', 'US'));
   const [couponCode, setCouponCode] = useState<string>(() => readJson<string>('sa_coupon', ''));
+  const [couponPercent, setCouponPercent] = useState<number>(() => {
+    const saved = readJson<string>('sa_coupon', '').toUpperCase();
+    return FALLBACK_COUPONS[saved]?.percent || 0;
+  });
   const [shippingMethod, setShippingMethod] = useState<'free' | 'express'>(() =>
     readJson<'free' | 'express'>('sa_shipping', 'free')
   );
@@ -125,6 +172,36 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   const [authModal, setAuthModal] = useState<AuthModalMode>(null);
   const [lastAdded, setLastAdded] = useState<{ name: string; slug: string; ts: number } | null>(null);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
+
+  // Hydrate authenticated session, wishlist & orders from backend on startup
+  useEffect(() => {
+    if (!getAuthToken()) return;
+    let active = true;
+    (async () => {
+      try {
+        const meRes = await api.me();
+        if (!active) return;
+        if (meRes.ok && meRes.data.user) {
+          setUser(meRes.data.user);
+          if (Array.isArray(meRes.data.wishlist)) {
+            setWishlist(meRes.data.wishlist);
+          }
+          const ordRes = await api.listOrders();
+          if (active && ordRes.ok && Array.isArray(ordRes.data.orders)) {
+            setOrders(ordRes.data.orders);
+          }
+        } else if (meRes.status === 401) {
+          setAuthToken(null);
+          setUser(null);
+        }
+      } catch {
+        // Backend offline: keep local state
+      }
+    })();
+    return () => {
+      active = false;
+    };
+  }, []);
 
   useEffect(() => {
     localStorage.setItem('sa_cart', JSON.stringify(cart));
@@ -207,6 +284,7 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   const clearCart = () => {
     setCart([]);
     setCouponCode('');
+    setCouponPercent(0);
     setPriorityHandling(false);
     setShippingInsurance(false);
   };
@@ -215,7 +293,10 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
 
   const subtotal = useMemo(
     () =>
-      cart.reduce((s, i) => s + (i.unitPrice + (i.extendedWarranty ? i.warrantyPrice : 0)) * i.quantity, 0),
+      cart.reduce(
+        (s, i) => s + (i.unitPrice + (i.extendedWarranty ? i.warrantyPrice : 0)) * i.quantity,
+        0
+      ),
     [cart]
   );
 
@@ -238,10 +319,10 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   );
 
   const couponDiscount = useMemo(() => {
-    const def = COUPONS[couponCode.toUpperCase()];
-    if (!def) return 0;
-    return Number((((subtotal - bulkDiscountAmount) * def.percent) / 100).toFixed(2));
-  }, [couponCode, subtotal, bulkDiscountAmount]);
+    const pct = couponPercent || FALLBACK_COUPONS[couponCode.toUpperCase()]?.percent || 0;
+    if (!pct) return 0;
+    return Number((((subtotal - bulkDiscountAmount) * pct) / 100).toFixed(2));
+  }, [couponCode, couponPercent, subtotal, bulkDiscountAmount]);
 
   const shippingCost = shippingMethod === 'express' && cart.length > 0 ? 10.99 : 0;
   const totalSavings = Number((listPriceSavings + bulkDiscountAmount + couponDiscount).toFixed(2));
@@ -257,31 +338,88 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     ).toFixed(2)
   );
 
-  const applyCoupon = (code: string) => {
+  const applyCoupon = async (code: string) => {
     const clean = code.trim().toUpperCase();
     if (!clean) return { ok: false, message: 'Please enter a coupon code.' };
-    if (COUPONS[clean]) {
+
+    try {
+      const res = await api.validateCoupon(clean, subtotal);
+      if (res.ok && res.data.coupon) {
+        setCouponCode(res.data.coupon.code);
+        setCouponPercent(res.data.coupon.percent);
+        return { ok: true, message: res.data.message || `Coupon "${clean}" applied.` };
+      }
+      if (res.status >= 400 && res.status < 500) {
+        return { ok: false, message: res.data.message || `Coupon "${code.trim()}" does not exist!` };
+      }
+    } catch {
+      // Fallback to local coupon table if backend is offline
+    }
+
+    if (FALLBACK_COUPONS[clean]) {
       setCouponCode(clean);
-      return { ok: true, message: `Coupon "${clean}" applied (${COUPONS[clean].label}).` };
+      setCouponPercent(FALLBACK_COUPONS[clean].percent);
+      return {
+        ok: true,
+        message: `Coupon "${clean}" applied (${FALLBACK_COUPONS[clean].label}).`,
+      };
     }
     return { ok: false, message: `Coupon "${code.trim()}" does not exist!` };
   };
 
-  const removeCoupon = () => setCouponCode('');
+  const removeCoupon = () => {
+    setCouponCode('');
+    setCouponPercent(0);
+  };
 
   const toggleWishlist = (productId: number) => {
     setWishlist((prev) =>
       prev.includes(productId) ? prev.filter((id) => id !== productId) : [...prev, productId]
     );
+    if (getAuthToken()) {
+      api
+        .toggleWishlist(productId)
+        .then((res) => {
+          if (res.ok && Array.isArray(res.data.wishlist)) {
+            setWishlist(res.data.wishlist);
+          }
+        })
+        .catch(() => {});
+    }
   };
 
   const isInWishlist = (productId: number) => wishlist.includes(productId);
 
-  const login = (email: string, password: string) => {
+  const login = async (email: string, password: string) => {
     if (!email.trim() || !password.trim()) {
       return { ok: false, message: 'Please enter your email and password.' };
     }
-    const storedUsers = readJson<Record<string, UserProfile & { password: string }>>('sa_users_db', {});
+
+    try {
+      const res = await api.login(email.trim(), password);
+      if (res.ok && res.data.user && res.data.token) {
+        setAuthToken(res.data.token);
+        setUser(res.data.user);
+        if (Array.isArray(res.data.wishlist)) setWishlist(res.data.wishlist);
+        const ordRes = await api.listOrders();
+        if (ordRes.ok && Array.isArray(ordRes.data.orders)) {
+          setOrders(ordRes.data.orders);
+        }
+        setAuthModal(null);
+        showToast('Welcome back to ScanAvenger!');
+        return { ok: true };
+      }
+      if (res.status === 400 || res.status === 401) {
+        return { ok: false, message: res.data.message || 'Invalid email or password.' };
+      }
+    } catch {
+      // Fallback to localStorage auth when backend is unavailable
+    }
+
+    const storedUsers = readJson<Record<string, UserProfile & { password: string }>>(
+      'sa_users_db',
+      {}
+    );
     const found = storedUsers[email.trim().toLowerCase()];
     if (found) {
       if (found.password !== password) {
@@ -301,13 +439,44 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     return { ok: true };
   };
 
-  const register = (firstName: string, lastName: string, email: string, password: string) => {
+  const register = async (
+    firstName: string,
+    lastName: string,
+    email: string,
+    password: string
+  ) => {
     if (!firstName.trim() || !email.trim() || password.length < 6) {
       return { ok: false, message: 'Please fill in all required fields (password 6+ characters).' };
     }
-    const storedUsers = readJson<Record<string, UserProfile & { password: string }>>('sa_users_db', {});
+
+    try {
+      const res = await api.register(firstName.trim(), lastName.trim(), email.trim(), password);
+      if (res.ok && res.data.user && res.data.token) {
+        setAuthToken(res.data.token);
+        setUser(res.data.user);
+        setOrders([]);
+        setAuthModal(null);
+        showToast(`Account created for ${firstName.trim()}!`);
+        return { ok: true };
+      }
+      if (res.status >= 400 && res.status < 500) {
+        return { ok: false, message: res.data.message || 'Registration failed.' };
+      }
+    } catch {
+      // Fallback to localStorage registration when backend is unavailable
+    }
+
+    const storedUsers = readJson<Record<string, UserProfile & { password: string }>>(
+      'sa_users_db',
+      {}
+    );
     const key = email.trim().toLowerCase();
-    storedUsers[key] = { firstName: firstName.trim(), lastName: lastName.trim(), email: email.trim(), password };
+    storedUsers[key] = {
+      firstName: firstName.trim(),
+      lastName: lastName.trim(),
+      email: email.trim(),
+      password,
+    };
     localStorage.setItem('sa_users_db', JSON.stringify(storedUsers));
     setUser({ firstName: firstName.trim(), lastName: lastName.trim(), email: email.trim() });
     setAuthModal(null);
@@ -315,15 +484,121 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     return { ok: true };
   };
 
+  const updateProfile = async (payload: {
+    firstName?: string;
+    lastName?: string;
+    phone?: string;
+    billingAddress?: {
+      street?: string;
+      city?: string;
+      state?: string;
+      zip?: string;
+      country?: string;
+    };
+  }) => {
+    if (getAuthToken()) {
+      try {
+        const res = await api.updateProfile(payload);
+        if (res.ok && res.data.user) {
+          setUser(res.data.user);
+          return { ok: true };
+        }
+        return { ok: false, message: res.data.message || 'Could not update profile.' };
+      } catch {
+        // fall through to local update
+      }
+    }
+    setUser((prev) =>
+      prev
+        ? {
+            ...prev,
+            firstName: payload.firstName ?? prev.firstName,
+            lastName: payload.lastName ?? prev.lastName,
+            phone: payload.phone ?? prev.phone,
+            billingAddress: payload.billingAddress
+              ? {
+                  street: payload.billingAddress.street ?? prev.billingAddress?.street ?? '',
+                  city: payload.billingAddress.city ?? prev.billingAddress?.city ?? '',
+                  state: payload.billingAddress.state ?? prev.billingAddress?.state ?? 'California',
+                  zip: payload.billingAddress.zip ?? prev.billingAddress?.zip ?? '',
+                  country:
+                    payload.billingAddress.country ??
+                    prev.billingAddress?.country ??
+                    'United States (US)',
+                }
+              : prev.billingAddress,
+          }
+        : prev
+    );
+    return { ok: true };
+  };
+
   const logout = () => {
+    api.logout().catch(() => {});
+    setAuthToken(null);
     setUser(null);
     showToast('You have been logged out.');
   };
 
-  const placeOrder = (billing: OrderRecord['billing'], paymentMethod: 'card' | 'paypal'): OrderRecord => {
+  const placeOrder = async (
+    billing: OrderRecord['billing'],
+    paymentMethod: 'card' | 'paypal',
+    subscribeNewsletter = false,
+    cardNumber = ''
+  ): Promise<OrderRecord> => {
+    let paymentIntentId = '';
+    try {
+      if (paymentMethod === 'card') {
+        const intentRes = await api.createPaymentIntent({
+          items: cart,
+          couponCode,
+          shippingMethod,
+          priorityHandling,
+          shippingInsurance,
+          email: billing.email,
+          region,
+        });
+        if (intentRes.ok && intentRes.data.intent?.id) {
+          paymentIntentId = intentRes.data.intent.id;
+        }
+      }
+
+      const res = await api.createOrder({
+        items: cart,
+        couponCode,
+        shippingMethod,
+        priorityHandling,
+        shippingInsurance,
+        paymentMethod,
+        cardNumber,
+        paymentIntentId,
+        region,
+        billing,
+        subscribeNewsletter,
+      });
+      if (res.ok && res.data.order) {
+        const savedOrder = res.data.order;
+        setOrders((prev) => [savedOrder, ...prev]);
+        clearCart();
+        return savedOrder;
+      }
+      if (res.status >= 400 && res.status < 500) {
+        throw new Error(res.data.message || 'Payment was declined. Please check your card details.');
+      }
+    } catch (err: any) {
+      if (err instanceof Error && err.message && !err.message.includes('Failed to fetch')) {
+        throw err;
+      }
+      // Fallback to client-side order only if backend is unreachable
+    }
+
     const order: OrderRecord = {
       orderNumber: `SA-${Math.floor(100000 + Math.random() * 900000)}`,
-      date: new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }),
+      date: new Date().toLocaleDateString('en-US', {
+        month: 'long',
+        day: 'numeric',
+        year: 'numeric',
+      }),
       items: [...cart],
       subtotal,
       bulkDiscount: bulkDiscountAmount,
@@ -381,11 +656,16 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
         user,
         login,
         register,
+        updateProfile,
         logout,
         orders,
         placeOrder,
         region,
         setRegion,
+        currency: getCurrencyInfo(region),
+        formatPrice: (usdAmount: number, decimals?: number) =>
+          formatCurrency(usdAmount, region, decimals),
+        convertPriceText: (text: string) => convertUsdPriceText(text, region),
         toastMessage,
         showToast,
       }}

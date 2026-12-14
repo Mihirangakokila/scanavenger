@@ -1272,3 +1272,58 @@
     padding: 16px;
   }
 }
+
+/* ==========================================================================
+   CHECKOUT PAGE (/checkout/ — white WooCommerce + 4-step bar parity)
+   ========================================================================== */
+.sa-chk-express {
+  background: var(--white);
+  border-radius: 15px;
+  box-shadow: 0 1px 4px rgba(18, 18, 18, 0.2);
+  padding: 24px 32px;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.sa-chk-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+}
+
+.sa-chk-card {
+  background: var(--white);
+  border-radius: 15px;
+  padding: 32px;
+  box-shadow: 0 1px 4px rgba(18, 18, 18, 0.2);
+}
+
+.sa-chk-summary {
+  position: sticky;
+  top: 132px;
+}
+
+.sa-chk-complete-card {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 42px 32px;
+}
+
+@media (max-width: 991px) {
+  .sa-chk-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .sa-chk-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 640px) {
+  .sa-chk-card,
+  .sa-chk-express,
+  .sa-chk-complete-card {
+    padding: 22px 18px;
+  }
+}

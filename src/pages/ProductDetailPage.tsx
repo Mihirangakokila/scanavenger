@@ -10,6 +10,7 @@ import productsData from '../data/products.json';
 import { Product } from '../types';
 import { useStore } from '../context/StoreContext';
 import { ProductCard } from '../components/ProductCard';
+import { applyRouteSeo } from '../utils/seo';
 
 const OS_ICONS = [
   { src: '/media/us/2024/03/Vector.svg', alt: 'Windows', compact: false },
@@ -101,7 +102,7 @@ const InfoMiniIcon: React.FC = () => (
 
 export const ProductDetailPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
-  const { addToCart } = useStore();
+  const { addToCart, currency, formatPrice, convertPriceText } = useStore();
   const allProducts = productsData as Product[];
   const product = useMemo(
     () => allProducts.find((p) => p.slug === slug) || allProducts[0],
@@ -144,6 +145,48 @@ export const ProductDetailPage: React.FC = () => {
     mainSwiperRef.current?.slideTo(0, 0);
     thumbSwiperRef.current?.slideTo(0, 0);
   }, [product.slug, product.name, product.pageTitle]);
+
+  useEffect(() => {
+    const convertedPrice = Number((product.price * currency.rate).toFixed(currency.decimals));
+    applyRouteSeo({
+      title: product.pageTitle || `${product.name} - ScanAvenger`,
+      description:
+        product.shortDescription ||
+        `Buy the ${product.name} from ScanAvenger. Plug-and-play wireless barcode scanner with free shipping, 90-day money-back guarantee, and 24/7 support.`,
+      pathname: `/product/${product.slug}/`,
+      ogType: 'product',
+      ogImage: product.images?.[0],
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@type': 'Product',
+        name: product.name,
+        sku: product.sku,
+        image: product.images?.map((img) =>
+          img.startsWith('http') ? img : `https://scanavenger.com${img}`
+        ),
+        description: product.shortDescription || product.name,
+        brand: { '@type': 'Brand', name: 'ScanAvenger' },
+        offers: {
+          '@type': 'Offer',
+          url: `https://scanavenger.com/product/${product.slug}/`,
+          priceCurrency: currency.code,
+          price: convertedPrice,
+          availability: product.inStock
+            ? 'https://schema.org/InStock'
+            : 'https://schema.org/OutOfStock',
+        },
+        ...(product.rating > 0 && product.reviewCount > 0
+          ? {
+              aggregateRating: {
+                '@type': 'AggregateRating',
+                ratingValue: product.rating,
+                reviewCount: product.reviewCount,
+              },
+            }
+          : {}),
+      },
+    });
+  }, [product, currency]);
 
   const images =
     product.images && product.images.length > 0
@@ -445,9 +488,9 @@ export const ProductDetailPage: React.FC = () => {
 
               <div className="sa-pdp-upper-price">
                 {product.regularPrice > product.price && (
-                  <del className="sa-pdp-price-del">${product.regularPrice.toFixed(2)}</del>
+                  <del className="sa-pdp-price-del">{formatPrice(product.regularPrice)}</del>
                 )}
-                <ins className="sa-pdp-price-ins">${product.price.toFixed(2)}</ins>
+                <ins className="sa-pdp-price-ins">{formatPrice(product.price)}</ins>
               </div>
 
               {hasAddToCart && (
@@ -463,7 +506,7 @@ export const ProductDetailPage: React.FC = () => {
                         <span className="sa-pdp-warranty-label">
                           {product.warrantyAddonLabel || '2 year Extended Warranty'}{' '}
                           <span className="sa-pdp-warranty-price">
-                            (+${warrantyPrice.toFixed(2)})
+                            (+{formatPrice(warrantyPrice)})
                           </span>
                         </span>
                       </label>
@@ -479,7 +522,7 @@ export const ProductDetailPage: React.FC = () => {
                     </div>
                   )}
 
-                  <div className="sa-pdp-subtotal-price">${displayedSubtotal.toFixed(2)}</div>
+                  <div className="sa-pdp-subtotal-price">{formatPrice(displayedSubtotal)}</div>
 
                   <div className="sa-pdp-cart-row">
                     <div className="sa-pdp-qty-wrap" aria-label="Quantity">
@@ -697,7 +740,7 @@ export const ProductDetailPage: React.FC = () => {
                             }}
                             title={`Set quantity to ${parseMinQty(col.qty)}`}
                           >
-                            {col.price}
+                            {convertPriceText(col.price)}
                           </td>
                         ))}
                       </tr>

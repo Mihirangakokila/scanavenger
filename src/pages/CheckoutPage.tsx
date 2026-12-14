@@ -1,8 +1,10 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { CheckCircle2, CreditCard, Lock, Receipt } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
 import { OrderRecord } from '../types';
+
+const DEFAULT_TITLE = 'Wireless Barcode Scanners | Bluetooth Barcode & QR Scanners';
 
 const US_STATES = [
   'Alabama', 'Alaska', 'Arizona', 'Arkansas', 'California', 'Colorado', 'Connecticut', 'Delaware',
@@ -13,6 +15,45 @@ const US_STATES = [
   'Rhode Island', 'South Carolina', 'South Dakota', 'Tennessee', 'Texas', 'Utah', 'Vermont',
   'Virginia', 'Washington', 'West Virginia', 'Wisconsin', 'Wyoming',
 ];
+
+const CheckmarkCircleIcon: React.FC = () => (
+  <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+    <path d="M9.5 20c-2.538 0-4.923-0.988-6.718-2.782s-2.782-4.18-2.782-6.717c0-2.538 0.988-4.923 2.782-6.718s4.18-2.783 6.718-2.783c2.538 0 4.923 0.988 6.718 2.783s2.782 4.18 2.782 6.718-0.988 4.923-2.782 6.717c-1.794 1.794-4.18 2.782-6.718 2.782zM9.5 2c-4.687 0-8.5 3.813-8.5 8.5s3.813 8.5 8.5 8.5 8.5-3.813 8.5-8.5-3.813-8.5-8.5-8.5z" />
+    <path d="M7.5 14.5c-0.128 0-0.256-0.049-0.354-0.146l-3-3c-0.195-0.195-0.195-0.512 0-0.707s0.512-0.195 0.707 0l2.646 2.646 6.646-6.646c0.195-0.195 0.512-0.195 0.707 0s0.195 0.512 0 0.707l-7 7c-0.098 0.098-0.226 0.146-0.354 0.146z" />
+  </svg>
+);
+
+const DeliveryTruckIcon: React.FC = () => (
+  <svg
+    viewBox="0 0 40 32"
+    fill="currentColor"
+    style={{ transform: 'rotateY(180deg)' }}
+    aria-hidden="true"
+  >
+    <path d="M38.373 26.234h-2.836c-0.869 0-1.57-0.701-1.57-1.57s0.701-1.57 1.57-1.57h1.266v-18.637c0-0.356-0.136-0.691-0.377-0.942-0.241-0.241-0.555-0.377-0.879-0.377h-16.984c-0.335 0-0.649 0.136-0.879 0.377-0.241 0.251-0.377 0.586-0.377 0.942v16.398c0 0.869-0.701 1.57-1.57 1.57s-1.57-0.701-1.57-1.57v-11.94h-6.927c-1.088 0-2.114 0.429-2.878 1.224-0.774 0.785-1.214 1.873-1.214 2.982v9.973h2.679c0.869 0 1.57 0.701 1.57 1.57s-0.701 1.57-1.57 1.57h-4.259c-0.869 0-1.57-0.701-1.57-1.57v-11.542c0-1.957 0.743-3.799 2.103-5.18 1.35-1.371 3.213-2.166 5.128-2.166h6.927v-1.319c0-1.182 0.45-2.302 1.277-3.139 0.837-0.848 1.946-1.319 3.118-1.319h16.984c1.162 0 2.302 0.481 3.118 1.319 0.827 0.837 1.277 1.957 1.277 3.139v20.207c0 0.869-0.701 1.57-1.57 1.57zM24.215 26.234h-7.074c-0.869 0-1.57-0.701-1.57-1.57s0.701-1.57 1.57-1.57h7.074c0.869 0 1.57 0.701 1.57 1.57s-0.701 1.57-1.57 1.57z" />
+    <path d="M11.469 32c-3.987 0-7.231-3.296-7.231-7.346s3.244-7.346 7.231-7.346 7.231 3.296 7.231 7.346-3.244 7.346-7.231 7.346zM11.469 20.458c-2.26 0-4.092 1.884-4.092 4.207s1.831 4.207 4.092 4.207 4.092-1.884 4.092-4.207-1.831-4.207-4.092-4.207z" />
+    <path d="M29.876 32c-3.987 0-7.231-3.296-7.231-7.346s3.244-7.346 7.231-7.346 7.231 3.296 7.231 7.346-3.244 7.346-7.231 7.346zM29.876 20.458c-2.26 0-4.092 1.884-4.092 4.207s1.831 4.207 4.092 4.207 4.092-1.884 4.092-4.207-1.831-4.207-4.092-4.207z" />
+  </svg>
+);
+
+const CreditCardStepIcon: React.FC = () => (
+  <svg viewBox="0 0 30 28" fill="currentColor" aria-hidden="true">
+    <path d="M27.5 2c1.375 0 2.5 1.125 2.5 2.5v19c0 1.375-1.125 2.5-2.5 2.5h-25c-1.375 0-2.5-1.125-2.5-2.5v-19c0-1.375 1.125-2.5 2.5-2.5h25zM2.5 4c-0.266 0-0.5 0.234-0.5 0.5v3.5h26v-3.5c0-0.266-0.234-0.5-0.5-0.5h-25zM27.5 24c0.266 0 0.5-0.234 0.5-0.5v-9.5h-26v9.5c0 0.266 0.234 0.5 0.5 0.5h25zM4 22v-2h4v2h-4zM10 22v-2h6v2h-6z" />
+  </svg>
+);
+
+const PrintIcon: React.FC = () => (
+  <svg viewBox="0 0 26 28" fill="currentColor" aria-hidden="true">
+    <path d="M6 24h14v-4h-14v4zM6 14h14v-6h-2.5c-0.828 0-1.5-0.672-1.5-1.5v-2.5h-10v10zM24 15c0-0.547-0.453-1-1-1s-1 0.453-1 1 0.453 1 1 1 1-0.453 1-1zM26 15v6.5c0 0.266-0.234 0.5-0.5 0.5h-3.5v2.5c0 0.828-0.672 1.5-1.5 1.5h-15c-0.828 0-1.5-0.672-1.5-1.5v-2.5h-3.5c-0.266 0-0.5-0.234-0.5-0.5v-6.5c0-1.641 1.359-3 3-3h1v-8.5c0-0.828 0.672-1.5 1.5-1.5h10.5c0.828 0 1.969 0.469 2.562 1.062l2.375 2.375c0.594 0.594 1.062 1.734 1.062 2.562v4h1c1.641 0 3 1.359 3 3z" />
+  </svg>
+);
+
+const WcInfoBoxIcon: React.FC = () => (
+  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" className="sa-nc-info-svg">
+    <rect x="1.5" y="2" width="13" height="12" rx="1.5" stroke="#0602c1" strokeWidth="1.5" />
+    <rect x="1.5" y="2" width="13" height="3.5" fill="#0602c1" />
+  </svg>
+);
 
 export const CheckoutPage: React.FC = () => {
   const [searchParams] = useSearchParams();
@@ -32,6 +73,7 @@ export const CheckoutPage: React.FC = () => {
     totalSavings,
     checkoutTotal,
     placeOrder,
+    formatPrice,
   } = useStore();
 
   const [completedOrder, setCompletedOrder] = useState<OrderRecord | null>(null);
@@ -57,48 +99,94 @@ export const CheckoutPage: React.FC = () => {
     notes: '',
   });
 
+  const [shipAddr, setShipAddr] = useState({ street: '', city: '', zip: '' });
   const [cardNum, setCardNum] = useState('');
   const [cardExp, setCardExp] = useState('');
   const [cardCvc, setCardCvc] = useState('');
 
-  const handleSubmit = (e: React.FormEvent) => {
+  useEffect(() => {
+    document.title = 'Checkout - ScanAvenger';
+    return () => {
+      document.title = DEFAULT_TITLE;
+    };
+  }, []);
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setFormErr('');
-    if (!billing.firstName.trim() || !billing.lastName.trim() || !billing.email.trim() || !billing.street.trim() || !billing.city.trim() || !billing.zip.trim() || !billing.phone.trim()) {
+    if (
+      !billing.firstName.trim() ||
+      !billing.lastName.trim() ||
+      !billing.email.trim() ||
+      !billing.street.trim() ||
+      !billing.city.trim() ||
+      !billing.zip.trim() ||
+      !billing.phone.trim()
+    ) {
       setFormErr('Please complete all required billing fields marked with *.');
       return;
     }
     if (paymentMethod === 'card' && cardNum.replace(/\s+/g, '').length < 12) {
-      setFormErr('Please enter a valid card number (demo checkout — no real charge is processed).');
+      setFormErr('Please enter a valid card number (Stripe Test Mode: 4242 4242 4242 4242 succeeds; 4000 0000 0000 0002 tests decline).');
       return;
     }
-    const order = placeOrder(billing, paymentMethod);
-    setCompletedOrder(order);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    try {
+      const order = await placeOrder(billing, paymentMethod, subscribeNews, cardNum);
+      setCompletedOrder(order);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } catch (err: any) {
+      setFormErr(err?.message || 'Payment could not be completed. Please try another card.');
+    }
   };
 
+  const renderSteps = () => (
+    <>
+      <Link to="/new-cart/" className="sa-nc-step">
+        <span className="sa-nc-step-icon">
+          <CheckmarkCircleIcon />
+        </span>
+        <span className="sa-nc-step-label">Products Choosen</span>
+      </Link>
+      <Link to="/new-cart/" className="sa-nc-step">
+        <span className="sa-nc-step-icon">
+          <DeliveryTruckIcon />
+        </span>
+        <span className="sa-nc-step-label">Shipping Method</span>
+      </Link>
+      <div className="sa-nc-step" aria-current={!completedOrder ? 'step' : undefined}>
+        <span className="sa-nc-step-icon">
+          <CreditCardStepIcon />
+        </span>
+        <span className="sa-nc-step-label">Payment Method</span>
+      </div>
+      <div
+        className={`sa-nc-step ${completedOrder ? '' : 'is-disabled'}`}
+        aria-current={completedOrder ? 'step' : undefined}
+      >
+        <span className="sa-nc-step-icon">
+          <PrintIcon />
+        </span>
+        <span className="sa-nc-step-label">Purchase Complete</span>
+      </div>
+    </>
+  );
+
   return (
-    <section className="sa-lavender-page">
-      <div className="sa-container">
-        {/* 3-Step Progress Bar matching live ScanAvenger Checkout */}
-        <div className="sa-checkout-steps">
-          <Link to="/cart/" className="sa-checkout-step is-done">
-            <CheckCircle2 size={20} />
-            <span>Products Chosen</span>
-          </Link>
-          <div className={`sa-checkout-step ${completedOrder ? 'is-done' : 'is-active'}`}>
-            <CreditCard size={20} />
-            <span>Payment Method</span>
+    <section className="sa-nc-section">
+      <div className="sa-nc-inner">
+        {/* 4-STEP CHECKOUT PROGRESS BAR (matching CartPage.tsx & 3088.css) */}
+        <div className="sa-nc-stepper-host">
+          <div className="sa-nc-process-desktop" aria-label="Checkout progress">
+            {renderSteps()}
           </div>
-          <div className={`sa-checkout-step ${completedOrder ? 'is-active' : ''}`}>
-            <Receipt size={20} />
-            <span>Purchase Complete</span>
+          <div className="sa-nc-process-mobile" aria-label="Checkout progress">
+            {renderSteps()}
           </div>
         </div>
 
-        {/* STEP 3: PURCHASE COMPLETE */}
+        {/* STEP 4: PURCHASE COMPLETE */}
         {completedOrder ? (
-          <div className="sa-cart-card" style={{ maxWidth: 780, margin: '0 auto', padding: '42px 32px' }}>
+          <div className="sa-chk-card sa-chk-complete-card">
             <div style={{ textAlign: 'center', marginBottom: 28 }}>
               <CheckCircle2 size={56} color="#2ea44f" style={{ margin: '0 auto 14px' }} />
               <h1 style={{ fontSize: 32, marginBottom: 8 }}>Thank you! Your order is confirmed.</h1>
@@ -129,25 +217,27 @@ export const CheckoutPage: React.FC = () => {
                     {it.extendedWarranty ? ' (+ 2yr Warranty)' : ''}
                   </span>
                   <strong>
-                    ${((it.unitPrice + (it.extendedWarranty ? it.warrantyPrice : 0)) * it.quantity).toFixed(2)}
+                    {formatPrice(
+                      (it.unitPrice + (it.extendedWarranty ? it.warrantyPrice : 0)) * it.quantity
+                    )}
                   </strong>
                 </div>
               ))}
               {completedOrder.priorityHandling && (
                 <div style={{ display: 'flex', justifyContent: 'space-between', padding: '8px 0' }}>
                   <span>Priority Handling</span>
-                  <strong>$1.99</strong>
+                  <strong>{formatPrice(1.99)}</strong>
                 </div>
               )}
               {completedOrder.shippingInsurance && (
                 <div style={{ display: 'flex', justifyContent: 'space-between', padding: '8px 0' }}>
                   <span>Shipping Insurance</span>
-                  <strong>$1.99</strong>
+                  <strong>{formatPrice(1.99)}</strong>
                 </div>
               )}
               <div className="sa-totals-row grand">
                 <span>Total Paid ({completedOrder.paymentMethod === 'paypal' ? 'PayPal' : 'Credit Card'})</span>
-                <span>${completedOrder.total.toFixed(2)}</span>
+                <span>{formatPrice(completedOrder.total)}</span>
               </div>
             </div>
 
@@ -161,17 +251,30 @@ export const CheckoutPage: React.FC = () => {
             </div>
           </div>
         ) : cart.length === 0 ? (
-          <div className="sa-cart-card" style={{ textAlign: 'center', padding: 48 }}>
-            <h2 style={{ marginBottom: 12 }}>Your cart is empty</h2>
-            <Link to="/barcode-scanners/" className="sa-btn sa-btn-primary">
-              Shop Barcode Scanners
-            </Link>
+          <div className="sa-nc-empty-wrap">
+            <div className="sa-nc-empty-notice" role="status">
+              <WcInfoBoxIcon />
+              <span>Your cart is currently empty.</span>
+            </div>
+            <p className="sa-nc-return-wrap">
+              <Link to="/barcode-scanners/" className="sa-nc-return-btn">
+                Return to shop
+              </Link>
+            </p>
           </div>
         ) : (
           <form onSubmit={handleSubmit}>
             {/* Express Checkout Banner */}
-            <div className="sa-cart-card" style={{ textAlign: 'center', marginBottom: 24 }}>
-              <div style={{ fontSize: 13.5, fontWeight: 700, color: '#4e4d63', textTransform: 'uppercase', marginBottom: 12 }}>
+            <div className="sa-chk-express">
+              <div
+                style={{
+                  fontSize: 13.5,
+                  fontWeight: 700,
+                  color: '#4e4d63',
+                  textTransform: 'uppercase',
+                  marginBottom: 12,
+                }}
+              >
                 Express Checkout
               </div>
               <div style={{ display: 'flex', justifyContent: 'center', gap: 12, flexWrap: 'wrap' }}>
@@ -202,7 +305,7 @@ export const CheckoutPage: React.FC = () => {
                   Pay with Link
                 </button>
               </div>
-              <div style={{ marginTop: 16, color: '#86859b', fontSize: 13.5, fontWeight: 700 }}>
+              <div style={{ marginTop: 14, color: '#86859b', fontSize: 13.5, fontWeight: 700 }}>
                 — OR —
               </div>
             </div>
@@ -223,10 +326,12 @@ export const CheckoutPage: React.FC = () => {
               </div>
             )}
 
-            <div className="sa-checkout-grid">
+            <div className="sa-chk-grid">
               {/* LEFT: BILLING DETAILS */}
-              <div className="sa-cart-card">
-                <h2 style={{ fontSize: 22, fontWeight: 700, marginBottom: 18 }}>Billing Details</h2>
+              <div className="sa-chk-card">
+                <h1 className="sa-nc-h1" style={{ marginBottom: 22 }}>
+                  Billing details
+                </h1>
 
                 <div className="sa-form-grid-2">
                   <div className="sa-field">
@@ -351,7 +456,16 @@ export const CheckoutPage: React.FC = () => {
                   />
                 </div>
 
-                <label style={{ display: 'flex', alignItems: 'center', gap: 10, margin: '14px 0', cursor: 'pointer', fontSize: 14.5 }}>
+                <label
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: 10,
+                    margin: '14px 0',
+                    cursor: 'pointer',
+                    fontSize: 14.5,
+                  }}
+                >
                   <input
                     type="checkbox"
                     checked={subscribeNews}
@@ -361,7 +475,17 @@ export const CheckoutPage: React.FC = () => {
                   <span>Subscribe to our newsletter</span>
                 </label>
 
-                <label style={{ display: 'flex', alignItems: 'center', gap: 10, margin: '14px 0', cursor: 'pointer', fontSize: 15, fontWeight: 700 }}>
+                <label
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: 10,
+                    margin: '14px 0',
+                    cursor: 'pointer',
+                    fontSize: 15,
+                    fontWeight: 700,
+                  }}
+                >
                   <input
                     type="checkbox"
                     checked={shipDifferent}
@@ -374,17 +498,30 @@ export const CheckoutPage: React.FC = () => {
                 {shipDifferent && (
                   <div style={{ background: '#f8f9ff', padding: 16, borderRadius: 10, marginBottom: 14 }}>
                     <div className="sa-field">
-                      <label>Shipping Street Address</label>
-                      <input placeholder="Street address" />
+                      <label htmlFor="chk-ship-street">Shipping Street Address</label>
+                      <input
+                        id="chk-ship-street"
+                        placeholder="Street address"
+                        value={shipAddr.street}
+                        onChange={(e) => setShipAddr({ ...shipAddr, street: e.target.value })}
+                      />
                     </div>
                     <div className="sa-form-grid-2">
                       <div className="sa-field">
-                        <label>City</label>
-                        <input />
+                        <label htmlFor="chk-ship-city">City</label>
+                        <input
+                          id="chk-ship-city"
+                          value={shipAddr.city}
+                          onChange={(e) => setShipAddr({ ...shipAddr, city: e.target.value })}
+                        />
                       </div>
                       <div className="sa-field">
-                        <label>ZIP Code</label>
-                        <input />
+                        <label htmlFor="chk-ship-zip">ZIP Code</label>
+                        <input
+                          id="chk-ship-zip"
+                          value={shipAddr.zip}
+                          onChange={(e) => setShipAddr({ ...shipAddr, zip: e.target.value })}
+                        />
                       </div>
                     </div>
                   </div>
@@ -411,10 +548,13 @@ export const CheckoutPage: React.FC = () => {
               </div>
 
               {/* RIGHT: ORDER SUMMARY & PAYMENT */}
-              <div className="sa-cart-card" style={{ position: 'sticky', top: 132 }}>
-                <h2 style={{ fontSize: 22, fontWeight: 700, marginBottom: 16, display: 'flex', alignItems: 'center', gap: 10 }}>
+              <div className="sa-chk-card sa-chk-summary">
+                <h2
+                  className="sa-nc-summary-h2"
+                  style={{ marginBottom: 18, display: 'flex', alignItems: 'center', gap: 10 }}
+                >
                   <Receipt size={22} color="#0602c1" />
-                  <span>Order Summary</span>
+                  <span>Your order</span>
                 </h2>
 
                 {/* Order Bumps matching live site */}
@@ -433,7 +573,7 @@ export const CheckoutPage: React.FC = () => {
                       </div>
                     </span>
                   </span>
-                  <strong style={{ color: '#0602c1' }}>+$1.99</strong>
+                  <strong style={{ color: '#0602c1' }}>+{formatPrice(1.99)}</strong>
                 </label>
 
                 <label className="sa-order-bump">
@@ -451,7 +591,7 @@ export const CheckoutPage: React.FC = () => {
                       </div>
                     </span>
                   </span>
-                  <strong style={{ color: '#0602c1' }}>+$1.99</strong>
+                  <strong style={{ color: '#0602c1' }}>+{formatPrice(1.99)}</strong>
                 </label>
 
                 {/* Line Items */}
@@ -476,7 +616,13 @@ export const CheckoutPage: React.FC = () => {
                           <img
                             src={item.image}
                             alt=""
-                            style={{ width: 48, height: 48, objectFit: 'contain', border: '1px solid #eceef8', borderRadius: 6 }}
+                            style={{
+                              width: 48,
+                              height: 48,
+                              objectFit: 'contain',
+                              border: '1px solid #eceef8',
+                              borderRadius: 6,
+                            }}
                           />
                           <div>
                             <div style={{ fontWeight: 700 }}>{item.name}</div>
@@ -486,7 +632,7 @@ export const CheckoutPage: React.FC = () => {
                             </div>
                           </div>
                         </div>
-                        <strong>${lineTotal.toFixed(2)}</strong>
+                        <strong>{formatPrice(lineTotal)}</strong>
                       </div>
                     );
                   })}
@@ -495,23 +641,31 @@ export const CheckoutPage: React.FC = () => {
                 {/* Shipping radios */}
                 <div className="sa-totals-row">
                   <span>Subtotal</span>
-                  <strong>${subtotal.toFixed(2)}</strong>
+                  <strong>{formatPrice(subtotal)}</strong>
                 </div>
                 {bulkDiscountAmount > 0 && (
                   <div className="sa-totals-row" style={{ color: '#166534' }}>
                     <span>Bulk Discount</span>
-                    <strong>-${bulkDiscountAmount.toFixed(2)}</strong>
+                    <strong>-{formatPrice(bulkDiscountAmount)}</strong>
                   </div>
                 )}
                 {couponDiscount > 0 && (
                   <div className="sa-totals-row" style={{ color: '#166534' }}>
                     <span>Coupon ({couponCode})</span>
-                    <strong>-${couponDiscount.toFixed(2)}</strong>
+                    <strong>-{formatPrice(couponDiscount)}</strong>
                   </div>
                 )}
                 <div className="sa-totals-row">
-                  <span>Shipment</span>
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: 5, textAlign: 'right', fontSize: 14 }}>
+                  <span>Shipping</span>
+                  <div
+                    style={{
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: 5,
+                      textAlign: 'right',
+                      fontSize: 14,
+                    }}
+                  >
                     <label style={{ cursor: 'pointer' }}>
                       <input
                         type="radio"
@@ -528,21 +682,21 @@ export const CheckoutPage: React.FC = () => {
                         checked={shippingMethod === 'express'}
                         onChange={() => setShippingMethod('express')}
                       />{' '}
-                      Express ($10.99)
+                      Express ({formatPrice(10.99)})
                     </label>
                   </div>
                 </div>
 
                 {totalSavings > 0 && (
                   <div className="sa-totals-row savings">
-                    <span>Bulk order savings</span>
-                    <span>${totalSavings.toFixed(2)}</span>
+                    <span>Your savings</span>
+                    <span>{formatPrice(totalSavings)}</span>
                   </div>
                 )}
 
                 <div className="sa-totals-row grand">
                   <span>Total</span>
-                  <span>${checkoutTotal.toFixed(2)}</span>
+                  <span>{formatPrice(checkoutTotal)}</span>
                 </div>
 
                 {/* Payment Methods */}
@@ -550,7 +704,15 @@ export const CheckoutPage: React.FC = () => {
                   <h3 style={{ fontSize: 17, fontWeight: 700, marginBottom: 12 }}>Payment Methods</h3>
 
                   <div className={`sa-payment-opt ${paymentMethod === 'card' ? 'is-selected' : ''}`}>
-                    <label style={{ display: 'flex', alignItems: 'center', gap: 10, fontWeight: 700, cursor: 'pointer' }}>
+                    <label
+                      style={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        gap: 10,
+                        fontWeight: 700,
+                        cursor: 'pointer',
+                      }}
+                    >
                       <input
                         type="radio"
                         name="pay-method"
@@ -563,8 +725,9 @@ export const CheckoutPage: React.FC = () => {
                     {paymentMethod === 'card' && (
                       <div style={{ marginTop: 14 }}>
                         <div className="sa-field">
-                          <label>Card number</label>
+                          <label htmlFor="chk-card-num">Card number</label>
                           <input
+                            id="chk-card-num"
                             placeholder="1234 5678 9012 3456"
                             value={cardNum}
                             onChange={(e) => setCardNum(e.target.value)}
@@ -572,16 +735,18 @@ export const CheckoutPage: React.FC = () => {
                         </div>
                         <div className="sa-form-grid-2">
                           <div className="sa-field" style={{ marginBottom: 0 }}>
-                            <label>Expiration date</label>
+                            <label htmlFor="chk-card-exp">Expiration date</label>
                             <input
+                              id="chk-card-exp"
                               placeholder="MM / YY"
                               value={cardExp}
                               onChange={(e) => setCardExp(e.target.value)}
                             />
                           </div>
                           <div className="sa-field" style={{ marginBottom: 0 }}>
-                            <label>Security code</label>
+                            <label htmlFor="chk-card-cvc">Security code</label>
                             <input
+                              id="chk-card-cvc"
                               placeholder="CVC"
                               value={cardCvc}
                               onChange={(e) => setCardCvc(e.target.value)}
@@ -593,7 +758,15 @@ export const CheckoutPage: React.FC = () => {
                   </div>
 
                   <div className={`sa-payment-opt ${paymentMethod === 'paypal' ? 'is-selected' : ''}`}>
-                    <label style={{ display: 'flex', alignItems: 'center', gap: 10, fontWeight: 700, cursor: 'pointer' }}>
+                    <label
+                      style={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        gap: 10,
+                        fontWeight: 700,
+                        cursor: 'pointer',
+                      }}
+                    >
                       <input
                         type="radio"
                         name="pay-method"
@@ -626,7 +799,7 @@ export const CheckoutPage: React.FC = () => {
                   style={{ height: 54, fontSize: 17 }}
                 >
                   <Lock size={17} />
-                  <span>Place Order • ${checkoutTotal.toFixed(2)}</span>
+                  <span>Place Order • {formatPrice(checkoutTotal)}</span>
                 </button>
               </div>
             </div>

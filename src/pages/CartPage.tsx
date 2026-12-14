@@ -92,6 +92,7 @@ export const CartPage: React.FC = () => {
     setShippingAddress,
     totalSavings,
     cartTotal,
+    formatPrice,
   } = useStore();
 
   const [couponInput, setCouponInput] = useState('');
@@ -111,9 +112,9 @@ export const CartPage: React.FC = () => {
     return UPSELL_SLUGS.map((s) => all.find((p) => p.slug === s)).filter(Boolean) as Product[];
   }, []);
 
-  const handleApplyCoupon = (e: React.FormEvent) => {
+  const handleApplyCoupon = async (e: React.FormEvent) => {
     e.preventDefault();
-    const res = applyCoupon(couponInput);
+    const res = await applyCoupon(couponInput);
     setCouponFeedback(res);
     if (res.ok) setCouponInput('');
   };
@@ -265,17 +266,17 @@ export const CartPage: React.FC = () => {
                             </Link>
                             {item.extendedWarranty && (
                               <div className="sa-nc-variation">
-                                Warranty: 2 year Extended Warranty (+$
-                                {item.warrantyPrice.toFixed(2)})
+                                Warranty: 2 year Extended Warranty (+
+                                {formatPrice(item.warrantyPrice)})
                               </div>
                             )}
                             {/* Mobile inline price shown inside details-wrapper */}
                             <div className="sa-nc-mobile-price">
                               {showBulkStrike && (
-                                <del className="sa-nc-del">${baseLineUnit.toFixed(2)}</del>
+                                <del className="sa-nc-del">{formatPrice(baseLineUnit)}</del>
                               )}
                               <span className="sa-nc-unit-price">
-                                ${discountedUnit.toFixed(2)}
+                                {formatPrice(discountedUnit)}
                               </span>
                             </div>
                           </div>
@@ -285,9 +286,9 @@ export const CartPage: React.FC = () => {
                         <div className="sa-nc-item-pricing">
                           <div className="sa-nc-col-price">
                             {showBulkStrike && (
-                              <del className="sa-nc-del">${baseLineUnit.toFixed(2)}</del>
+                              <del className="sa-nc-del">{formatPrice(baseLineUnit)}</del>
                             )}
-                            <span className="sa-nc-unit-price">${discountedUnit.toFixed(2)}</span>
+                            <span className="sa-nc-unit-price">{formatPrice(discountedUnit)}</span>
                           </div>
 
                           <div className="sa-nc-col-qty">
@@ -332,7 +333,7 @@ export const CartPage: React.FC = () => {
                           </div>
 
                           <div className="sa-nc-col-subtotal">
-                            ${(discountedUnit * item.quantity).toFixed(2)}
+                            {formatPrice(discountedUnit * item.quantity)}
                           </div>
                         </div>
                       </div>
@@ -362,10 +363,10 @@ export const CartPage: React.FC = () => {
                             <div className="sa-nc-upsell-price">
                               {hasCompareAt && (
                                 <del className="sa-nc-upsell-del">
-                                  ${(up.regularPrice || 0).toFixed(2)}
+                                  {formatPrice(up.regularPrice || 0)}
                                 </del>
                               )}
-                              <span className="sa-nc-upsell-cur">${up.price.toFixed(2)}</span>
+                              <span className="sa-nc-upsell-cur">{formatPrice(up.price)}</span>
                             </div>
                             <div className="sa-nc-upsell-actions">
                               <div className="sa-nc-qty-box">
@@ -459,7 +460,7 @@ export const CartPage: React.FC = () => {
                           onChange={() => setShippingMethod('express')}
                         />
                         <span>
-                          Express Shipping: <strong>$10.99</strong>
+                          Express Shipping: <strong>{formatPrice(10.99)}</strong>
                         </span>
                       </label>
                     </div>
@@ -474,8 +475,9 @@ export const CartPage: React.FC = () => {
                     {showCalc && (
                       <form className="sa-nc-calc-form" onSubmit={handleUpdateAddr}>
                         <div className="sa-field">
-                          <label>Country / region</label>
+                          <label htmlFor="cart-calc-country">Country / region</label>
                           <select
+                            id="cart-calc-country"
                             value={addrDraft.country}
                             onChange={(e) =>
                               setAddrDraft({ ...addrDraft, country: e.target.value })
@@ -490,24 +492,27 @@ export const CartPage: React.FC = () => {
                           </select>
                         </div>
                         <div className="sa-field">
-                          <label>State / County</label>
+                          <label htmlFor="cart-calc-state">State / County</label>
                           <input
+                            id="cart-calc-state"
                             type="text"
                             value={addrDraft.state}
                             onChange={(e) => setAddrDraft({ ...addrDraft, state: e.target.value })}
                           />
                         </div>
                         <div className="sa-field">
-                          <label>City</label>
+                          <label htmlFor="cart-calc-city">City</label>
                           <input
+                            id="cart-calc-city"
                             type="text"
                             value={addrDraft.city}
                             onChange={(e) => setAddrDraft({ ...addrDraft, city: e.target.value })}
                           />
                         </div>
                         <div className="sa-field">
-                          <label>Postcode / ZIP</label>
+                          <label htmlFor="cart-calc-zip">Postcode / ZIP</label>
                           <input
+                            id="cart-calc-zip"
                             type="text"
                             value={addrDraft.zip}
                             onChange={(e) => setAddrDraft({ ...addrDraft, zip: e.target.value })}
@@ -536,7 +541,7 @@ export const CartPage: React.FC = () => {
                           [Remove]
                         </button>
                       </span>
-                      <span>-${couponDiscount.toFixed(2)}</span>
+                      <span>-{formatPrice(couponDiscount)}</span>
                     </div>
                   )}
 
@@ -544,14 +549,14 @@ export const CartPage: React.FC = () => {
                   {totalSavings > 0 && (
                     <div className="sa-nc-sum-row sa-nc-sum-savings">
                       <span>Bulk Order Savings</span>
-                      <span>${totalSavings.toFixed(2)}</span>
+                      <span>{formatPrice(totalSavings)}</span>
                     </div>
                   )}
 
                   {/* Subtotal (.cart-subtotal, ordered last matching live 3073-header.css) */}
                   <div className="sa-nc-sum-row sa-nc-sum-subtotal">
                     <span>Subtotal</span>
-                    <strong>${cartTotal.toFixed(2)}</strong>
+                    <strong>{formatPrice(cartTotal)}</strong>
                   </div>
 
                   {/* Proceed To Checkout + — or — + PayPal */}

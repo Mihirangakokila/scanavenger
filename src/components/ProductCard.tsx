@@ -37,7 +37,7 @@ export const ProductCard: React.FC<{ product: Product; variant?: 'home' | 'shop'
   product,
   variant = 'home',
 }) => {
-  const { addToCart } = useStore();
+  const { addToCart, formatPrice } = useStore();
 
   if (variant === 'shop') {
     const stars = product.starIcons && product.starIcons.length === 5 ? product.starIcons : DEFAULT_STARS;
@@ -59,11 +59,11 @@ export const ProductCard: React.FC<{ product: Product; variant?: 'home' | 'shop'
 
           <div className="sa-shop-price-wrap">
             <p className="sa-shop-price">
-              <ins className="sa-shop-price-ins">${product.price.toFixed(2)}</ins>
+              <ins className="sa-shop-price-ins">{formatPrice(product.price)}</ins>
               {hasSale && (
                 <>
                   <span className="sa-shop-list-price">List Price :</span>
-                  <del className="sa-shop-price-del">${product.regularPrice.toFixed(2)}</del>
+                  <del className="sa-shop-price-del">{formatPrice(product.regularPrice)}</del>
                 </>
               )}
             </p>
@@ -158,8 +158,8 @@ export const ProductCard: React.FC<{ product: Product; variant?: 'home' | 'shop'
 
         <div className="sa-shop-price-wrap">
           <p className="sa-home-price-row">
-            {hasSale && <del className="sa-home-price-del">${product.regularPrice.toFixed(2)}</del>}
-            <ins className="sa-home-price-ins">${product.price.toFixed(2)}</ins>
+            {hasSale && <del className="sa-home-price-del">{formatPrice(product.regularPrice)}</del>}
+            <ins className="sa-home-price-ins">{formatPrice(product.price)}</ins>
           </p>
         </div>
 

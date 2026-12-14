@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, Minus, Plus } from 'lucide-react';
 import faqsData from '../data/faqs.json';
+import { applyRouteSeo } from '../utils/seo';
 
 const DEFAULT_TITLE = 'Wireless Barcode Scanners | Bluetooth Barcode & QR Scanners';
 
@@ -11,6 +12,22 @@ export const FaqsPage: React.FC = () => {
 
   useEffect(() => {
     document.title = 'FAQ - ScanAvenger';
+    applyRouteSeo({
+      title: 'FAQ - ScanAvenger',
+      pathname: '/faqs/',
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faqsData.map((item) => ({
+          '@type': 'Question',
+          name: item.question,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: item.answerHtml.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(),
+          },
+        })),
+      },
+    });
     return () => {
       document.title = DEFAULT_TITLE;
     };

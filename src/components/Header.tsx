@@ -56,7 +56,7 @@ const RegionFlagIcon: React.FC<{ code: RegionCode }> = ({ code }) => {
 };
 
 export const Header: React.FC = () => {
-  const { cart, cartCount, subtotal, removeFromCart, setAuthModal, user, region, setRegion } =
+  const { cart, cartCount, subtotal, removeFromCart, setAuthModal, user, region, setRegion, formatPrice } =
     useStore();
   const location = useLocation();
   const [scrolled, setScrolled] = useState(false);
@@ -353,7 +353,7 @@ export const Header: React.FC = () => {
                                     {item.name}
                                   </Link>
                                   <div className="sa-minicart-qty">
-                                    {item.quantity} × ${lineUnit.toFixed(2)}
+                                    {item.quantity} × {formatPrice(lineUnit)}
                                   </div>
                                 </div>
                                 <button
@@ -370,7 +370,7 @@ export const Header: React.FC = () => {
                         </ul>
                         <div className="sa-minicart-subtotal">
                           <span>Subtotal:</span>
-                          <strong>${subtotal.toFixed(2)}</strong>
+                          <strong>{formatPrice(subtotal)}</strong>
                         </div>
                         <div className="sa-minicart-actions">
                           <Link
