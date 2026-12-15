@@ -2,13 +2,15 @@ import { ExecArgs } from "@medusajs/framework/types"
 import { ContainerRegistrationKeys, Modules } from "@medusajs/framework/utils"
 import { updateProductsWorkflow } from "@medusajs/medusa/core-flows"
 
+const MEDIA_BASE = (process.env.MEDUSA_MEDIA_BASE_URL || "").replace(/\/+$/, "")
 const BACKEND_URL = (process.env.MEDUSA_BACKEND_URL || "http://localhost:9000").replace(/\/+$/, "")
 
 function toStaticUrl(url?: string | null): string | undefined {
   if (!url) return undefined
-  if (url.startsWith(`${BACKEND_URL}/static/`)) return url
-  if (url.startsWith("/media/")) return `${BACKEND_URL}/static${url}`
-  if (url.startsWith("media/")) return `${BACKEND_URL}/static/${url}`
+  const mediaMatch = url.match(/(\/media\/.+)$/)
+  if (mediaMatch) {
+    return MEDIA_BASE ? `${MEDIA_BASE}${mediaMatch[1]}` : `${BACKEND_URL}/static${mediaMatch[1]}`
+  }
   return url
 }
 

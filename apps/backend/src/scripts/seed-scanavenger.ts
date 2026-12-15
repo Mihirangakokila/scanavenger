@@ -157,9 +157,12 @@ export default async function seedScanAvenger({ container }: ExecArgs) {
         })
       }
 
+      const mediaBase = (process.env.MEDUSA_MEDIA_BASE_URL || "").replace(/\/+$/, "")
       const backendUrl = (process.env.MEDUSA_BACKEND_URL || "http://localhost:9000").replace(/\/+$/, "")
-      const toStaticUrl = (u: string) =>
-        u.startsWith("/media/") ? `${backendUrl}/static${u}` : u
+      const toStaticUrl = (u: string) => {
+        if (!u.startsWith("/media/")) return u
+        return mediaBase ? `${mediaBase}${u}` : `${backendUrl}/static${u}`
+      }
 
       return {
         title: p.name,
