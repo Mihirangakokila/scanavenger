@@ -1,28 +1,24 @@
 {
-  "name": "scanavenger-replica",
+  "name": "scanavenger-monorepo",
   "private": true,
   "version": "1.0.0",
-  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
-    "preview": "vite preview"
+    "dev": "node scripts/dev.mjs",
+    "dev:storefront": "npm --prefix apps/storefront run dev",
+    "dev:backend": "npm --prefix apps/backend run dev",
+    "build": "npm --prefix apps/storefront run build && npm --prefix apps/backend run build",
+    "build:storefront": "npm --prefix apps/storefront run build",
+    "build:backend": "npm --prefix apps/backend run build",
+    "db:up": "docker compose up -d --wait",
+    "db:down": "docker compose down",
+    "migrate": "npm --prefix apps/backend run predeploy",
+    "seed": "npm --prefix apps/backend run seed"
   },
-  "dependencies": {
-    "@types/qrcode": "^1.5.6",
-    "jsbarcode": "^3.12.3",
-    "lucide-react": "^0.460.0",
-    "qrcode": "^1.5.4",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "react-router-dom": "^6.28.0",
-    "swiper": "^11.1.15"
-  },
-  "devDependencies": {
-    "@types/react": "^18.3.12",
-    "@types/react-dom": "^18.3.1",
-    "@vitejs/plugin-react": "^4.3.4",
-    "typescript": "^5.6.3",
-    "vite": "^5.4.11"
+  "engines": {
+    "node": ">=20"
   }
 }
